@@ -1,0 +1,6 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = norena
+religion = catholic
+technology_group = western
+capital = 42 #Noreña

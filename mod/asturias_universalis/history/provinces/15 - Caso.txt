@@ -1,0 +1,18 @@
+#15 - Caso
+
+owner = CAS
+controller = CAS
+add_core = CAS
+culture = caso
+religion = catholic
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+trade_goods = livestock
+capital = "Caso"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

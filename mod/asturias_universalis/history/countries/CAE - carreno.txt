@@ -1,0 +1,6 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = carreno
+religion = catholic
+technology_group = western
+capital = 14 #Carreño

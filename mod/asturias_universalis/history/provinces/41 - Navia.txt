@@ -1,0 +1,18 @@
+#41 - Navia
+
+owner = NAI
+controller = NAI
+add_core = NAI
+culture = navia
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 5
+trade_goods = livestock
+capital = "Navia"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

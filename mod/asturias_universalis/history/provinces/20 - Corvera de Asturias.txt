@@ -1,0 +1,18 @@
+#20 - Corvera de Asturias
+
+owner = COR
+controller = COR
+add_core = COR
+culture = corvera_de_asturias
+religion = catholic
+hre = no
+base_tax = 7
+base_production = 7
+base_manpower = 7
+trade_goods = livestock
+capital = "Corvera de Asturias"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

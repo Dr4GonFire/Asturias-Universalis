@@ -1,0 +1,18 @@
+#33 - Lena
+
+owner = LEN
+controller = LEN
+add_core = LEN
+culture = lena
+religion = catholic
+hre = no
+base_tax = 7
+base_production = 5
+base_manpower = 5
+trade_goods = livestock
+capital = "Lena"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

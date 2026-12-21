@@ -1,0 +1,4 @@
+asturias_superregion = {
+	asturias_region
+	cantabrian_sea_region
+}

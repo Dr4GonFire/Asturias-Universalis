@@ -1,0 +1,18 @@
+#14 - Carreño
+
+owner = CAE
+controller = CAE
+add_core = CAE
+culture = carreno
+religion = catholic
+hre = no
+base_tax = 7
+base_production = 5
+base_manpower = 5
+trade_goods = livestock
+capital = "Carreño"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

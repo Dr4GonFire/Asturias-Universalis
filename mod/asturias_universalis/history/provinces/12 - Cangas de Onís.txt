@@ -1,0 +1,18 @@
+#12 - Cangas de Onís
+
+owner = CAA
+controller = CAA
+add_core = CAA
+culture = cangas_de_onis
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 4
+base_manpower = 4
+trade_goods = livestock
+capital = "Cangas de Onís"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

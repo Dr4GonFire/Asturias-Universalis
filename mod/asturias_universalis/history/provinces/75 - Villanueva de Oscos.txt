@@ -1,0 +1,18 @@
+#75 - Villanueva de Oscos
+
+owner = VIL
+controller = VIL
+add_core = VIL
+culture = villanueva_de_oscos
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Villanueva de Oscos"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

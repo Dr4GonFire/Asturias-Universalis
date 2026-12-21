@@ -1,0 +1,6 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = san_martin_del_rey_aurelio
+religion = catholic
+technology_group = western
+capital = 60 #San Martín del Rey Aurelio

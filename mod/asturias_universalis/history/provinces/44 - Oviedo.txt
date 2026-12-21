@@ -1,0 +1,18 @@
+#44 - Oviedo
+
+owner = OVI
+controller = OVI
+add_core = OVI
+culture = oviedo
+religion = catholic
+hre = no
+base_tax = 27
+base_production = 26
+base_manpower = 26
+trade_goods = livestock
+capital = "Oviedo"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

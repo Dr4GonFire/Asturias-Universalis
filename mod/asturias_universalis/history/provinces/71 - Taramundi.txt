@@ -1,0 +1,18 @@
+#71 - Taramundi
+
+owner = TAR
+controller = TAR
+add_core = TAR
+culture = taramundi
+religion = catholic
+hre = no
+base_tax = 2
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Taramundi"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

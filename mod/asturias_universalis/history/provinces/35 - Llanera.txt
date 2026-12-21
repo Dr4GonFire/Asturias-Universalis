@@ -1,0 +1,18 @@
+#35 - Llanera
+
+owner = LLA
+controller = LLA
+add_core = LLA
+culture = llanera
+religion = catholic
+hre = no
+base_tax = 8
+base_production = 6
+base_manpower = 6
+trade_goods = livestock
+capital = "Llanera"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

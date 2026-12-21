@@ -1,0 +1,18 @@
+#70 - Tapia de Casariego
+
+owner = TAP
+controller = TAP
+add_core = TAP
+culture = tapia_de_casariego
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 3
+base_manpower = 3
+trade_goods = livestock
+capital = "Tapia de Casariego"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

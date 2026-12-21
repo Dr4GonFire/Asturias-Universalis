@@ -1,0 +1,18 @@
+#9 - Cabranes
+
+owner = CAR
+controller = CAR
+add_core = CAR
+culture = cabranes
+religion = catholic
+hre = no
+base_tax = 3
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Cabranes"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

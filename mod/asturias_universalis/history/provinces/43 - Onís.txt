@@ -1,0 +1,18 @@
+#43 - Onís
+
+owner = ONI
+controller = ONI
+add_core = ONI
+culture = onis
+religion = catholic
+hre = no
+base_tax = 3
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Onís"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

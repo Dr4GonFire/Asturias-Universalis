@@ -1,0 +1,21 @@
+tropical = {
+}
+arid = {
+}
+arctic = {
+}
+mild_winter = {
+}
+normal_winter = {
+}
+severe_winter = {
+}
+impassable = {
+	84 85 86 87 88 89 90 91
+}
+mild_monsoon = {
+}
+normal_monsoon = {
+}
+severe_monsoon = {
+}

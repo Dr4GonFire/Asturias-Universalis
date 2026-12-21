@@ -1,0 +1,18 @@
+#27 - Grandas de Salime
+
+owner = GRN
+controller = GRN
+add_core = GRN
+culture = grandas_de_salime
+religion = catholic
+hre = no
+base_tax = 3
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Grandas de Salime"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

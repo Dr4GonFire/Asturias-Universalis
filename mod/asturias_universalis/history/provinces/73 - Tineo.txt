@@ -1,0 +1,18 @@
+#73 - Tineo
+
+owner = TIN
+controller = TIN
+add_core = TIN
+culture = tineo
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 5
+trade_goods = livestock
+capital = "Tineo"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

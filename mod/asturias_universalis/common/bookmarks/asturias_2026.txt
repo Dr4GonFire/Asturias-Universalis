@@ -1,0 +1,12 @@
+bookmark =
+{
+	name = "ASTURIAS_2026_NAME"
+	desc = "ASTURIAS_2026_DESC"
+	date = 2026.1.1
+
+	center = 44
+
+	default = yes
+
+	country = OVI
+}

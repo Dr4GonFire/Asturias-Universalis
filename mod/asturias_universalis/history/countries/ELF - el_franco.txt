@@ -1,0 +1,6 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = el_franco
+religion = catholic
+technology_group = western
+capital = 23 #El Franco

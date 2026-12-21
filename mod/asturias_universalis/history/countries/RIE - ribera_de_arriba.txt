@@ -1,0 +1,6 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = ribera_de_arriba
+religion = catholic
+technology_group = western
+capital = 57 #Ribera de Arriba

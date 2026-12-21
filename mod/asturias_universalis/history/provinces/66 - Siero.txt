@@ -1,0 +1,18 @@
+#66 - Siero
+
+owner = SIE
+controller = SIE
+add_core = SIE
+culture = siero
+religion = catholic
+hre = no
+base_tax = 13
+base_production = 13
+base_manpower = 13
+trade_goods = livestock
+capital = "Siero"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

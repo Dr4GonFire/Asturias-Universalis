@@ -1,0 +1,18 @@
+#67 - Sobrescobio
+
+owner = SOB
+controller = SOB
+add_core = SOB
+culture = sobrescobio
+religion = catholic
+hre = no
+base_tax = 3
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Sobrescobio"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

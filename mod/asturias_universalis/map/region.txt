@@ -1,0 +1,91 @@
+random_new_world_region = {
+}
+
+asturias_region = {
+	areas = {
+		allande_area
+		aller_area
+		amieva_area
+		aviles_area
+		belmonte_de_miranda_area
+		bimenes_area
+		boal_area
+		cabrales_area
+		cabranes_area
+		candamo_area
+		cangas_del_narcea_area
+		cangas_de_onis_area
+		caravia_area
+		carreno_area
+		caso_area
+		castrillon_area
+		castropol_area
+		coana_area
+		colunga_area
+		corvera_de_asturias_area
+		cudillero_area
+		degana_area
+		el_franco_area
+		gijon_area
+		gozon_area
+		grado_area
+		grandas_de_salime_area
+		ibias_area
+		illano_area
+		illas_area
+		langreo_area
+		laviana_area
+		lena_area
+		valdes_area
+		llanera_area
+		llanes_area
+		mieres_area
+		morcin_area
+		muros_de_nalon_area
+		nava_area
+		navia_area
+		norena_area
+		onis_area
+		oviedo_area
+		parres_area
+		penamellera_alta_area
+		penamellera_baja_area
+		pesoz_area
+		pilona_area
+		ponga_area
+		pravia_area
+		proaza_area
+		quiros_area
+		las_regueras_area
+		ribadedeva_area
+		ribadesella_area
+		ribera_de_arriba_area
+		riosa_area
+		salas_area
+		san_martin_del_rey_aurelio_area
+		san_martin_de_oscos_area
+		santa_eulalia_de_oscos_area
+		san_tirso_de_abres_area
+		santo_adriano_area
+		sariego_area
+		siero_area
+		sobrescobio_area
+		somiedo_area
+		soto_del_barco_area
+		tapia_de_casariego_area
+		taramundi_area
+		teverga_area
+		tineo_area
+		vegadeo_area
+		villanueva_de_oscos_area
+		villaviciosa_area
+		villayon_area
+		yernes_y_tameza_area
+	}
+}
+
+cantabrian_sea_region = {
+	areas = {
+		cantabrian_sea_area
+	}
+}

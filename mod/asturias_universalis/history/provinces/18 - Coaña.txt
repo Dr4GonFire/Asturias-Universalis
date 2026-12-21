@@ -1,0 +1,18 @@
+#18 - Coaña
+
+owner = COA
+controller = COA
+add_core = COA
+culture = coana
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 3
+base_manpower = 3
+trade_goods = livestock
+capital = "Coaña"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

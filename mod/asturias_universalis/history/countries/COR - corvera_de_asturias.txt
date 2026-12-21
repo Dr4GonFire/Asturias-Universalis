@@ -1,0 +1,6 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = corvera_de_asturias
+religion = catholic
+technology_group = western
+capital = 20 #Corvera de Asturias

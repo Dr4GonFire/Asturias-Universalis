@@ -1,0 +1,18 @@
+#17 - Castropol
+
+owner = CAO
+controller = CAO
+add_core = CAO
+culture = castropol
+religion = catholic
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 3
+trade_goods = livestock
+capital = "Castropol"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

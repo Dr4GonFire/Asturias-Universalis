@@ -1,0 +1,1 @@
+# province id = rotation in degrees (none for now)
