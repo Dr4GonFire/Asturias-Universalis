@@ -1,0 +1,20 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = avilesino
+religion = catholic
+technology_group = western
+capital = 4 #Avilés
+fixed_capital = 4 #Avilés
+
+2026.1.1 = {
+	monarch = {
+		name = "Mariví"
+		dynasty = "Monteserín"
+		adm = 2
+		dip = 3
+		mil = 5
+		culture = avilesino
+		religion = catholic
+		female = yes
+	}
+}

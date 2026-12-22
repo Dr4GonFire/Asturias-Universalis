@@ -1,6 +1,0 @@
-government = monarchy
-add_government_reform = feudalism_reform
-primary_culture = penamellera_baja
-religion = catholic
-technology_group = western
-capital = 47 #Peñamellera Baja

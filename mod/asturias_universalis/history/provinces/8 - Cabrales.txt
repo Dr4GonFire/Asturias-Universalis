@@ -3,7 +3,7 @@
 owner = CAB
 controller = CAB
 add_core = CAB
-culture = cabrales
+culture = cabraliego
 religion = catholic
 hre = no
 base_tax = 3

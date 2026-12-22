@@ -3,7 +3,7 @@
 owner = SAL
 controller = SAL
 add_core = SAL
-culture = salas
+culture = salense
 religion = catholic
 hre = no
 base_tax = 4

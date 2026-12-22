@@ -1,0 +1,20 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = coanes
+religion = catholic
+technology_group = western
+capital = 18 #Coaña
+fixed_capital = 18 #Coaña
+
+2026.1.1 = {
+	monarch = {
+		name = "Rosana"
+		dynasty = "González"
+		adm = 4
+		dip = 5
+		mil = 2
+		culture = coanes
+		religion = catholic
+		female = yes
+	}
+}

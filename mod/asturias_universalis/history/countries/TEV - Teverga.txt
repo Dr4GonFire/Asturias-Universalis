@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = tevergano
+religion = catholic
+technology_group = western
+capital = 72 #Teverga
+fixed_capital = 72 #Teverga
+
+2026.1.1 = {
+	monarch = {
+		name = "Adrián"
+		dynasty = "Gayo"
+		adm = 5
+		dip = 5
+		mil = 5
+		culture = tevergano
+		religion = catholic
+	}
+}

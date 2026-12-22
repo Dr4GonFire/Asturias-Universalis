@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = illanes
+religion = catholic
+technology_group = western
+capital = 29 #Illano
+fixed_capital = 29 #Illano
+
+2026.1.1 = {
+	monarch = {
+		name = "Iván"
+		dynasty = "Rodríguez"
+		adm = 3
+		dip = 5
+		mil = 4
+		culture = illanes
+		religion = catholic
+	}
+}

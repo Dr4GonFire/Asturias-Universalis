@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = onisense
+religion = catholic
+technology_group = western
+capital = 43 #Onís
+fixed_capital = 43 #Onís
+
+2026.1.1 = {
+	monarch = {
+		name = "José Manuel"
+		dynasty = "Abeledo"
+		adm = 5
+		dip = 2
+		mil = 4
+		culture = onisense
+		religion = catholic
+	}
+}

@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = vegadense
+religion = catholic
+technology_group = western
+capital = 74 #Vegadeo
+fixed_capital = 74 #Vegadeo
+
+2026.1.1 = {
+	monarch = {
+		name = "César"
+		dynasty = "Álvarez"
+		adm = 5
+		dip = 3
+		mil = 4
+		culture = vegadense
+		religion = catholic
+	}
+}

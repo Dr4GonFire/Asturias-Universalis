@@ -3,7 +3,7 @@
 owner = TAR
 controller = TAR
 add_core = TAR
-culture = taramundi
+culture = taramundes
 religion = catholic
 hre = no
 base_tax = 2

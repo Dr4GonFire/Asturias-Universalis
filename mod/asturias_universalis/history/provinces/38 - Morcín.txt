@@ -3,7 +3,7 @@
 owner = MOR
 controller = MOR
 add_core = MOR
-culture = morcin
+culture = morciniego
 religion = catholic
 hre = no
 base_tax = 4

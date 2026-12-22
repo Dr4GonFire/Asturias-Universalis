@@ -3,7 +3,7 @@
 owner = SOM
 controller = SOM
 add_core = SOM
-culture = somiedo
+culture = somedano
 religion = catholic
 hre = no
 base_tax = 3

@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = oscense_de_san_martin
+religion = catholic
+technology_group = western
+capital = 61 #San Martín de Oscos
+fixed_capital = 61 #San Martín de Oscos
+
+2026.1.1 = {
+	monarch = {
+		name = "Pedro"
+		dynasty = "Álvarez"
+		adm = 5
+		dip = 5
+		mil = 4
+		culture = oscense_de_san_martin
+		religion = catholic
+	}
+}

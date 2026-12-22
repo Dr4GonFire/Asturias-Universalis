@@ -3,7 +3,7 @@
 owner = PES
 controller = PES
 add_core = PES
-culture = pesoz
+culture = pesozano
 religion = catholic
 hre = no
 base_tax = 1

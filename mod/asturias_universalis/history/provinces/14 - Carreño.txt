@@ -3,7 +3,7 @@
 owner = CAE
 controller = CAE
 add_core = CAE
-culture = carreno
+culture = carrenense
 religion = catholic
 hre = no
 base_tax = 7

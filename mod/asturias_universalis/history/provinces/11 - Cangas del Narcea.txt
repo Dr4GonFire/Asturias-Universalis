@@ -3,7 +3,7 @@
 owner = CAG
 controller = CAG
 add_core = CAG
-culture = cangas_del_narcea
+culture = cangues_del_narcea
 religion = catholic
 hre = no
 base_tax = 6

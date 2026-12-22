@@ -3,7 +3,7 @@
 owner = ALE
 controller = ALE
 add_core = ALE
-culture = aller
+culture = allerano
 religion = catholic
 hre = no
 base_tax = 7

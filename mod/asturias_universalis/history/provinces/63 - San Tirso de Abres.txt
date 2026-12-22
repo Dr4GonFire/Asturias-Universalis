@@ -3,7 +3,7 @@
 owner = SAI
 controller = SAI
 add_core = SAI
-culture = san_tirso_de_abres
+culture = abrense
 religion = catholic
 hre = no
 base_tax = 1

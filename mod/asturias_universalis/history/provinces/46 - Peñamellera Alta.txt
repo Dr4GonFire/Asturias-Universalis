@@ -3,7 +3,7 @@
 owner = PEN
 controller = PEN
 add_core = PEN
-culture = penamellera_alta
+culture = penamellerano_alto
 religion = catholic
 hre = no
 base_tax = 2

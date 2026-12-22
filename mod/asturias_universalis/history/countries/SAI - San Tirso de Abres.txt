@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = abrense
+religion = catholic
+technology_group = western
+capital = 63 #San Tirso de Abres
+fixed_capital = 63 #San Tirso de Abres
+
+2026.1.1 = {
+	monarch = {
+		name = "Clemente"
+		dynasty = "Martínez"
+		adm = 5
+		dip = 4
+		mil = 3
+		culture = abrense
+		religion = catholic
+	}
+}

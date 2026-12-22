@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = cabranes
+religion = catholic
+technology_group = western
+capital = 9 #Cabranes
+fixed_capital = 9 #Cabranes
+
+2026.1.1 = {
+	monarch = {
+		name = "Gerardo"
+		dynasty = "Fabián"
+		adm = 3
+		dip = 3
+		mil = 4
+		culture = cabranes
+		religion = catholic
+	}
+}

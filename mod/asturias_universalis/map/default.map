@@ -1,7 +1,7 @@
 width = 2560
 height = 1280
 
-max_provinces = 92
+max_provinces = 93
 sea_starts = {
 	79 80 81 82 83
 }

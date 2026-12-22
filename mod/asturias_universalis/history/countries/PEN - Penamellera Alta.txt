@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = penamellerano_alto
+religion = catholic
+technology_group = western
+capital = 46 #Peñamellera Alta
+fixed_capital = 46 #Peñamellera Alta
+
+2026.1.1 = {
+	monarch = {
+		name = "José Antonio"
+		dynasty = "Roque"
+		adm = 3
+		dip = 4
+		mil = 5
+		culture = penamellerano_alto
+		religion = catholic
+	}
+}

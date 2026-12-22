@@ -316,3 +316,7 @@ yernes_y_tameza_area = {
 	78
 }
 
+covadonga_area = {
+	92
+}
+

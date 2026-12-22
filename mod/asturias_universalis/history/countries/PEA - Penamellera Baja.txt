@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = penamellerano_bajo
+religion = catholic
+technology_group = western
+capital = 47 #Peñamellera Baja
+fixed_capital = 47 #Peñamellera Baja
+
+2026.1.1 = {
+	monarch = {
+		name = "José Manuel"
+		dynasty = "Fernández"
+		adm = 2
+		dip = 3
+		mil = 3
+		culture = penamellerano_bajo
+		religion = catholic
+	}
+}

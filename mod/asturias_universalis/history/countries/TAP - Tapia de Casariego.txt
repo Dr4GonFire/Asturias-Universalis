@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = tapiego
+religion = catholic
+technology_group = western
+capital = 70 #Tapia de Casariego
+fixed_capital = 70 #Tapia de Casariego
+
+2026.1.1 = {
+	monarch = {
+		name = "Pedro"
+		dynasty = "Fernández"
+		adm = 5
+		dip = 3
+		mil = 5
+		culture = tapiego
+		religion = catholic
+	}
+}

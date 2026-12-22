@@ -3,7 +3,7 @@
 owner = SAO
 controller = SAO
 add_core = SAO
-culture = santo_adriano
+culture = adrianense
 religion = catholic
 hre = no
 base_tax = 1

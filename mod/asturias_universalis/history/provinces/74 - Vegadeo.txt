@@ -3,7 +3,7 @@
 owner = VEG
 controller = VEG
 add_core = VEG
-culture = vegadeo
+culture = vegadense
 religion = catholic
 hre = no
 base_tax = 5

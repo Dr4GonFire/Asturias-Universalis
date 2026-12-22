@@ -1,5 +1,6 @@
 government = theocracy
-primary_culture = oviedo
+primary_culture = cangues_de_onis
 religion = catholic
 technology_group = western
-capital = 44
+capital = 92 #Covadonga
+fixed_capital = 92 #Covadonga

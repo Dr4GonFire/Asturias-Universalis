@@ -3,7 +3,7 @@
 owner = GRN
 controller = GRN
 add_core = GRN
-culture = grandas_de_salime
+culture = grandales
 religion = catholic
 hre = no
 base_tax = 3

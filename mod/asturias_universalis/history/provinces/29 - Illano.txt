@@ -3,7 +3,7 @@
 owner = ILL
 controller = ILL
 add_core = ILL
-culture = illano
+culture = illanes
 religion = catholic
 hre = no
 base_tax = 1

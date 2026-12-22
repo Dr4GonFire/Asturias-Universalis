@@ -3,7 +3,7 @@
 owner = CAN
 controller = CAN
 add_core = CAN
-culture = candamo
+culture = candamin
 religion = catholic
 hre = no
 base_tax = 3

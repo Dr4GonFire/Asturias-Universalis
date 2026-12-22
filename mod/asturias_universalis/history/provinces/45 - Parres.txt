@@ -3,7 +3,7 @@
 owner = PAR
 controller = PAR
 add_core = PAR
-culture = parres
+culture = parresano
 religion = catholic
 hre = no
 base_tax = 4

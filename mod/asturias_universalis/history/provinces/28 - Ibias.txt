@@ -3,7 +3,7 @@
 owner = IBI
 controller = IBI
 add_core = IBI
-culture = ibias
+culture = ibiense
 religion = catholic
 hre = no
 base_tax = 3

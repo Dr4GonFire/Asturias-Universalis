@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = mierense
+religion = catholic
+technology_group = western
+capital = 37 #Mieres
+fixed_capital = 37 #Mieres
+
+2026.1.1 = {
+	monarch = {
+		name = "Aníbal"
+		dynasty = "Vázquez"
+		adm = 3
+		dip = 2
+		mil = 4
+		culture = mierense
+		religion = catholic
+	}
+}

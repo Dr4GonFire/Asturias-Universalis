@@ -3,7 +3,7 @@
 owner = ILA
 controller = ILA
 add_core = ILA
-culture = illas
+culture = illense
 religion = catholic
 hre = no
 base_tax = 3

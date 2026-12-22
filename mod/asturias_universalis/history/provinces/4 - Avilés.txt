@@ -3,7 +3,7 @@
 owner = AVI
 controller = AVI
 add_core = AVI
-culture = aviles
+culture = avilesino
 religion = catholic
 hre = no
 base_tax = 16

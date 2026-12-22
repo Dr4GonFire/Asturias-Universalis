@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = cangues_del_narcea
+religion = catholic
+technology_group = western
+capital = 11 #Cangas del Narcea
+fixed_capital = 11 #Cangas del Narcea
+
+2026.1.1 = {
+	monarch = {
+		name = "José Luis"
+		dynasty = "Fontaniella"
+		adm = 5
+		dip = 5
+		mil = 3
+		culture = cangues_del_narcea
+		religion = catholic
+	}
+}

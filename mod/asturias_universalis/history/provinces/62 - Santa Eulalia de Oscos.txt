@@ -3,7 +3,7 @@
 owner = SAT
 controller = SAT
 add_core = SAT
-culture = santa_eulalia_de_oscos
+culture = oscense_de_santa_eulalia
 religion = catholic
 hre = no
 base_tax = 1

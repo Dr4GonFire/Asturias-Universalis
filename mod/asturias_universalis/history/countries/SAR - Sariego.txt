@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = sariegano
+religion = catholic
+technology_group = western
+capital = 65 #Sariego
+fixed_capital = 65 #Sariego
+
+2026.1.1 = {
+	monarch = {
+		name = "Saúl"
+		dynasty = "Bastián"
+		adm = 2
+		dip = 5
+		mil = 5
+		culture = sariegano
+		religion = catholic
+	}
+}

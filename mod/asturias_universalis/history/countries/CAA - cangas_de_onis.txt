@@ -1,6 +1,0 @@
-government = monarchy
-add_government_reform = feudalism_reform
-primary_culture = cangas_de_onis
-religion = catholic
-technology_group = western
-capital = 12 #Cangas de Onís

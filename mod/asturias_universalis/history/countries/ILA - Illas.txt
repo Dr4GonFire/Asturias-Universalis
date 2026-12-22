@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = illense
+religion = catholic
+technology_group = western
+capital = 30 #Illas
+fixed_capital = 30 #Illas
+
+2026.1.1 = {
+	monarch = {
+		name = "Alberto"
+		dynasty = "Tirador"
+		adm = 4
+		dip = 5
+		mil = 5
+		culture = illense
+		religion = catholic
+	}
+}

@@ -3,7 +3,7 @@
 owner = NAI
 controller = NAI
 add_core = NAI
-culture = navia
+culture = naviego
 religion = catholic
 hre = no
 base_tax = 5

@@ -3,7 +3,7 @@
 owner = PRA
 controller = PRA
 add_core = PRA
-culture = pravia
+culture = pravianes
 religion = catholic
 hre = no
 base_tax = 5

@@ -1,0 +1,20 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = pesozano
+religion = catholic
+technology_group = western
+capital = 48 #Pesoz
+fixed_capital = 48 #Pesoz
+
+2026.1.1 = {
+	monarch = {
+		name = "Lucía"
+		dynasty = "Villanueva"
+		adm = 3
+		dip = 4
+		mil = 4
+		culture = pesozano
+		religion = catholic
+		female = yes
+	}
+}

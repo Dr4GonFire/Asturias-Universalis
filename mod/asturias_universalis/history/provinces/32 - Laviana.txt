@@ -3,7 +3,7 @@
 owner = LAV
 controller = LAV
 add_core = LAV
-culture = laviana
+culture = lavianes
 religion = catholic
 hre = no
 base_tax = 7

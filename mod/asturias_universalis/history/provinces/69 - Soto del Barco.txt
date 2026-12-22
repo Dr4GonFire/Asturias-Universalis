@@ -3,7 +3,7 @@
 owner = SOT
 controller = SOT
 add_core = SOT
-culture = soto_del_barco
+culture = sotobarquense
 religion = catholic
 hre = no
 base_tax = 4

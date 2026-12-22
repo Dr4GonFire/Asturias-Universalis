@@ -1,0 +1,20 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = francotano
+religion = catholic
+technology_group = western
+capital = 23 #El Franco
+fixed_capital = 23 #El Franco
+
+2026.1.1 = {
+	monarch = {
+		name = "Cecilia"
+		dynasty = "Pérez"
+		adm = 2
+		dip = 3
+		mil = 3
+		culture = francotano
+		religion = catholic
+		female = yes
+	}
+}

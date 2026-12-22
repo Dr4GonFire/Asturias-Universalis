@@ -3,7 +3,7 @@
 owner = COL
 controller = COL
 add_core = COL
-culture = colunga
+culture = colunguense
 religion = catholic
 hre = no
 base_tax = 3

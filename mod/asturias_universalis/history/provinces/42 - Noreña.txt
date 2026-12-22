@@ -3,7 +3,7 @@
 owner = NOR
 controller = NOR
 add_core = NOR
-culture = norena
+culture = norenense
 religion = catholic
 hre = no
 base_tax = 4

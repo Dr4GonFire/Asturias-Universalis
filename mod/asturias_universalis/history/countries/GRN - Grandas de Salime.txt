@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = grandales
+religion = catholic
+technology_group = western
+capital = 27 #Grandas de Salime
+fixed_capital = 27 #Grandas de Salime
+
+2026.1.1 = {
+	monarch = {
+		name = "Eustaquio"
+		dynasty = "Revilla"
+		adm = 5
+		dip = 5
+		mil = 4
+		culture = grandales
+		religion = catholic
+	}
+}

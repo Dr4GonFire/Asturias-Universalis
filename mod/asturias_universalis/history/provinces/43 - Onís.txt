@@ -3,7 +3,7 @@
 owner = ONI
 controller = ONI
 add_core = ONI
-culture = onis
+culture = onisense
 religion = catholic
 hre = no
 base_tax = 3

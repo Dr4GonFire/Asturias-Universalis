@@ -3,7 +3,7 @@
 owner = LLN
 controller = LLN
 add_core = LLN
-culture = llanes
+culture = llanisco
 religion = catholic
 hre = no
 base_tax = 7

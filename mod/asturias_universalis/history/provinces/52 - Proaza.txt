@@ -3,7 +3,7 @@
 owner = PRO
 controller = PRO
 add_core = PRO
-culture = proaza
+culture = proaces
 religion = catholic
 hre = no
 base_tax = 2

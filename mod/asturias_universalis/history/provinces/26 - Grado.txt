@@ -3,7 +3,7 @@
 owner = GRA
 controller = GRA
 add_core = GRA
-culture = grado
+culture = gradense
 religion = catholic
 hre = no
 base_tax = 6

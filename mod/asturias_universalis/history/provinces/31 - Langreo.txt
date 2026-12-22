@@ -3,7 +3,7 @@
 owner = LAN
 controller = LAN
 add_core = LAN
-culture = langreo
+culture = langreano
 religion = catholic
 hre = no
 base_tax = 11

@@ -1,0 +1,20 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = tinetense
+religion = catholic
+technology_group = western
+capital = 73 #Tineo
+fixed_capital = 73 #Tineo
+
+2026.1.1 = {
+	monarch = {
+		name = "Montserrat"
+		dynasty = "Fernández"
+		adm = 2
+		dip = 5
+		mil = 4
+		culture = tinetense
+		religion = catholic
+		female = yes
+	}
+}

@@ -3,7 +3,7 @@
 owner = BEL
 controller = BEL
 add_core = BEL
-culture = belmonte_de_miranda
+culture = belmontino
 religion = catholic
 hre = no
 base_tax = 2

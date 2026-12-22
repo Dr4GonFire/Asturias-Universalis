@@ -3,7 +3,7 @@
 owner = VIY
 controller = VIY
 add_core = VIY
-culture = villayon
+culture = villayones
 religion = catholic
 hre = no
 base_tax = 3

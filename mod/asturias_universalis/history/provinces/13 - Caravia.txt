@@ -3,7 +3,7 @@
 owner = CAV
 controller = CAV
 add_core = CAV
-culture = caravia
+culture = caraviego
 religion = catholic
 hre = no
 base_tax = 2

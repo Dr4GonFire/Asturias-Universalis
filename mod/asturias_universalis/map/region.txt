@@ -81,6 +81,7 @@ asturias_region = {
 		villaviciosa_area
 		villayon_area
 		yernes_y_tameza_area
+		covadonga_area
 	}
 }
 

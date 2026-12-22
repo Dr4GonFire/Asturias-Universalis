@@ -3,7 +3,7 @@
 owner = DEG
 controller = DEG
 add_core = DEG
-culture = degana
+culture = deganes
 religion = catholic
 hre = no
 base_tax = 3

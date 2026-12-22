@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = pilones
+religion = catholic
+technology_group = western
+capital = 49 #Piloña
+fixed_capital = 49 #Piloña
+
+2026.1.1 = {
+	monarch = {
+		name = "Iván"
+		dynasty = "Allende"
+		adm = 5
+		dip = 2
+		mil = 4
+		culture = pilones
+		religion = catholic
+	}
+}

@@ -3,7 +3,7 @@
 owner = ALL
 controller = ALL
 add_core = ALL
-culture = allande
+culture = allandes
 religion = catholic
 hre = no
 base_tax = 2

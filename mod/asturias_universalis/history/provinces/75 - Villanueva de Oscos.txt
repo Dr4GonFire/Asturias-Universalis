@@ -3,7 +3,7 @@
 owner = VIL
 controller = VIL
 add_core = VIL
-culture = villanueva_de_oscos
+culture = oscense_de_villanueva
 religion = catholic
 hre = no
 base_tax = 1

@@ -3,7 +3,7 @@
 owner = YER
 controller = YER
 add_core = YER
-culture = yernes_y_tameza
+culture = tamezano
 religion = catholic
 hre = no
 base_tax = 1

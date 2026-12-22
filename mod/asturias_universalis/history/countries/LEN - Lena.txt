@@ -1,0 +1,20 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = lenense
+religion = catholic
+technology_group = western
+capital = 33 #Lena
+fixed_capital = 33 #Lena
+
+2026.1.1 = {
+	monarch = {
+		name = "Gemma"
+		dynasty = "Álvarez"
+		adm = 2
+		dip = 5
+		mil = 3
+		culture = lenense
+		religion = catholic
+		female = yes
+	}
+}

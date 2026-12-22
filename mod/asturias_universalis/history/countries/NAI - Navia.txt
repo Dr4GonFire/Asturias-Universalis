@@ -1,0 +1,20 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = naviego
+religion = catholic
+technology_group = western
+capital = 41 #Navia
+fixed_capital = 41 #Navia
+
+2026.1.1 = {
+	monarch = {
+		name = "Ana Isabel"
+		dynasty = "Fernández"
+		adm = 3
+		dip = 5
+		mil = 5
+		culture = naviego
+		religion = catholic
+		female = yes
+	}
+}

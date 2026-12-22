@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = cudillerense
+religion = catholic
+technology_group = western
+capital = 21 #Cudillero
+fixed_capital = 21 #Cudillero
+
+2026.1.1 = {
+	monarch = {
+		name = "Carlos"
+		dynasty = "Valle"
+		adm = 2
+		dip = 4
+		mil = 5
+		culture = cudillerense
+		religion = catholic
+	}
+}

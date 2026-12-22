@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = oscense_de_santa_eulalia
+religion = catholic
+technology_group = western
+capital = 62 #Santa Eulalia de Oscos
+fixed_capital = 62 #Santa Eulalia de Oscos
+
+2026.1.1 = {
+	monarch = {
+		name = "Marcos"
+		dynasty = "Niño"
+		adm = 2
+		dip = 5
+		mil = 3
+		culture = oscense_de_santa_eulalia
+		religion = catholic
+	}
+}

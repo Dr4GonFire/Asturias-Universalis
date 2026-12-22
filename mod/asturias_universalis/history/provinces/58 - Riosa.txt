@@ -3,7 +3,7 @@
 owner = RIO
 controller = RIO
 add_core = RIO
-culture = riosa
+culture = riosano
 religion = catholic
 hre = no
 base_tax = 3

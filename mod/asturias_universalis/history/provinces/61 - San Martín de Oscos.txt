@@ -3,7 +3,7 @@
 owner = SAM
 controller = SAM
 add_core = SAM
-culture = san_martin_de_oscos
+culture = oscense_de_san_martin
 religion = catholic
 hre = no
 base_tax = 1

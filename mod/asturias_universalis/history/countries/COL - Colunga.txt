@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = colunguense
+religion = catholic
+technology_group = western
+capital = 19 #Colunga
+fixed_capital = 19 #Colunga
+
+2026.1.1 = {
+	monarch = {
+		name = "José Ángel"
+		dynasty = "Toyos"
+		adm = 4
+		dip = 4
+		mil = 3
+		culture = colunguense
+		religion = catholic
+	}
+}

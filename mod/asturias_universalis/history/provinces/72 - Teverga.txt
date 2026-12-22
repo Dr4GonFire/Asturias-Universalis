@@ -3,7 +3,7 @@
 owner = TEV
 controller = TEV
 add_core = TEV
-culture = teverga
+culture = tevergano
 religion = catholic
 hre = no
 base_tax = 2

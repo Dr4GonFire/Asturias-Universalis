@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = taramundes
+religion = catholic
+technology_group = western
+capital = 71 #Taramundi
+fixed_capital = 71 #Taramundi
+
+2026.1.1 = {
+	monarch = {
+		name = "César"
+		dynasty = "Villabrille"
+		adm = 2
+		dip = 3
+		mil = 2
+		culture = taramundes
+		religion = catholic
+	}
+}

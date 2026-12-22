@@ -3,7 +3,7 @@
 owner = MUR
 controller = MUR
 add_core = MUR
-culture = muros_de_nalon
+culture = murense
 religion = catholic
 hre = no
 base_tax = 3

@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = deganes
+religion = catholic
+technology_group = western
+capital = 22 #Degaña
+fixed_capital = 22 #Degaña
+
+2026.1.1 = {
+	monarch = {
+		name = "Óscar"
+		dynasty = "Ancares"
+		adm = 3
+		dip = 4
+		mil = 3
+		culture = deganes
+		religion = catholic
+	}
+}

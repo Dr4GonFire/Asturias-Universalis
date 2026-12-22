@@ -3,7 +3,7 @@
 owner = PIL
 controller = PIL
 add_core = PIL
-culture = pilona
+culture = pilones
 religion = catholic
 hre = no
 base_tax = 6

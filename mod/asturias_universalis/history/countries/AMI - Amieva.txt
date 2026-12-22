@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = amievano
+religion = catholic
+technology_group = western
+capital = 3 #Amieva
+fixed_capital = 3 #Amieva
+
+2026.1.1 = {
+	monarch = {
+		name = "Carlos"
+		dynasty = "Salazar"
+		adm = 4
+		dip = 2
+		mil = 3
+		culture = amievano
+		religion = catholic
+	}
+}

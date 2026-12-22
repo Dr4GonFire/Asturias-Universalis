@@ -3,7 +3,7 @@
 owner = CAO
 controller = CAO
 add_core = CAO
-culture = castropol
+culture = castropolense
 religion = catholic
 hre = no
 base_tax = 3

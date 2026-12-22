@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = lavianes
+religion = catholic
+technology_group = western
+capital = 32 #Laviana
+fixed_capital = 32 #Laviana
+
+2026.1.1 = {
+	monarch = {
+		name = "Julio"
+		dynasty = "García"
+		adm = 4
+		dip = 5
+		mil = 4
+		culture = lavianes
+		religion = catholic
+	}
+}

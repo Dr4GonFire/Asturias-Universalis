@@ -3,7 +3,7 @@
 owner = CAA
 controller = CAA
 add_core = CAA
-culture = cangas_de_onis
+culture = cangues_de_onis
 religion = catholic
 hre = no
 base_tax = 5

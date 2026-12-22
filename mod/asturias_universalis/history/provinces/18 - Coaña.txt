@@ -3,7 +3,7 @@
 owner = COA
 controller = COA
 add_core = COA
-culture = coana
+culture = coanes
 religion = catholic
 hre = no
 base_tax = 4

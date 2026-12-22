@@ -3,7 +3,7 @@
 owner = BOA
 controller = BOA
 add_core = BOA
-culture = boal
+culture = boales
 religion = catholic
 hre = no
 base_tax = 2

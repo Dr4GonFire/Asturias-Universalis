@@ -3,7 +3,7 @@
 owner = GIJ
 controller = GIJ
 add_core = GIJ
-culture = gijon
+culture = gijones
 religion = catholic
 hre = no
 base_tax = 29

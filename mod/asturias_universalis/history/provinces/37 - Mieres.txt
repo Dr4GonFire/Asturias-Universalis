@@ -3,7 +3,7 @@
 owner = MIE
 controller = MIE
 add_core = MIE
-culture = mieres
+culture = mierense
 religion = catholic
 hre = no
 base_tax = 12

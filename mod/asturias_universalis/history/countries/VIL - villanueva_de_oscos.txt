@@ -1,6 +1,0 @@
-government = monarchy
-add_government_reform = feudalism_reform
-primary_culture = villanueva_de_oscos
-religion = catholic
-technology_group = western
-capital = 75 #Villanueva de Oscos

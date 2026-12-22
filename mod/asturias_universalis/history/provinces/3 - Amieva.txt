@@ -3,7 +3,7 @@
 owner = AMI
 controller = AMI
 add_core = AMI
-culture = amieva
+culture = amievano
 religion = catholic
 hre = no
 base_tax = 2

@@ -1,8 +1,0 @@
-government = monarchy
-add_government_reform = feudalism_reform
-primary_culture = gijon
-religion = catholic
-technology_group = western
-capital = 24 #Gijón
-fixed_capital = 24 #Gijón
-historical_rival = OVI

@@ -3,7 +3,7 @@
 owner = GOZ
 controller = GOZ
 add_core = GOZ
-culture = gozon
+culture = gozoniego
 religion = catholic
 hre = no
 base_tax = 7

@@ -5,42 +5,42 @@ asturian = {
 	female_names = { Isabel Juana María Urraca Jimena Leonor Sancha Teresa Mencía Elvira Munia Gaudiosa }
 	dynasty_names = { "de Valdés" "de Miranda" "de Quirós" "de Navia" "de Bernaldo" "de Llano" "de Argüelles" "de Cienfuegos" "de Carreño" "de Solís" "de Valdés-Salas" "de Tineo" "de Lena" "de Estrada" }
 
-	allande = {
+	allandes = {
 		primary = ALL
 		country = { }
 		province = { }
 	}
-	aller = {
+	allerano = {
 		primary = ALE
 		country = { }
 		province = { }
 	}
-	amieva = {
+	amievano = {
 		primary = AMI
 		country = { }
 		province = { }
 	}
-	aviles = {
+	avilesino = {
 		primary = AVI
 		country = { }
 		province = { }
 	}
-	belmonte_de_miranda = {
+	belmontino = {
 		primary = BEL
 		country = { }
 		province = { }
 	}
-	bimenes = {
+	bimenense = {
 		primary = BIM
 		country = { }
 		province = { }
 	}
-	boal = {
+	boales = {
 		primary = BOA
 		country = { }
 		province = { }
 	}
-	cabrales = {
+	cabraliego = {
 		primary = CAB
 		country = { }
 		province = { }
@@ -50,347 +50,347 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	candamo = {
+	candamin = {
 		primary = CAN
 		country = { }
 		province = { }
 	}
-	cangas_del_narcea = {
+	cangues_del_narcea = {
 		primary = CAG
 		country = { }
 		province = { }
 	}
-	cangas_de_onis = {
+	cangues_de_onis = {
 		primary = CAA
 		country = { }
 		province = { }
 	}
-	caravia = {
+	caraviego = {
 		primary = CAV
 		country = { }
 		province = { }
 	}
-	carreno = {
+	carrenense = {
 		primary = CAE
 		country = { }
 		province = { }
 	}
-	caso = {
+	casin = {
 		primary = CAS
 		country = { }
 		province = { }
 	}
-	castrillon = {
+	castrillonense = {
 		primary = CAT
 		country = { }
 		province = { }
 	}
-	castropol = {
+	castropolense = {
 		primary = CAO
 		country = { }
 		province = { }
 	}
-	coana = {
+	coanes = {
 		primary = COA
 		country = { }
 		province = { }
 	}
-	colunga = {
+	colunguense = {
 		primary = COL
 		country = { }
 		province = { }
 	}
-	corvera_de_asturias = {
+	corverano = {
 		primary = COR
 		country = { }
 		province = { }
 	}
-	cudillero = {
+	cudillerense = {
 		primary = CUD
 		country = { }
 		province = { }
 	}
-	degana = {
+	deganes = {
 		primary = DEG
 		country = { }
 		province = { }
 	}
-	el_franco = {
+	francotano = {
 		primary = ELF
 		country = { }
 		province = { }
 	}
-	gijon = {
+	gijones = {
 		primary = GIJ
 		country = { }
 		province = { }
 	}
-	gozon = {
+	gozoniego = {
 		primary = GOZ
 		country = { }
 		province = { }
 	}
-	grado = {
+	gradense = {
 		primary = GRA
 		country = { }
 		province = { }
 	}
-	grandas_de_salime = {
+	grandales = {
 		primary = GRN
 		country = { }
 		province = { }
 	}
-	ibias = {
+	ibiense = {
 		primary = IBI
 		country = { }
 		province = { }
 	}
-	illano = {
+	illanes = {
 		primary = ILL
 		country = { }
 		province = { }
 	}
-	illas = {
+	illense = {
 		primary = ILA
 		country = { }
 		province = { }
 	}
-	langreo = {
+	langreano = {
 		primary = LAN
 		country = { }
 		province = { }
 	}
-	laviana = {
+	lavianes = {
 		primary = LAV
 		country = { }
 		province = { }
 	}
-	lena = {
+	lenense = {
 		primary = LEN
 		country = { }
 		province = { }
 	}
-	valdes = {
+	valdesano = {
 		primary = VAL
 		country = { }
 		province = { }
 	}
-	llanera = {
+	llanerense = {
 		primary = LLA
 		country = { }
 		province = { }
 	}
-	llanes = {
+	llanisco = {
 		primary = LLN
 		country = { }
 		province = { }
 	}
-	mieres = {
+	mierense = {
 		primary = MIE
 		country = { }
 		province = { }
 	}
-	morcin = {
+	morciniego = {
 		primary = MOR
 		country = { }
 		province = { }
 	}
-	muros_de_nalon = {
+	murense = {
 		primary = MUR
 		country = { }
 		province = { }
 	}
-	nava = {
+	navense = {
 		primary = NAV
 		country = { }
 		province = { }
 	}
-	navia = {
+	naviego = {
 		primary = NAI
 		country = { }
 		province = { }
 	}
-	norena = {
+	norenense = {
 		primary = NOR
 		country = { }
 		province = { }
 	}
-	onis = {
+	onisense = {
 		primary = ONI
 		country = { }
 		province = { }
 	}
-	oviedo = {
+	ovetense = {
 		primary = OVI
 		country = { }
 		province = { }
 	}
-	parres = {
+	parresano = {
 		primary = PAR
 		country = { }
 		province = { }
 	}
-	penamellera_alta = {
+	penamellerano_alto = {
 		primary = PEN
 		country = { }
 		province = { }
 	}
-	penamellera_baja = {
+	penamellerano_bajo = {
 		primary = PEA
 		country = { }
 		province = { }
 	}
-	pesoz = {
+	pesozano = {
 		primary = PES
 		country = { }
 		province = { }
 	}
-	pilona = {
+	pilones = {
 		primary = PIL
 		country = { }
 		province = { }
 	}
-	ponga = {
+	pongueto = {
 		primary = PON
 		country = { }
 		province = { }
 	}
-	pravia = {
+	pravianes = {
 		primary = PRA
 		country = { }
 		province = { }
 	}
-	proaza = {
+	proaces = {
 		primary = PRO
 		country = { }
 		province = { }
 	}
-	quiros = {
+	quirosano = {
 		primary = QUI
 		country = { }
 		province = { }
 	}
-	las_regueras = {
+	reguerano = {
 		primary = LAS
 		country = { }
 		province = { }
 	}
-	ribadedeva = {
+	ribadedevano = {
 		primary = RIB
 		country = { }
 		province = { }
 	}
-	ribadesella = {
+	riosellano = {
 		primary = RIA
 		country = { }
 		province = { }
 	}
-	ribera_de_arriba = {
+	riberano = {
 		primary = RIE
 		country = { }
 		province = { }
 	}
-	riosa = {
+	riosano = {
 		primary = RIO
 		country = { }
 		province = { }
 	}
-	salas = {
+	salense = {
 		primary = SAL
 		country = { }
 		province = { }
 	}
-	san_martin_del_rey_aurelio = {
+	maureliano = {
 		primary = SAN
 		country = { }
 		province = { }
 	}
-	san_martin_de_oscos = {
+	oscense_de_san_martin = {
 		primary = SAM
 		country = { }
 		province = { }
 	}
-	santa_eulalia_de_oscos = {
+	oscense_de_santa_eulalia = {
 		primary = SAT
 		country = { }
 		province = { }
 	}
-	san_tirso_de_abres = {
+	abrense = {
 		primary = SAI
 		country = { }
 		province = { }
 	}
-	santo_adriano = {
+	adrianense = {
 		primary = SAO
 		country = { }
 		province = { }
 	}
-	sariego = {
+	sariegano = {
 		primary = SAR
 		country = { }
 		province = { }
 	}
-	siero = {
+	sierense = {
 		primary = SIE
 		country = { }
 		province = { }
 	}
-	sobrescobio = {
+	sobrescobiense = {
 		primary = SOB
 		country = { }
 		province = { }
 	}
-	somiedo = {
+	somedano = {
 		primary = SOM
 		country = { }
 		province = { }
 	}
-	soto_del_barco = {
+	sotobarquense = {
 		primary = SOT
 		country = { }
 		province = { }
 	}
-	tapia_de_casariego = {
+	tapiego = {
 		primary = TAP
 		country = { }
 		province = { }
 	}
-	taramundi = {
+	taramundes = {
 		primary = TAR
 		country = { }
 		province = { }
 	}
-	teverga = {
+	tevergano = {
 		primary = TEV
 		country = { }
 		province = { }
 	}
-	tineo = {
+	tinetense = {
 		primary = TIN
 		country = { }
 		province = { }
 	}
-	vegadeo = {
+	vegadense = {
 		primary = VEG
 		country = { }
 		province = { }
 	}
-	villanueva_de_oscos = {
+	oscense_de_villanueva = {
 		primary = VIL
 		country = { }
 		province = { }
 	}
-	villaviciosa = {
+	maliayo = {
 		primary = VIA
 		country = { }
 		province = { }
 	}
-	villayon = {
+	villayones = {
 		primary = VIY
 		country = { }
 		province = { }
 	}
-	yernes_y_tameza = {
+	tamezano = {
 		primary = YER
 		country = { }
 		province = { }

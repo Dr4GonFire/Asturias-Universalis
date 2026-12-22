@@ -3,7 +3,7 @@
 owner = OVI
 controller = OVI
 add_core = OVI
-culture = oviedo
+culture = ovetense
 religion = catholic
 hre = no
 base_tax = 27

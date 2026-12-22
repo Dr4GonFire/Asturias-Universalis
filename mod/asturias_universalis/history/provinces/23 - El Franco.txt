@@ -3,7 +3,7 @@
 owner = ELF
 controller = ELF
 add_core = ELF
-culture = el_franco
+culture = francotano
 religion = catholic
 hre = no
 base_tax = 4

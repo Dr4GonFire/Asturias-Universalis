@@ -3,7 +3,7 @@
 owner = SOB
 controller = SOB
 add_core = SOB
-culture = sobrescobio
+culture = sobrescobiense
 religion = catholic
 hre = no
 base_tax = 3

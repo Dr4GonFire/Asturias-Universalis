@@ -3,7 +3,7 @@
 owner = QUI
 controller = QUI
 add_core = QUI
-culture = quiros
+culture = quirosano
 religion = catholic
 hre = no
 base_tax = 2

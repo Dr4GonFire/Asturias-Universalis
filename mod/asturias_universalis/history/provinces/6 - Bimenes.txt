@@ -3,7 +3,7 @@
 owner = BIM
 controller = BIM
 add_core = BIM
-culture = bimenes
+culture = bimenense
 religion = catholic
 hre = no
 base_tax = 3

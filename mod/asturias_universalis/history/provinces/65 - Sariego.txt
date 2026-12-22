@@ -3,7 +3,7 @@
 owner = SAR
 controller = SAR
 add_core = SAR
-culture = sariego
+culture = sariegano
 religion = catholic
 hre = no
 base_tax = 2

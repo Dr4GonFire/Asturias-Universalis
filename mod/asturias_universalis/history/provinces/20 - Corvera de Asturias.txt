@@ -3,7 +3,7 @@
 owner = COR
 controller = COR
 add_core = COR
-culture = corvera_de_asturias
+culture = corverano
 religion = catholic
 hre = no
 base_tax = 7

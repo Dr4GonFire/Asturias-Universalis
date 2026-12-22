@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = belmontino
+religion = catholic
+technology_group = western
+capital = 5 #Belmonte de Miranda
+fixed_capital = 5 #Belmonte de Miranda
+
+2026.1.1 = {
+	monarch = {
+		name = "Gilberto"
+		dynasty = "Alonso"
+		adm = 2
+		dip = 3
+		mil = 2
+		culture = belmontino
+		religion = catholic
+	}
+}

@@ -1,6 +1,0 @@
-government = monarchy
-add_government_reform = feudalism_reform
-primary_culture = cangas_del_narcea
-religion = catholic
-technology_group = western
-capital = 11 #Cangas del Narcea

@@ -3,7 +3,7 @@
 owner = TIN
 controller = TIN
 add_core = TIN
-culture = tineo
+culture = tinetense
 religion = catholic
 hre = no
 base_tax = 5

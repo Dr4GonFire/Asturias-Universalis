@@ -3,7 +3,7 @@
 owner = PON
 controller = PON
 add_core = PON
-culture = ponga
+culture = pongueto
 religion = catholic
 hre = no
 base_tax = 2

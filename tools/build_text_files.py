@@ -6,6 +6,8 @@ Writes map/*.txt, map/trees.bmp, map/world_normal.bmp, map/terrain/colormap_*.dd
 """
 import csv, re, sys, math, colorsys, unicodedata, pathlib, struct
 import numpy as np
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import concejo_data as CD
 from PIL import Image
 from scipy import ndimage as ndi
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -19,7 +21,7 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "_", s).strip("_")
 
 rows = list(csv.DictReader(open(ROOT / "data/processed/provinces_78.csv", encoding="utf-8")))
-N = len(rows); SEA = list(range(79, 84)); WASTE = list(range(84, 92)); LAST = 91
+N = len(rows); SEA = list(range(79, 84)); WASTE = list(range(84, 92)); COV = 92; LAST = 92
 # ---- decode provinces.bmp
 img = np.array(Image.open(MAP / "provinces.bmp").convert("RGB")); H, W, _ = img.shape
 key = (img[..., 0].astype(np.int32) << 16) | (img[..., 1].astype(np.int32) << 8) | img[..., 2]
@@ -29,7 +31,7 @@ lut = {k: v for k, v in col.items()}
 ids = np.zeros((H, W), np.int32)
 for k, v in lut.items(): ids[key == k] = v
 assert (ids > 0).all()
-sea_mask = np.isin(ids, SEA); land_mask = (ids >= 1) & (ids <= 78)
+sea_mask = np.isin(ids, SEA); land_mask = ((ids >= 1) & (ids <= 78)) | (ids == COV)
 
 # ---- tags: 3 letters, unique, derived from the concejo name
 tags, used = {}, {"REB", "PIR", "NAT"}
@@ -40,14 +42,21 @@ for r in rows:
         if len(c) == 3 and c.isalpha() and c not in used: used.add(c); tags[int(r["province_id"])] = c; break
     else: raise SystemExit("no tag for " + r["concejo"])
 names = {int(r["province_id"]): r["concejo"] for r in rows}
-sl = {i: slug(n) for i, n in names.items()}
+sl = {i: slug(n) for i, n in names.items()}           # slug of the concejo (areas, localisation keys)
+names[COV] = "Covadonga"; sl[COV] = "covadonga"
+cult = {i: slug(CD.DEMONYM[names[i]]) for i in range(1, 79)}   # culture key = slug of the demonym
+cult_name = {i: CD.DEMONYM[names[i]] for i in range(1, 79)}
+fname = {i: CD.ascii_name(names[i]) for i in range(1, 79)}     # "Cangas de Onis"
+# start from clean country dirs so old lowercase file names do not linger
+for d_ in ("common/countries", "history/countries"):
+    for f_ in (MOD / d_).glob("*.txt"): f_.unlink()
 
 # ---- map files
-w("map/continent.txt", "europe = {\n\t" + " ".join(str(i) for i in range(1, 79)) + "\n}\n")
-areas = "".join(f"{sl[i]}_area = {{\n\t{i}\n}}\n\n" for i in range(1, 79))
+w("map/continent.txt", "europe = {\n\t" + " ".join(str(i) for i in range(1, 79)) + f" {COV}\n}}\n")
+areas = "".join(f"{sl[i]}_area = {{\n\t{i}\n}}\n\n" for i in list(range(1, 79)) + [COV])
 w("map/area.txt", "# One area per concejo for now (comarca grouping = open decision D7)\n\n"
   "cantabrian_sea_area = {\n\t" + " ".join(map(str, SEA)) + "\n}\n\n" + areas)
-w("map/region.txt", "random_new_world_region = {\n}\n\nasturias_region = {\n\tareas = {\n" + "".join(f"\t\t{sl[i]}_area\n" for i in range(1, 79)) + "\t}\n}\n\n"
+w("map/region.txt", "random_new_world_region = {\n}\n\nasturias_region = {\n\tareas = {\n" + "".join(f"\t\t{sl[i]}_area\n" for i in list(range(1, 79)) + [COV]) + "\t}\n}\n\n"
   "cantabrian_sea_region = {\n\tareas = {\n\t\tcantabrian_sea_area\n\t}\n}\n")
 w("map/superregion.txt", "asturias_superregion = {\n\tasturias_region\n\tcantabrian_sea_region\n}\n")
 w("map/provincegroup.txt", "")
@@ -71,7 +80,7 @@ out = []
 for i in range(1, LAST + 1):
     x, y = inside_point(i); Y = H - y
     px, py, prot = x, y, 0.0
-    if i <= 78:
+    if i <= 78 or i == COV:
         m = (ids == i) & (dist_sea <= 1.5)
         if m.any():
             yy, xx = np.nonzero(m); k = ((xx - x) ** 2 + (yy - y) ** 2).argmin(); px, py = float(xx[k]), float(yy[k])
@@ -134,19 +143,30 @@ dds(MAP / "terrain" / "colormap_water.dds", np.clip(sea_rgb * (1.0 + 0 * shade),
 # ---- tags, countries
 def colour(i): r, g, b = colorsys.hsv_to_rgb((i * 0.61803) % 1, 0.55 + 0.25 * ((i * 7) % 3) / 2, 0.75 + 0.2 * ((i * 5) % 2)); return int(r * 255), int(g * 255), int(b * 255)
 tagl = ['REB = "countries/Rebels.txt"', 'PIR = "countries/Pirates.txt"', 'NAT = "countries/Natives.txt"', 'PAP = "countries/Papal.txt"', ""]
-tagl += [f'{tags[i]} = "countries/{sl[i]}.txt"' for i in range(1, 79)]
+tagl += [f'{tags[i]} = "countries/{fname[i]}.txt"' for i in range(1, 79)]
 w("common/country_tags/00_countries.txt", "\n".join(tagl) + "\n", "latin-1")
 tmpl = (ROOT / "tools/templates/country.txt").read_text(encoding="utf-8")
 for i in range(1, 79):
     r, g, b = colour(i); body = tmpl.replace("@COLOR@", f"{r} {g} {b}")
-    w(f"common/countries/{sl[i]}.txt", body, "latin-1")
+    w(f"common/countries/{fname[i]}.txt", body, "latin-1")
 NAMES10 = " ".join(f"Name{k}" for k in range(1, 13))
 for nm, c in (("Rebels", (128, 128, 128)), ("Pirates", (30, 30, 30)), ("Natives", (200, 200, 200)), ("Papal", (255, 230, 120))):
     mn = '"Juan #0" = 1 "Pedro #0" = 1' if nm != "Rebels" else ""
     w(f"common/countries/{nm}.txt", f"graphical_culture = westerngfx\n\ncolor = {{ {c[0]} {c[1]} {c[2]} }}\n\nrevolutionary_colors = {{ 15 0 8 }}\n\nhistorical_idea_groups = {{\n}}\n\nhistorical_units = {{\n\twestern_medieval_infantry\n}}\n\nmonarch_names = {{\n\t{mn}\n}}\n\nleader_names = {{\n\tAlfa Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu\n}}\n\nship_names = {{\n\tAlfa Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu\n}}\n\narmy_names = {{\n\t\"Army of $PROVINCE$\"\n}}\n\nfleet_names = {{\n\t\"Fleet of $PROVINCE$\"\n}}\n", "latin-1")
-w("history/countries/PAP - Papal.txt", "government = theocracy\nprimary_culture = oviedo\nreligion = catholic\ntechnology_group = western\ncapital = 44\n", "latin-1")
+w("history/countries/PAP - Papal.txt", f"government = theocracy\nprimary_culture = {cult[12]}\nreligion = catholic\ntechnology_group = western\ncapital = {COV} #Covadonga\nfixed_capital = {COV} #Covadonga\n", "latin-1")
+RIVAL = {tags[24]: tags[44], tags[44]: tags[24]}    # Gijon <-> Oviedo (user-set historical rivalry)
 for i in range(1, 79):
-    w(f"history/countries/{tags[i]} - {sl[i]}.txt", f"government = monarchy\nadd_government_reform = feudalism_reform\nprimary_culture = {sl[i]}\nreligion = catholic\ntechnology_group = western\ncapital = {i} #{names[i]}\n", "latin-1")
+    mayor = CD.MAYORS[names[i]]; first, last = CD.split_name(mayor)
+    h = sum(ord(ch) for ch in mayor)
+    adm, dip, mil = 2 + h % 4, 2 + (h // 4) % 4, 2 + (h // 16) % 4
+    if i == 44: adm, dip, mil = 2, 2, 5                   # keep the stats the user chose for Oviedo
+    fem = "\t\tfemale = yes\n" if first.split()[0] in CD.FEMALE else ""
+    txt = (f"government = monarchy\nadd_government_reform = feudalism_reform\nprimary_culture = {cult[i]}\nreligion = catholic\ntechnology_group = western\n"
+           f"capital = {i} #{names[i]}\nfixed_capital = {i} #{names[i]}\n")
+    if tags[i] in RIVAL: txt += f"historical_rival = {RIVAL[tags[i]]}\n"
+    txt += (f"\n2026.1.1 = {{\n\tmonarch = {{\n\t\tname = \"{first}\"\n\t\tdynasty = \"{last}\"\n\t\tadm = {adm}\n\t\tdip = {dip}\n\t\tmil = {mil}\n"
+            f"\t\tculture = {cult[i]}\n\t\treligion = catholic\n{fem}\t}}\n}}\n")
+    w(f"history/countries/{tags[i]} - {fname[i]}.txt", txt, "latin-1")
 
 # ---- provinces history (development scaled from 2026 population; first-pass placeholder values)
 pops = {int(r["province_id"]): int(r["pop_2026"]) for r in rows}
@@ -154,9 +174,14 @@ for i in range(1, 79):
     d = max(3, int(round(math.sqrt(pops[i]) / 6)))       # sqrt scaling: Gijon ~ 50, Pesoz 3
     tx = max(1, d // 3 + d % 3); pr = max(1, d // 3); mp = max(1, d - tx - pr)
     w(f"history/provinces/{i} - {names[i]}.txt",
-      f"#{i} - {names[i]}\n\nowner = {tags[i]}\ncontroller = {tags[i]}\nadd_core = {tags[i]}\nculture = {sl[i]}\nreligion = catholic\nhre = no\n"
+      f"#{i} - {names[i]}\n\nowner = {tags[i]}\ncontroller = {tags[i]}\nadd_core = {tags[i]}\nculture = {cult[i]}\nreligion = catholic\nhre = no\n"
       f"base_tax = {tx}\nbase_production = {pr}\nbase_manpower = {mp}\ntrade_goods = livestock\ncapital = \"{names[i]}\"\nis_city = yes\n"
       f"discovered_by = western\ndiscovered_by = eastern\ndiscovered_by = muslim\ndiscovered_by = ottoman\n", "latin-1")
+
+w(f"history/provinces/{COV} - Covadonga.txt",
+  f"#{COV} - Covadonga\n\nowner = PAP\ncontroller = PAP\nadd_core = PAP\nculture = {cult[12]}\nreligion = catholic\nhre = no\n"
+  f"base_tax = 6\nbase_production = 4\nbase_manpower = 4\ntrade_goods = livestock\ncapital = \"Covadonga\"\nis_city = yes\n"
+  f"discovered_by = western\ndiscovered_by = eastern\ndiscovered_by = muslim\ndiscovered_by = ottoman\n", "latin-1")
 
 # ---- cultures: one Asturian group, one culture per concejo
 male = "Alfonso Fernando Sancho Ramiro Juan Felipe Carlos Enrique Pedro Alonso Álvaro Bernardo Diego Domingo Esteban García Gonzalo Lope Miguel Nuño Rodrigo Tomás Pelayo Favila Silo Mauregato Bermudo Ordoño Froila"
@@ -164,48 +189,69 @@ female = "Isabel Juana María Urraca Jimena Leonor Sancha Teresa Mencía Elvira 
 dyn = '"de Valdés" "de Miranda" "de Quirós" "de Navia" "de Bernaldo" "de Llano" "de Argüelles" "de Cienfuegos" "de Carreño" "de Solís" "de Valdés-Salas" "de Tineo" "de Lena" "de Estrada"'
 cl = "asturian = {\n\tgraphical_culture = westerngfx\n\n\tmale_names = { " + male + " }\n\tfemale_names = { " + female + " }\n\tdynasty_names = { " + dyn + " }\n\n"
 for i in range(1, 79):
-    cl += f"\t{sl[i]} = {{\n\t\tprimary = {tags[i]}\n\t\tcountry = {{ }}\n\t\tprovince = {{ }}\n\t}}\n"
+    cl += f"\t{cult[i]} = {{\n\t\tprimary = {tags[i]}\n\t\tcountry = {{ }}\n\t\tprovince = {{ }}\n\t}}\n"
 cl += "}\n"
 w("common/cultures/00_cultures.txt", cl, "latin-1")
 
-# ---- trade node: a single node holding everything
-# two trade nodes (land -> sea end node) so the trade graph has at least one link
-_pair = {}
+# ---- trade nodes: one per comarca, everything flows into the Musel (Gijon) end node
+adj = {}
 for dy, dx in ((0, 1), (1, 0)):
     A = ids[: H - dy, : W - dx]; B = ids[dy:, dx:]
-    m = (A != B) & (land_mask[: H - dy, : W - dx] & sea_mask[dy:, dx:])
-    for a_ in A[m]: pass
-    for a_, b_ in zip(A[m].tolist(), B[m].tolist()): _pair[(a_, b_)] = _pair.get((a_, b_), 0) + 1
-    m = (A != B) & (sea_mask[: H - dy, : W - dx] & land_mask[dy:, dx:])
-    for a_, b_ in zip(B[m].tolist(), A[m].tolist()): _pair[(a_, b_)] = _pair.get((a_, b_), 0) + 1
-(_land, _sea), _ = max(_pair.items(), key=lambda kv: kv[1])
+    m = (A != B) & land_mask[: H - dy, : W - dx] & land_mask[dy:, dx:]
+    for a_, b_ in set(zip(A[m].tolist(), B[m].tolist())): adj.setdefault(a_, set()).add(b_); adj.setdefault(b_, set()).add(a_)
+def bfs(src, dst):
+    prev = {src: None}; q = [src]
+    while q:
+        u = q.pop(0)
+        if u == dst: break
+        for v in sorted(adj[u]):
+            if v not in prev: prev[v] = u; q.append(v)
+    path = []; u = dst
+    while u is not None: path.append(u); u = prev[u]
+    return path[::-1]
 def _cen(i):
     yy, xx = np.nonzero(ids == i); return float(xx.mean()), float(H - yy.mean())
-_lx, _ly = _cen(_land); _sx, _sy = _cen(_sea); _mx, _my = (_lx + _sx) / 2, (_ly + _sy) / 2
-_land_members = " ".join(str(i) for i in range(1, 79)); _sea_members = " ".join(str(i) for i in SEA)
-w("common/tradenodes/00_tradenodes.txt",
-  f"asturias_node={{\n\tlocation={_land}\n\tcolor={{\n\t\t57 168 220 \n\t}}\n\toutgoing={{\n\t\tname=\"cantabrian_node\"\n\t\tpath={{\n\t\t\t{_land} {_sea} \n\t\t}}\n\t\tcontrol={{\n\t\t\t{_lx:.6f} {_ly:.6f} {_mx:.6f} {_my:.6f} {_sx:.6f} {_sy:.6f} \n\t\t}}\n\t}}\n\tmembers={{\n\t\t{_land_members} \n\t}}\n}}\n"
-  f"cantabrian_node={{\n\tlocation={_sea}\n\tcolor={{\n\t\t30 90 160 \n\t}}\n\tmembers={{\n\t\t{_sea_members} \n\t}}\n\tend=yes\n}}\n")
-print("trade nodes: land", _land, "sea", _sea)
+by_name = {names[i]: i for i in range(1, 79)}
+members = {k: sorted(by_name[n] for n in v[2]) for k, v in CD.COMARCAS.items()}
+members["oriente"].append(COV)
+members["musel"] += SEA                                  # the Cantabrian Sea belongs to the end node
+assert sorted(sum((v for v in members.values()), [])) == sorted(list(range(1, 79)) + [COV] + SEA)
+tn = []
+for key, (title, loc, _) in CD.COMARCAS.items():
+    assert loc in members[key]
+    col = {"cuencas_mineras": "120 120 120", "centro": "200 160 60", "oriente": "90 170 90", "occidente": "150 100 170", "musel": "57 168 220"}[key]
+    t = f"{key}_node={{\n\tlocation={loc}\n\tcolor={{\n\t\t{col} \n\t}}\n"
+    if key != "musel":
+        path = bfs(loc, CD.COMARCAS["musel"][1]); cs = [_cen(q) for q in path]; ctrl = []
+        for j, c_ in enumerate(cs):
+            ctrl.append(c_)
+            if j + 1 < len(cs): ctrl.append(((c_[0] + cs[j + 1][0]) / 2, (c_[1] + cs[j + 1][1]) / 2))
+        t += (f"\toutgoing={{\n\t\tname=\"musel_node\"\n\t\tpath={{\n\t\t\t{' '.join(map(str, path))} \n\t\t}}\n\t\tcontrol={{\n\t\t\t"
+              + " ".join(f"{x:.6f} {y:.6f}" for x, y in ctrl) + " \n\t\t}\n\t}\n")
+    t += "\tmembers={\n\t\t" + " ".join(map(str, members[key])) + " \n\t}\n" + ("\tend=yes\n" if key == "musel" else "") + "}\n"
+    tn.append(t)
+w("common/tradenodes/00_tradenodes.txt", "".join(tn))
+print("trade nodes:", {k: len(v) for k, v in members.items()})
 
 # ---- localisation
 loc = [BOM + "l_english:"]
 for i in range(1, 79):
-    loc += [f' PROV{i}:0 "{names[i]}"', f' {sl[i]}_area:0 "{names[i]}"', f' {tags[i]}:0 "{names[i]}"', f' {tags[i]}_ADJ:0 "{names[i]}"', f' {sl[i]}:0 "{names[i]}"']
+    loc += [f' PROV{i}:0 "{names[i]}"', f' {sl[i]}_area:0 "{names[i]}"', f' {tags[i]}:0 "{names[i]}"', f' {tags[i]}_ADJ:0 "{cult_name[i]}"', f' {cult[i]}:0 "{cult_name[i]}"']
+loc += [f' PROV{COV}:0 "Covadonga"', f' covadonga_area:0 "Covadonga"']
 for i in SEA: loc.append(f' PROV{i}:0 "Cantabrian Sea {i - 78}"')
 for i in WASTE: loc.append(f' PROV{i}:0 "Wasteland {i - 83}"')
 loc += [' cantabrian_sea_area:0 "Cantabrian Sea"', ' asturias_region:0 "Asturias"', ' cantabrian_sea_region:0 "Cantabrian Sea"', ' asturias_superregion:0 "Asturias"',
-        ' asturian:0 "Asturian"', ' asturias_node:0 "Asturias"', ' cantabrian_node:0 "Cantabrian Sea"', ' PAP:0 "Holy See"', ' PAP_ADJ:0 "Papal"', ' REB:0 "Rebels"', ' PIR:0 "Pirates"', ' NAT:0 "Natives"', ' REB_ADJ:0 "Rebel"', ' PIR_ADJ:0 "Pirate"', ' NAT_ADJ:0 "Native"']
+        ' asturian:0 "Asturian"', ' cuencas_mineras_node:0 "Cuencas Mineras"', ' centro_node:0 "Centro"', ' oriente_node:0 "Oriente"', ' occidente_node:0 "Occidente"', ' musel_node:0 "Musel"', ' PAP:0 "Holy See"', ' PAP_ADJ:0 "Papal"', ' REB:0 "Rebels"', ' PIR:0 "Pirates"', ' NAT:0 "Natives"', ' REB_ADJ:0 "Rebel"', ' PIR_ADJ:0 "Pirate"', ' NAT_ADJ:0 "Native"']
 (MOD / "localisation").mkdir(parents=True, exist_ok=True)
 (MOD / "localisation/asturias_universalis_l_english.yml").write_text("\n".join(loc) + "\n", encoding="utf-8", newline="\n")
 print("tags", len(tags), "| provinces history", N, "| first tags:", [tags[i] for i in range(1, 9)])
 
-# ---- religions: vanilla file with Rome / Mecca / holy sites moved onto province 44 (Oviedo)
+# ---- religions: vanilla file with Rome / Mecca / holy sites moved onto province 92 (Covadonga)
 rel = pathlib.Path("/mnt/user-data/uploads/ce0eb618-00_religion.txt")
 for cand in (ROOT / "reference/vanilla/00_religion.txt", rel):
     if cand.exists():
         r = cand.read_text(encoding="utf-8")
-        r = re.sub(r"center_of_religion = \d+", "center_of_religion = 44", r)
-        r = re.sub(r"seat_of_papacy = \d+", "seat_of_papacy = 44", r)
+        r = re.sub(r"center_of_religion = \d+", "center_of_religion = 92", r)
+        r = re.sub(r"seat_of_papacy = \d+", "seat_of_papacy = 92", r)
         r = re.sub(r"\n\s*holy_sites = \{[^{}]*\}", "", r)
         w("common/religions/00_religion.txt", r, "latin-1" if False else "utf-8"); print("religion patched from", cand); break

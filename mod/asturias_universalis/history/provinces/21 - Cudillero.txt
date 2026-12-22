@@ -3,7 +3,7 @@
 owner = CUD
 controller = CUD
 add_core = CUD
-culture = cudillero
+culture = cudillerense
 religion = catholic
 hre = no
 base_tax = 4

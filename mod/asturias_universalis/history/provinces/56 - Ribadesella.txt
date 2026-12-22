@@ -3,7 +3,7 @@
 owner = RIA
 controller = RIA
 add_core = RIA
-culture = ribadesella
+culture = riosellano
 religion = catholic
 hre = no
 base_tax = 4

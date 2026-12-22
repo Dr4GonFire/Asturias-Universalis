@@ -3,7 +3,7 @@
 owner = RIE
 controller = RIE
 add_core = RIE
-culture = ribera_de_arriba
+culture = riberano
 religion = catholic
 hre = no
 base_tax = 3

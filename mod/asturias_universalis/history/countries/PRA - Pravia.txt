@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = pravianes
+religion = catholic
+technology_group = western
+capital = 51 #Pravia
+fixed_capital = 51 #Pravia
+
+2026.1.1 = {
+	monarch = {
+		name = "David"
+		dynasty = "Alonso"
+		adm = 2
+		dip = 3
+		mil = 5
+		culture = pravianes
+		religion = catholic
+	}
+}

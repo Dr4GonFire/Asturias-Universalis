@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = quirosano
+religion = catholic
+technology_group = western
+capital = 53 #Quirós
+fixed_capital = 53 #Quirós
+
+2026.1.1 = {
+	monarch = {
+		name = "Rodrigo"
+		dynasty = "Suárez"
+		adm = 2
+		dip = 2
+		mil = 5
+		culture = quirosano
+		religion = catholic
+	}
+}

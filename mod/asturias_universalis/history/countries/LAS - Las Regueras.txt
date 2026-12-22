@@ -1,0 +1,20 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = reguerano
+religion = catholic
+technology_group = western
+capital = 54 #Las Regueras
+fixed_capital = 54 #Las Regueras
+
+2026.1.1 = {
+	monarch = {
+		name = "María Isabel"
+		dynasty = "Méndez"
+		adm = 3
+		dip = 3
+		mil = 4
+		culture = reguerano
+		religion = catholic
+		female = yes
+	}
+}

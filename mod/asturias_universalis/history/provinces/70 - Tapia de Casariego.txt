@@ -3,7 +3,7 @@
 owner = TAP
 controller = TAP
 add_core = TAP
-culture = tapia_de_casariego
+culture = tapiego
 religion = catholic
 hre = no
 base_tax = 4
