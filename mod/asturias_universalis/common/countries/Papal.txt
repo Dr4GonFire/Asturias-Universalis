@@ -1,0 +1,32 @@
+graphical_culture = westerngfx
+
+color = { 255 230 120 }
+
+revolutionary_colors = { 15 0 8 }
+
+historical_idea_groups = {
+}
+
+historical_units = {
+	western_medieval_infantry
+}
+
+monarch_names = {
+	"Juan #0" = 1 "Pedro #0" = 1
+}
+
+leader_names = {
+	Alfa Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu
+}
+
+ship_names = {
+	Alfa Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

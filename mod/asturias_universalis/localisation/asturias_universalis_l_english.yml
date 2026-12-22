@@ -408,6 +408,8 @@
  asturias_superregion:0 "Asturias"
  asturian:0 "Asturian"
  asturias_node:0 "Asturias"
+ PAP:0 "Holy See"
+ PAP_ADJ:0 "Papal"
  REB:0 "Rebels"
  PIR:0 "Pirates"
  NAT:0 "Natives"

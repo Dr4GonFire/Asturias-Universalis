@@ -1,0 +1,5 @@
+government = theocracy
+primary_culture = oviedo
+religion = catholic
+technology_group = western
+capital = 44

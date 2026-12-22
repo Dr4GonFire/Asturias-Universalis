@@ -56,9 +56,11 @@ w("map/ambient_object.txt", "")
 w("map/trade_winds.txt", "# province id = rotation in degrees (none for now)\n")
 if (VAN / "seasons.txt").exists(): w("map/seasons.txt", (VAN / "seasons.txt").read_text(encoding="latin-1"))
 # terrain.txt: vanilla definitions with every terrain_override emptied
-t = (ROOT / "reference/vanilla/terrain.txt").read_text(encoding="latin-1")
-t = re.sub(r"terrain_override\s*=\s*\{[^{}]*\}", "terrain_override = { }", t)
-w("map/terrain.txt", t, "latin-1")
+tv = ROOT / "reference/vanilla/terrain.txt"
+if tv.exists():
+    t = re.sub(r"terrain_override\s*=\s*\{[^{}]*\}", "terrain_override = { }", tv.read_text(encoding="latin-1"))
+    w("map/terrain.txt", t, "latin-1")
+else: print("skip terrain.txt (no reference/vanilla/terrain.txt; committed copy kept)")
 
 # ---- positions.txt (EU4 y axis is bottom-up)
 dist_sea = ndi.distance_transform_edt(~sea_mask)
@@ -101,12 +103,15 @@ nz = np.full_like(gx, 1.0 / 1.2); n = np.stack([-gx, gy, nz], -1); n /= np.linal
 Image.fromarray(((n * 0.5 + 0.5) * 255).astype(np.uint8)).save(MAP / "world_normal.bmp")
 
 # ---- colormaps (uncompressed 32-bit DDS, 2560x1280 -> same size as the map)
-def dds(path, rgb):
+def dds_old(path, rgb):
     h, w_, _ = rgb.shape
     bgra = np.dstack([rgb[..., 2], rgb[..., 1], rgb[..., 0], np.full((h, w_), 255, np.uint8)]).astype(np.uint8)
     hdr = b"DDS " + struct.pack("<7I", 124, 0x100F, h, w_, w_ * 4, 0, 1) + b"\0" * 44 + struct.pack("<2I4s4I", 32, 0x41, b"\0\0\0\0", 32, 0xFF0000, 0xFF00, 0xFF) \
           + struct.pack("<I", 0xFF000000) + struct.pack("<5I", 0x1000, 0, 0, 0, 0)
     pathlib.Path(path).parent.mkdir(parents=True, exist_ok=True); open(path, "wb").write(hdr + bgra.tobytes())
+def dds(path, rgb):
+    pathlib.Path(path).parent.mkdir(parents=True, exist_ok=True)
+    Image.fromarray(rgb, "RGB").save(path, pixel_format="DXT1")
 base = np.zeros((H, W, 3), np.float32)
 for idx, c in {0: (96, 140, 70), 1: (120, 130, 80), 23: (130, 120, 95), 6: (150, 140, 125), 15: (70, 110, 150)}.items(): base[ter == idx] = c
 shade = np.clip(0.75 + (-gx + gy) * 0.02, 0.5, 1.2)[..., None]
@@ -117,15 +122,18 @@ dds(MAP / "terrain" / "colormap_water.dds", np.clip(sea_rgb * (1.0 + 0 * shade),
 
 # ---- tags, countries
 def colour(i): r, g, b = colorsys.hsv_to_rgb((i * 0.61803) % 1, 0.55 + 0.25 * ((i * 7) % 3) / 2, 0.75 + 0.2 * ((i * 5) % 2)); return int(r * 255), int(g * 255), int(b * 255)
-tagl = ['REB = "countries/Rebels.txt"', 'PIR = "countries/Pirates.txt"', 'NAT = "countries/Natives.txt"', ""]
+tagl = ['REB = "countries/Rebels.txt"', 'PIR = "countries/Pirates.txt"', 'NAT = "countries/Natives.txt"', 'PAP = "countries/Papal.txt"', ""]
 tagl += [f'{tags[i]} = "countries/{sl[i]}.txt"' for i in range(1, 79)]
 w("common/country_tags/00_countries.txt", "\n".join(tagl) + "\n", "latin-1")
 tmpl = (ROOT / "tools/templates/country.txt").read_text(encoding="utf-8")
 for i in range(1, 79):
     r, g, b = colour(i); body = tmpl.replace("@COLOR@", f"{r} {g} {b}")
     w(f"common/countries/{sl[i]}.txt", body, "latin-1")
-for nm, c in (("Rebels", (128, 128, 128)), ("Pirates", (30, 30, 30)), ("Natives", (200, 200, 200))):
-    w(f"common/countries/{nm}.txt", f"graphical_culture = westerngfx\n\ncolor = {{ {c[0]} {c[1]} {c[2]} }}\n\nhistorical_idea_groups = {{\n}}\n\nhistorical_units = {{\n}}\n\nmonarch_names = {{\n}}\n\nleader_names = {{\n}}\n\nship_names = {{\n}}\n\narmy_names = {{\n}}\n\nfleet_names = {{\n}}\n", "latin-1")
+NAMES10 = " ".join(f"Name{k}" for k in range(1, 13))
+for nm, c in (("Rebels", (128, 128, 128)), ("Pirates", (30, 30, 30)), ("Natives", (200, 200, 200)), ("Papal", (255, 230, 120))):
+    mn = '"Juan #0" = 1 "Pedro #0" = 1' if nm != "Rebels" else ""
+    w(f"common/countries/{nm}.txt", f"graphical_culture = westerngfx\n\ncolor = {{ {c[0]} {c[1]} {c[2]} }}\n\nrevolutionary_colors = {{ 15 0 8 }}\n\nhistorical_idea_groups = {{\n}}\n\nhistorical_units = {{\n\twestern_medieval_infantry\n}}\n\nmonarch_names = {{\n\t{mn}\n}}\n\nleader_names = {{\n\tAlfa Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu\n}}\n\nship_names = {{\n\tAlfa Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu\n}}\n\narmy_names = {{\n\t\"Army of $PROVINCE$\"\n}}\n\nfleet_names = {{\n\t\"Fleet of $PROVINCE$\"\n}}\n", "latin-1")
+w("history/countries/PAP - Papal.txt", "government = theocracy\nprimary_culture = oviedo\nreligion = catholic\ntechnology_group = western\ncapital = 44\n", "latin-1")
 for i in range(1, 79):
     w(f"history/countries/{tags[i]} - {sl[i]}.txt", f"government = monarchy\nadd_government_reform = feudalism_reform\nprimary_culture = {sl[i]}\nreligion = catholic\ntechnology_group = western\ncapital = {i} #{names[i]}\n", "latin-1")
 
@@ -160,7 +168,17 @@ for i in range(1, 79):
 for i in SEA: loc.append(f' PROV{i}:0 "Cantabrian Sea {i - 78}"')
 for i in WASTE: loc.append(f' PROV{i}:0 "Wasteland {i - 83}"')
 loc += [' cantabrian_sea_area:0 "Cantabrian Sea"', ' asturias_region:0 "Asturias"', ' cantabrian_sea_region:0 "Cantabrian Sea"', ' asturias_superregion:0 "Asturias"',
-        ' asturian:0 "Asturian"', ' asturias_node:0 "Asturias"', ' REB:0 "Rebels"', ' PIR:0 "Pirates"', ' NAT:0 "Natives"', ' REB_ADJ:0 "Rebel"', ' PIR_ADJ:0 "Pirate"', ' NAT_ADJ:0 "Native"']
+        ' asturian:0 "Asturian"', ' asturias_node:0 "Asturias"', ' PAP:0 "Holy See"', ' PAP_ADJ:0 "Papal"', ' REB:0 "Rebels"', ' PIR:0 "Pirates"', ' NAT:0 "Natives"', ' REB_ADJ:0 "Rebel"', ' PIR_ADJ:0 "Pirate"', ' NAT_ADJ:0 "Native"']
 (MOD / "localisation").mkdir(parents=True, exist_ok=True)
 (MOD / "localisation/asturias_universalis_l_english.yml").write_text("\n".join(loc) + "\n", encoding="utf-8", newline="\n")
 print("tags", len(tags), "| provinces history", N, "| first tags:", [tags[i] for i in range(1, 9)])
+
+# ---- religions: vanilla file with Rome / Mecca / holy sites moved onto province 44 (Oviedo)
+rel = pathlib.Path("/mnt/user-data/uploads/ce0eb618-00_religion.txt")
+for cand in (ROOT / "reference/vanilla/00_religion.txt", rel):
+    if cand.exists():
+        r = cand.read_text(encoding="utf-8")
+        r = re.sub(r"center_of_religion = \d+", "center_of_religion = 44", r)
+        r = re.sub(r"seat_of_papacy = \d+", "seat_of_papacy = 44", r)
+        r = re.sub(r"\n\s*holy_sites = \{[^{}]*\}", "", r)
+        w("common/religions/00_religion.txt", r, "latin-1" if False else "utf-8"); print("religion patched from", cand); break
