@@ -1,7 +1,6 @@
 version="0.0.1"
 tags={
 	"Total Conversion"
-	"Map"
 }
 name="Asturias Universalis"
 replace_path="history/provinces"

@@ -1,6 +1,22 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = oviedo
+primary_culture = ovetense
 religion = catholic
 technology_group = western
 capital = 44 #Oviedo
+fixed_capital = 44 #Oviedo
+historical_rival = GIJ
+
+1444.11.11 = {
+	monarch = {
+		name = "Alfredo"
+		dynasty = "Cantineli"
+		adm = 2
+		dip = 2
+		mil = 5
+		culture = ovetense
+		religion = catholic
+	}
+	
+}
+
