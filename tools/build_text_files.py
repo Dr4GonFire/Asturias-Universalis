@@ -169,8 +169,24 @@ cl += "}\n"
 w("common/cultures/00_cultures.txt", cl, "latin-1")
 
 # ---- trade node: a single node holding everything
+# two trade nodes (land -> sea end node) so the trade graph has at least one link
+_pair = {}
+for dy, dx in ((0, 1), (1, 0)):
+    A = ids[: H - dy, : W - dx]; B = ids[dy:, dx:]
+    m = (A != B) & (land_mask[: H - dy, : W - dx] & sea_mask[dy:, dx:])
+    for a_ in A[m]: pass
+    for a_, b_ in zip(A[m].tolist(), B[m].tolist()): _pair[(a_, b_)] = _pair.get((a_, b_), 0) + 1
+    m = (A != B) & (sea_mask[: H - dy, : W - dx] & land_mask[dy:, dx:])
+    for a_, b_ in zip(B[m].tolist(), A[m].tolist()): _pair[(a_, b_)] = _pair.get((a_, b_), 0) + 1
+(_land, _sea), _ = max(_pair.items(), key=lambda kv: kv[1])
+def _cen(i):
+    yy, xx = np.nonzero(ids == i); return float(xx.mean()), float(H - yy.mean())
+_lx, _ly = _cen(_land); _sx, _sy = _cen(_sea); _mx, _my = (_lx + _sx) / 2, (_ly + _sy) / 2
+_land_members = " ".join(str(i) for i in range(1, 79)); _sea_members = " ".join(str(i) for i in SEA)
 w("common/tradenodes/00_tradenodes.txt",
-  "asturias_node={\n\tlocation=79\n\tcolor={\n\t\t57 168 220 \n\t}\n\tmembers={\n\t\t" + " ".join(str(i) for i in range(1, 84)) + " \n\t}\n\tend=yes\n}\n")
+  f"asturias_node={{\n\tlocation={_land}\n\tcolor={{\n\t\t57 168 220 \n\t}}\n\toutgoing={{\n\t\tname=\"cantabrian_node\"\n\t\tpath={{\n\t\t\t{_land} {_sea} \n\t\t}}\n\t\tcontrol={{\n\t\t\t{_lx:.6f} {_ly:.6f} {_mx:.6f} {_my:.6f} {_sx:.6f} {_sy:.6f} \n\t\t}}\n\t}}\n\tmembers={{\n\t\t{_land_members} \n\t}}\n}}\n"
+  f"cantabrian_node={{\n\tlocation={_sea}\n\tcolor={{\n\t\t30 90 160 \n\t}}\n\tmembers={{\n\t\t{_sea_members} \n\t}}\n\tend=yes\n}}\n")
+print("trade nodes: land", _land, "sea", _sea)
 
 # ---- localisation
 loc = [BOM + "l_english:"]
@@ -179,7 +195,7 @@ for i in range(1, 79):
 for i in SEA: loc.append(f' PROV{i}:0 "Cantabrian Sea {i - 78}"')
 for i in WASTE: loc.append(f' PROV{i}:0 "Wasteland {i - 83}"')
 loc += [' cantabrian_sea_area:0 "Cantabrian Sea"', ' asturias_region:0 "Asturias"', ' cantabrian_sea_region:0 "Cantabrian Sea"', ' asturias_superregion:0 "Asturias"',
-        ' asturian:0 "Asturian"', ' asturias_node:0 "Asturias"', ' PAP:0 "Holy See"', ' PAP_ADJ:0 "Papal"', ' REB:0 "Rebels"', ' PIR:0 "Pirates"', ' NAT:0 "Natives"', ' REB_ADJ:0 "Rebel"', ' PIR_ADJ:0 "Pirate"', ' NAT_ADJ:0 "Native"']
+        ' asturian:0 "Asturian"', ' asturias_node:0 "Asturias"', ' cantabrian_node:0 "Cantabrian Sea"', ' PAP:0 "Holy See"', ' PAP_ADJ:0 "Papal"', ' REB:0 "Rebels"', ' PIR:0 "Pirates"', ' NAT:0 "Natives"', ' REB_ADJ:0 "Rebel"', ' PIR_ADJ:0 "Pirate"', ' NAT_ADJ:0 "Native"']
 (MOD / "localisation").mkdir(parents=True, exist_ok=True)
 (MOD / "localisation/asturias_universalis_l_english.yml").write_text("\n".join(loc) + "\n", encoding="utf-8", newline="\n")
 print("tags", len(tags), "| provinces history", N, "| first tags:", [tags[i] for i in range(1, 9)])
