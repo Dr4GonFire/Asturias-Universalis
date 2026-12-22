@@ -4,7 +4,6 @@ tags={
 	"Map"
 }
 name="Asturias Universalis"
-supported_version="1.37.*"
 replace_path="history/provinces"
 replace_path="history/countries"
 replace_path="history/advisors"
@@ -24,3 +23,4 @@ replace_path="events"
 replace_path="common/disasters"
 replace_path="common/mercenary_companies"
 replace_path="common/parliament_issues"
+supported_version="1.37.5.0"
