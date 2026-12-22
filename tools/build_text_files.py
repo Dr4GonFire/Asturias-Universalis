@@ -110,8 +110,19 @@ def dds_old(path, rgb):
           + struct.pack("<I", 0xFF000000) + struct.pack("<5I", 0x1000, 0, 0, 0, 0)
     pathlib.Path(path).parent.mkdir(parents=True, exist_ok=True); open(path, "wb").write(hdr + bgra.tobytes())
 def dds(path, rgb):
+    """DXT1 DDS, 2048x1024 (vanilla colormap size), full mip chain down to 1x1."""
+    import io
     pathlib.Path(path).parent.mkdir(parents=True, exist_ok=True)
-    Image.fromarray(rgb, "RGB").save(path, pixel_format="DXT1")
+    im = Image.fromarray(rgb, "RGB").resize((2048, 1024), Image.LANCZOS)
+    levels = []; w_, h_ = im.size
+    while True:
+        b = io.BytesIO(); im.save(b, format="DDS", pixel_format="DXT1"); levels.append(b.getvalue()[128:])
+        if w_ == 1 and h_ == 1: break
+        w_, h_ = max(1, w_ // 2), max(1, h_ // 2); im = im.resize((w_, h_), Image.LANCZOS)
+    hdr = b"DDS " + struct.pack("<7I", 124, 0x1 | 0x2 | 0x4 | 0x1000 | 0x20000 | 0x80000, 1024, 2048, len(levels[0]), 0, len(levels)) \
+          + b"\0" * 44 + struct.pack("<2I4s5I", 32, 0x4, b"DXT1", 0, 0, 0, 0, 0) + struct.pack("<5I", 0x401008, 0, 0, 0, 0)
+    assert len(hdr) == 128
+    open(path, "wb").write(hdr + b"".join(levels))
 base = np.zeros((H, W, 3), np.float32)
 for idx, c in {0: (96, 140, 70), 1: (120, 130, 80), 23: (130, 120, 95), 6: (150, 140, 125), 15: (70, 110, 150)}.items(): base[ter == idx] = c
 shade = np.clip(0.75 + (-gx + gy) * 0.02, 0.5, 1.2)[..., None]
