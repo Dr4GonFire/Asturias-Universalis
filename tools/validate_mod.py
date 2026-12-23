@@ -82,6 +82,7 @@ for i, body in re.findall(r"^(\d+)=\{\n\tposition=\{\n\t\t([^\n]+)", pos_txt, re
 ip = R / "common/institutions/00_Core.txt"; chk(ip.exists(), "vanilla institutions not replaced")
 if ip.exists():
     for k in re.findall(r"(?:historical_start_province|province_id) = (\d+)", rd(ip)): chk(1 <= int(k) <= 87, f"institutions: province {k}")
+nat = R / "common/natives/00_natives.txt"; chk(nat.exists() and 'replace_path="common/natives"' in rd(R / "descriptor.mod"), "base game natives (vanilla province ids) not overridden")
 lua = rd(R / "common/defines.lua")
 clim = rd(M / "climate.txt"); chk("equator_y_on_province_image" in clim, "climate.txt has no equator")
 shared = set(re.findall(r"\d+", rd(R / "common/colonial_regions/asturias_placeholder.txt").split("provinces")[1].split("}")[0])) & set(re.findall(r"\d+", rd(R / "common/trade_companies/00_trade_companies.txt").split("provinces")[1].split("}")[0]))

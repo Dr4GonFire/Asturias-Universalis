@@ -1,0 +1,12 @@
+# Overrides the base game file of the same name. The base game lists thousands of province ids
+# here, which do not exist on this map (max_provinces 88). Asturias has no natives.
+natives_empty = { # also the default look
+	graphical_culture = westerngfx
+	color = { 0 255 0 }
+	icon = 1
+
+	unit = native_indian_archer
+
+	provinces = {
+	}
+}
