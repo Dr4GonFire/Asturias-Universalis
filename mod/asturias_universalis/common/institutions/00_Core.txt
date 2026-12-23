@@ -1,0 +1,262 @@
+# Same file name as vanilla, so it replaces it. The vanilla file starts institutions in provinces 116, 224 and so on,
+# which do not exist on this map. Here every one starts in Oviedo (44). Simple first-pass spread rules.
+
+feudalism = {
+	bonus = {
+		cavalry_cost = -0.1
+	}
+
+	history = {
+		always = yes
+	}
+
+	can_start = {
+		always = no
+	}
+
+	start_chance = 100
+
+	can_embrace = {
+		always = yes
+	}
+
+	embracement_speed = {
+		modifier = {
+			factor = 0.5
+			any_neighbor_province = {
+				feudalism = 100
+			}
+		}
+	}
+}
+
+renaissance = {
+	bonus = {
+		development_cost = -0.05
+	}
+
+	historical_start_date = 1450.1.1
+	historical_start_province = 44 # Oviedo
+
+	history = {
+		is_year = 1450
+	}
+
+	can_start = {
+		is_year = 1450
+		province_id = 44
+	}
+
+	start_chance = 100
+
+	can_embrace = {
+		always = yes
+	}
+
+	embracement_speed = {
+		modifier = {
+			factor = 0.5
+			any_neighbor_province = {
+				renaissance = 100
+			}
+		}
+	}
+}
+
+new_world_i = {
+	bonus = {
+		global_prov_trade_power_modifier = 0.10
+	}
+
+	historical_start_date = 1500.1.1
+	historical_start_province = 44 # Oviedo
+
+	history = {
+		is_year = 1500
+	}
+
+	can_start = {
+		is_year = 1500
+		province_id = 44
+	}
+
+	start_chance = 100
+
+	can_embrace = {
+		always = yes
+	}
+
+	embracement_speed = {
+		modifier = {
+			factor = 0.5
+			any_neighbor_province = {
+				new_world_i = 100
+			}
+		}
+	}
+}
+
+printing_press = {
+	bonus = {
+		stability_cost_modifier = -0.1
+	}
+
+	historical_start_date = 1550.1.1
+	historical_start_province = 44 # Oviedo
+
+	history = {
+		is_year = 1550
+	}
+
+	can_start = {
+		is_year = 1550
+		province_id = 44
+	}
+
+	start_chance = 100
+
+	can_embrace = {
+		always = yes
+	}
+
+	embracement_speed = {
+		modifier = {
+			factor = 0.5
+			any_neighbor_province = {
+				printing_press = 100
+			}
+		}
+	}
+}
+
+global_trade = {
+	bonus = {
+		trade_efficiency = 0.1
+	}
+
+	historical_start_date = 1600.1.1
+	historical_start_province = 44 # Oviedo
+
+	history = {
+		is_year = 1600
+	}
+
+	can_start = {
+		is_year = 1600
+		province_id = 44
+	}
+
+	start_chance = 100
+
+	can_embrace = {
+		always = yes
+	}
+
+	embracement_speed = {
+		modifier = {
+			factor = 0.5
+			any_neighbor_province = {
+				global_trade = 100
+			}
+		}
+	}
+}
+
+manufactories = {
+	bonus = {
+		global_trade_goods_size_modifier = 0.1
+	}
+
+	historical_start_date = 1650.1.1
+	historical_start_province = 44 # Oviedo
+
+	history = {
+		is_year = 1650
+	}
+
+	can_start = {
+		is_year = 1650
+		province_id = 44
+	}
+
+	start_chance = 100
+
+	can_embrace = {
+		always = yes
+	}
+
+	embracement_speed = {
+		modifier = {
+			factor = 0.5
+			any_neighbor_province = {
+				manufactories = 100
+			}
+		}
+	}
+}
+
+enlightenment = {
+	bonus = {
+		all_power_cost = -0.05
+	}
+
+	historical_start_date = 1700.1.1
+	historical_start_province = 44 # Oviedo
+
+	history = {
+		is_year = 1700
+	}
+
+	can_start = {
+		is_year = 1700
+		province_id = 44
+	}
+
+	start_chance = 100
+
+	can_embrace = {
+		always = yes
+	}
+
+	embracement_speed = {
+		modifier = {
+			factor = 0.5
+			any_neighbor_province = {
+				enlightenment = 100
+			}
+		}
+	}
+}
+
+industrialization = {
+	bonus = {
+		global_trade_goods_size_modifier = 0.1
+	}
+
+	historical_start_date = 1750.1.1
+	historical_start_province = 44 # Oviedo
+
+	history = {
+		is_year = 1750
+	}
+
+	can_start = {
+		is_year = 1750
+		province_id = 44
+	}
+
+	start_chance = 100
+
+	can_embrace = {
+		always = yes
+	}
+
+	embracement_speed = {
+		modifier = {
+			factor = 0.5
+			any_neighbor_province = {
+				industrialization = 100
+			}
+		}
+	}
+}

@@ -78,4 +78,11 @@ for i, body in re.findall(r"^(\d+)=\{\n\tposition=\{\n\t\t([^\n]+)", pos_txt, re
 for i, body in re.findall(r"^(\d+)=\{\n\tposition=\{\n\t\t([^\n]+)", pos_txt, re.M):
     i = int(i); v = body.split(); x, y = int(float(v[6])), H - 1 - int(float(v[7]))
     if not (79 <= i <= 86) and (ndi.binary_dilation(ids == i) & sea).any(): chk(sea[y, x], f"port of {i} is not on a sea pixel")
+# province ids hardcoded by the base game must be overridden with ids that exist here
+ip = R / "common/institutions/00_Core.txt"; chk(ip.exists(), "vanilla institutions not replaced")
+if ip.exists():
+    for k in re.findall(r"(?:historical_start_province|province_id) = (\d+)", rd(ip)): chk(1 <= int(k) <= 87, f"institutions: province {k}")
+lua = "".join(rd(f) for f in (R / "common/defines").glob("*.lua"))
+for n in range(1, 7):
+    m = re.search(rf"CIRCUMNAVIGATION_PROVINCE_{n} = (\d+)", lua); chk(m and 1 <= int(m.group(1)) <= 87, f"CIRCUMNAVIGATION_PROVINCE_{n} not overridden")
 print("OK" if not bad else "\n".join(bad)); sys.exit(1 if bad else 0)
