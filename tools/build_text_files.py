@@ -21,7 +21,7 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "_", s).strip("_")
 
 rows = list(csv.DictReader(open(ROOT / "data/processed/provinces_78.csv", encoding="utf-8")))
-N = len(rows); SEA = list(range(79, 84)); WASTE = list(range(84, 92)); COV = 92; LAST = 92
+N = len(rows); SEA = list(range(79, 84)); WASTE = [84, 85, 86]; COV = 87; LAST = 87
 # ---- decode provinces.bmp
 img = np.array(Image.open(MAP / "provinces.bmp").convert("RGB")); H, W, _ = img.shape
 key = (img[..., 0].astype(np.int32) << 16) | (img[..., 1].astype(np.int32) << 8) | img[..., 2]
@@ -52,7 +52,7 @@ for d_ in ("common/countries", "history/countries"):
     for f_ in (MOD / d_).glob("*.txt"): f_.unlink()
 
 # ---- map files
-w("map/continent.txt", "europe = {\n\t" + " ".join(str(i) for i in range(1, 79)) + f" {COV}\n}}\n")
+w("map/continent.txt", "europe = {\n\t" + " ".join(str(i) for i in list(range(1, 79)) + WASTE + [COV]) + "\n}\n")
 areas = "".join(f"{sl[i]}_area = {{\n\t{i}\n}}\n\n" for i in list(range(1, 79)) + [COV])
 w("map/area.txt", "# One area per concejo for now (comarca grouping = open decision D7)\n\n"
   "cantabrian_sea_area = {\n\t" + " ".join(map(str, SEA)) + "\n}\n\n" + areas)
@@ -87,13 +87,13 @@ for i in range(1, LAST + 1):
             sy, sx = np.nonzero(sea_mask[max(0, int(py) - 3):int(py) + 4, max(0, int(px) - 3):int(px) + 4])
             if len(sy):
                 dx = sx.mean() + max(0, int(px) - 3) - px; dy = -(sy.mean() + max(0, int(py) - 3) - py); prot = math.atan2(dy, dx)
-    nm = names.get(i, "Cantabrian Sea" if i in SEA else "Wasteland")
+    nm = names.get(i, "Cantabrian Sea" if i in SEA else {84: "Galicia", 85: "Cantabria", 86: "Castilla y Leon"}.get(i))
     p = [x, Y, x + 3, Y - 3, x, Y + 4, px, H - py, x, Y, x - 3, Y - 3, 0, 0]
     out.append(f"#{nm}\n{i}={{\n\tposition={{\n\t\t" + " ".join(f"{v:.3f}" for v in p) + " \n\t}\n\trotation={\n\t\t"
                f"0.000 0.000 0.000 {prot:.3f} 0.000 0.000 0.000 \n\t}}\n\theight={{\n\t\t0.000 0.000 1.000 0.000 0.000 0.000 0.000 \n\t}}\n}}\n")
 w("map/positions.txt", "".join(out), "latin-1")
 
-# ---- trees.bmp (quarter resolution, indexed): woods on mid-altitude land, noise-broken. First pass, no land-cover data yet.
+# ---- trees.bmp (75/256 of the map size like vanilla, indexed): woods on mid-altitude land, noise-broken. First pass, no land-cover data yet.
 hm = np.array(Image.open(MAP / "heightmap.bmp").convert("L")).astype(float)
 ter = np.array(Image.open(MAP / "terrain.bmp"))
 rng = np.random.default_rng(3)
@@ -103,13 +103,13 @@ tr = np.zeros((H // 4, W // 4), np.uint8)
 tr_full = treeish[::4, ::4]; tr[tr_full] = 4
 tr[(~land_mask[::4, ::4])] = 0
 pal = np.zeros((256, 3), np.uint8); pal[0] = (255, 255, 255); pal[3] = (0, 120, 0); pal[4] = (0, 160, 0); pal[7] = (0, 100, 60); pal[10] = (60, 160, 60)
-ti = Image.fromarray(tr, "P"); ti.putpalette(pal.flatten().tolist()); ti.save(MAP / "trees.bmp")
+ti = Image.fromarray(tr, "P").resize((W * 75 // 256, H * 75 // 256), Image.NEAREST); ti.putpalette(pal.flatten().tolist()); ti.save(MAP / "trees.bmp")
 
 # ---- world_normal.bmp from heightmap
 hs = ndi.gaussian_filter(hm, 0.8)
 gx = ndi.sobel(hs, axis=1) / 8; gy = ndi.sobel(hs, axis=0) / 8
 nz = np.full_like(gx, 1.0 / 1.2); n = np.stack([-gx, gy, nz], -1); n /= np.linalg.norm(n, axis=-1, keepdims=True)
-Image.fromarray(((n * 0.5 + 0.5) * 255).astype(np.uint8)).save(MAP / "world_normal.bmp")
+Image.fromarray(((n * 0.5 + 0.5) * 255).astype(np.uint8)).resize((W // 2, H // 2), Image.LANCZOS).save(MAP / "world_normal.bmp")
 
 # ---- colormaps (uncompressed 32-bit DDS, 2560x1280 -> same size as the map)
 def dds_old(path, rgb):
@@ -239,7 +239,7 @@ for i in range(1, 79):
     loc += [f' PROV{i}:0 "{names[i]}"', f' {sl[i]}_area:0 "{names[i]}"', f' {tags[i]}:0 "{names[i]}"', f' {tags[i]}_ADJ:0 "{cult_name[i]}"', f' {cult[i]}:0 "{cult_name[i]}"']
 loc += [f' PROV{COV}:0 "Covadonga"', f' covadonga_area:0 "Covadonga"']
 for i in SEA: loc.append(f' PROV{i}:0 "Cantabrian Sea {i - 78}"')
-for i in WASTE: loc.append(f' PROV{i}:0 "Wasteland {i - 83}"')
+loc += [' PROV84:0 "Galicia"', ' PROV85:0 "Cantabria"', ' PROV86:0 "Castilla y León"']
 loc += [' cantabrian_sea_area:0 "Cantabrian Sea"', ' asturias_region:0 "Asturias"', ' cantabrian_sea_region:0 "Cantabrian Sea"', ' asturias_superregion:0 "Asturias"',
         ' asturian:0 "Asturian"', ' cuencas_mineras_node:0 "Cuencas Mineras"', ' centro_node:0 "Centro"', ' oriente_node:0 "Oriente"', ' occidente_node:0 "Occidente"', ' musel_node:0 "Musel"', ' ASTURIAS_2026_NAME:0 "Asturias (2026 data)"', ' ASTURIAS_2026_DESC:0 "Provisional 1444.11.11 start date with 2026 data: the 78 concejos of Asturias."', ' PAP:0 "Holy See"', ' PAP_ADJ:0 "Papal"', ' REB:0 "Rebels"', ' PIR:0 "Pirates"', ' NAT:0 "Natives"', ' REB_ADJ:0 "Rebel"', ' PIR_ADJ:0 "Pirate"', ' NAT_ADJ:0 "Native"']
 (MOD / "localisation").mkdir(parents=True, exist_ok=True)
@@ -251,7 +251,7 @@ rel = pathlib.Path("/mnt/user-data/uploads/ce0eb618-00_religion.txt")
 for cand in (ROOT / "reference/vanilla/00_religion.txt", rel):
     if cand.exists():
         r = cand.read_text(encoding="utf-8")
-        r = re.sub(r"center_of_religion = \d+", "center_of_religion = 92", r)
-        r = re.sub(r"seat_of_papacy = \d+", "seat_of_papacy = 92", r)
+        r = re.sub(r"center_of_religion = \d+", "center_of_religion = 87", r)
+        r = re.sub(r"seat_of_papacy = \d+", "seat_of_papacy = 87", r)
         r = re.sub(r"\n\s*holy_sites = \{[^{}]*\}", "", r)
         w("common/religions/00_religion.txt", r, "latin-1" if False else "utf-8"); print("religion patched from", cand); break

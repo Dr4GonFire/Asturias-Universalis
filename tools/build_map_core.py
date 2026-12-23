@@ -7,6 +7,7 @@ Usage: python3 -I tools/build_map_core.py DEM.tif SIMPLIFIED_SHP_BASE VANILLA_DI
   VANILLA_DIR        folder containing the vanilla terrain.bmp and rivers.bmp (only their palettes are read)
 Writes mod/asturias_universalis/map/{provinces.bmp,definition.csv,heightmap.bmp,terrain.bmp,rivers.bmp,default.map,climate.txt}
 plus data/processed/provinces_78.csv and docs/img/provinces_preview.png.
+Run tools/build_surroundings.py afterwards: it replaces the rough sea/wasteland layout made here.
 Layout: ids 1-78 land (INE order), then sea zones, then wasteland blobs.
 """
 import sys, csv, pathlib, numpy as np, rasterio, shapefile

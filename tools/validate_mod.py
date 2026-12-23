@@ -3,6 +3,7 @@
 import re, pathlib, csv, sys
 import numpy as np
 from PIL import Image
+from scipy import ndimage as ndi
 R = pathlib.Path(__file__).resolve().parent.parent / "mod/asturias_universalis"; M = R / "map"; bad = []
 def rd(p): return p.read_text(encoding="latin-1")
 def chk(c, m):
@@ -14,9 +15,9 @@ for l in rd(M / "definition.csv").splitlines()[1:]:
     p = l.split(";")
     if len(p) > 3: d[int(p[0])] = tuple(map(int, p[1:4]))
 chk(cols == set(d.values()) and len(set(d.values())) == len(d), "province colours != definition.csv")
-chk(sorted(d) == list(range(1, 93)), "definition ids not 1..92")
-chk(re.search(r"max_provinces\s*=\s*93", rd(M / "default.map")), "max_provinces != 93")
-pos = set(map(int, re.findall(r"^(\d+)=\{", rd(M / "positions.txt"), re.M))); chk(pos == set(range(1, 93)), "positions.txt ids")
+chk(sorted(d) == list(range(1, 88)), "definition ids not 1..87")
+chk(re.search(r"max_provinces\s*=\s*88", rd(M / "default.map")), "max_provinces != 88")
+pos = set(map(int, re.findall(r"^(\d+)=\{", rd(M / "positions.txt"), re.M))); chk(pos == set(range(1, 88)), "positions.txt ids")
 # tags / countries / history
 tags = dict(re.findall(r'^([A-Z]{3}) = "countries/([^"]+)"', rd(R / "common/country_tags/00_countries.txt"), re.M))
 chk(len(tags) == 82, f"{len(tags)} tags")
@@ -44,9 +45,34 @@ for f in (R / "history/provinces").glob("*.txt"):
 chk(len(list((R / "history/provinces").glob("*.txt"))) == 79, "province history count")
 # areas / regions / trade
 areas = re.findall(r"^(\w+) = \{\n\s*([\d ]+)\n\}", rd(M / "area.txt"), re.M); allp = sorted(int(x) for a in areas for x in a[1].split())
-chk(allp == list(range(1, 79)) + [79, 80, 81, 82, 83, 92] or allp == sorted(list(range(1, 84)) + [92]), "areas do not cover land+sea exactly once")
+chk(allp == list(range(1, 84)) + [87], "areas do not cover land+sea exactly once")
 tn = rd(R / "common/tradenodes/00_tradenodes.txt"); mem = sorted(int(x) for b in re.findall(r"members=\{([\d\s]+)\}", tn) for x in b.split())
-chk(mem == sorted(list(range(1, 84)) + [92]), "trade node members")
+chk(mem == list(range(1, 84)) + [87], "trade node members")
 chk(tn.count("end=yes") == 1, "exactly one end node")
 for name in re.findall(r'name="(\w+)"', tn): chk(re.search(rf"^{name}=\{{", tn, re.M), f"outgoing target {name} undefined")
+# ---- bitmap rules the game is strict about
+W, H = im.shape[1], im.shape[0]
+chk(W % 256 == 0 and H % 256 == 0, "map size not a multiple of 256")
+def bmp(name, bits, size):
+    b = (M / name).read_bytes()[:30]
+    got = (int.from_bytes(b[18:22], "little"), int.from_bytes(b[22:26], "little", signed=True), int.from_bytes(b[28:30], "little"))
+    chk(b[:2] == b"BM" and got == (*size, bits), f"{name}: {got}, expected {(*size, bits)}")
+for n, bits in (("provinces.bmp", 24), ("heightmap.bmp", 8), ("terrain.bmp", 8), ("rivers.bmp", 8)): bmp(n, bits, (W, H))
+bmp("world_normal.bmp", 24, (W // 2, H // 2)); bmp("trees.bmp", 8, (W * 75 // 256, H * 75 // 256))
+ids = np.zeros((H, W), int)
+for i, c in d.items(): ids[(im == c).all(-1)] = i
+nxt = np.roll(ids, -1, 1); q = [ids[:-1], nxt[:-1], ids[1:], nxt[1:]]; x4 = np.ones_like(q[0], bool)
+for i in range(4):
+    for j in range(i + 1, 4): x4 &= q[i] != q[j]
+chk(not x4.any(), f"{x4.sum()} points where 4 provinces meet")
+for i in range(79, 88):
+    n = ndi.label(ids == i)[1]; chk(n == 1, f"province {i} is in {n} pieces")
+sea = (ids >= 79) & (ids <= 83); h = np.array(Image.open(M / "heightmap.bmp")); r = np.array(Image.open(M / "rivers.bmp")); tr = np.array(Image.open(M / "terrain.bmp"))
+chk((h[sea] < 95).all() and (h[~sea] >= 95).all(), "heightmap land/sea does not match provinces")
+chk(((r == 254) == sea).all(), "rivers.bmp sea mask does not match provinces")
+chk(((tr == 15) == sea).all(), "terrain.bmp ocean does not match provinces")
+for i in range(79, 84): chk((ndi.binary_dilation(ids == i) & ~sea).any(), f"sea zone {i} touches no land")
+pos_txt = rd(M / "positions.txt")
+for i, body in re.findall(r"^(\d+)=\{\n\tposition=\{\n\t\t([^\n]+)", pos_txt, re.M):
+    x, y = map(float, body.split()[:2]); chk(ids[H - int(y), int(x)] == int(i), f"city position of {i} is outside the province")
 print("OK" if not bad else "\n".join(bad)); sys.exit(1 if bad else 0)

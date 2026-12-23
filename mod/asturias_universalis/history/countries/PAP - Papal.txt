@@ -2,5 +2,5 @@ government = theocracy
 primary_culture = cangues_de_onis
 religion = catholic
 technology_group = western
-capital = 92 #Covadonga
-fixed_capital = 92 #Covadonga
+capital = 87 #Covadonga
+fixed_capital = 87 #Covadonga
