@@ -6,7 +6,7 @@ technology_group = western
 capital = 38 #Morcín
 fixed_capital = 38 #Morcín
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Maximino"
 		dynasty = "García"

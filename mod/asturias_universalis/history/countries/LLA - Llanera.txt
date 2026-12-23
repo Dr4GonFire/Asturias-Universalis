@@ -6,7 +6,7 @@ technology_group = western
 capital = 35 #Llanera
 fixed_capital = 35 #Llanera
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Gerardo"
 		dynasty = "Sanz"

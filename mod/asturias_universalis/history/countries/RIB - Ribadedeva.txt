@@ -6,7 +6,7 @@ technology_group = western
 capital = 55 #Ribadedeva
 fixed_capital = 55 #Ribadedeva
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Jorge"
 		dynasty = "Martínez"

@@ -6,7 +6,7 @@ technology_group = western
 capital = 74 #Vegadeo
 fixed_capital = 74 #Vegadeo
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "César"
 		dynasty = "Álvarez"

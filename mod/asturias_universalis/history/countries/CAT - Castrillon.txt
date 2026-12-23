@@ -6,7 +6,7 @@ technology_group = western
 capital = 16 #Castrillón
 fixed_capital = 16 #Castrillón
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Eloy"
 		dynasty = "Alonso"

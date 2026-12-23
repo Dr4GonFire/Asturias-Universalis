@@ -6,7 +6,7 @@ technology_group = western
 capital = 59 #Salas
 fixed_capital = 59 #Salas
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Sergio"
 		dynasty = "Hidalgo"

@@ -1,0 +1,16 @@
+type={
+	type="eagle"
+	use_animation=yes
+	scale=0.300000
+	time_duration=300.000000
+	object={
+		name="Eagle_Asturias"
+		hidden_on_start=no
+		position={
+			1900.000 15.000 640.000 
+		}
+		rotation={
+			0.000 45.000 0.000 
+		}
+	}
+}

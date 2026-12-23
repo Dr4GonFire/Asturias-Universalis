@@ -6,7 +6,7 @@ technology_group = western
 capital = 72 #Teverga
 fixed_capital = 72 #Teverga
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Adrián"
 		dynasty = "Gayo"

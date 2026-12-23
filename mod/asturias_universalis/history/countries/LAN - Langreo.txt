@@ -6,7 +6,7 @@ technology_group = western
 capital = 31 #Langreo
 fixed_capital = 31 #Langreo
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Roberto"
 		dynasty = "García"

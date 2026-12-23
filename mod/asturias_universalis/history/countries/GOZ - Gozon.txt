@@ -6,7 +6,7 @@ technology_group = western
 capital = 25 #Gozón
 fixed_capital = 25 #Gozón
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Jorge"
 		dynasty = "Suárez"

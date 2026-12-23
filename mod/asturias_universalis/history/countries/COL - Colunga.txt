@@ -6,7 +6,7 @@ technology_group = western
 capital = 19 #Colunga
 fixed_capital = 19 #Colunga
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "José Ángel"
 		dynasty = "Toyos"

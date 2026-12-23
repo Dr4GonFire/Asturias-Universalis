@@ -6,7 +6,7 @@ technology_group = western
 capital = 33 #Lena
 fixed_capital = 33 #Lena
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Gemma"
 		dynasty = "Álvarez"

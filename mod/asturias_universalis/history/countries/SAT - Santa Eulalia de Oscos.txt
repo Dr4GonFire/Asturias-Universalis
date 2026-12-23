@@ -6,7 +6,7 @@ technology_group = western
 capital = 62 #Santa Eulalia de Oscos
 fixed_capital = 62 #Santa Eulalia de Oscos
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Marcos"
 		dynasty = "Niño"

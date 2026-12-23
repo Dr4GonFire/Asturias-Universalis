@@ -1,0 +1,13 @@
+# Placeholder so that the (replaced) events folder is not empty. Never fires.
+namespace = asturias_placeholder
+
+country_event = {
+	id = asturias_placeholder.1
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { always = no }
+	immediate = { }
+	option = {
+		name = "asturias_placeholder.1.a"
+	}
+}

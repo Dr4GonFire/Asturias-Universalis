@@ -6,7 +6,7 @@ technology_group = western
 capital = 71 #Taramundi
 fixed_capital = 71 #Taramundi
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "César"
 		dynasty = "Villabrille"

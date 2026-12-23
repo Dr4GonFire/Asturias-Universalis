@@ -1,0 +1,17 @@
+# Placeholder colonial region (the vanilla regions point at provinces that no longer exist).
+colonial_asturias = {
+	color = { 69 69 150 }
+	tax_income = 2
+	native_size = 8
+	native_ferocity = 2
+	native_hostileness = 5
+	trade_goods = {
+		livestock = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		84
+	}
+}

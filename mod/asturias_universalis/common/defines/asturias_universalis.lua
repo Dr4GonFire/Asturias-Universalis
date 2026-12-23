@@ -1,3 +1,2 @@
-NDefines.NGame.START_DATE = "2026.1.1"
-NDefines.NGame.END_DATE = "2100.1.1"
-NDefines.NGame.BOOKMARK_DATE = "2026.1.1"
+NDefines.NGame.START_DATE = "1444.11.11"
+NDefines.NGame.END_DATE = "1821.1.2"

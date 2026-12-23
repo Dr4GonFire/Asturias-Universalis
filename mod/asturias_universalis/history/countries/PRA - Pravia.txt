@@ -6,7 +6,7 @@ technology_group = western
 capital = 51 #Pravia
 fixed_capital = 51 #Pravia
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "David"
 		dynasty = "Alonso"

@@ -6,7 +6,7 @@ technology_group = western
 capital = 58 #Riosa
 fixed_capital = 58 #Riosa
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Roberto"
 		dynasty = "Álvarez"

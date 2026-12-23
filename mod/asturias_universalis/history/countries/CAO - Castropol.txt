@@ -6,7 +6,7 @@ technology_group = western
 capital = 17 #Castropol
 fixed_capital = 17 #Castropol
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Francisco Javier"
 		dynasty = "Vinjoy"

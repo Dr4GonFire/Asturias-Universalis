@@ -1,1 +1,6 @@
-# province id = rotation in degrees (none for now)
+# province id = rotation in degrees, 0 is pointing right, then ccw
+79 = 180
+80 = 180
+81 = 180
+82 = 180
+83 = 180

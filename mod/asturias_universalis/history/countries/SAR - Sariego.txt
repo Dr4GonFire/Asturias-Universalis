@@ -6,7 +6,7 @@ technology_group = western
 capital = 65 #Sariego
 fixed_capital = 65 #Sariego
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Saúl"
 		dynasty = "Bastián"

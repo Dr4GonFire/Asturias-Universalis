@@ -6,7 +6,7 @@ technology_group = western
 capital = 69 #Soto del Barco
 fixed_capital = 69 #Soto del Barco
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Jaime"
 		dynasty = "Pérez"

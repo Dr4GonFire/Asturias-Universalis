@@ -6,7 +6,7 @@ technology_group = western
 capital = 3 #Amieva
 fixed_capital = 3 #Amieva
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Carlos"
 		dynasty = "Salazar"

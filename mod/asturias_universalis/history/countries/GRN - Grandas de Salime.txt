@@ -6,7 +6,7 @@ technology_group = western
 capital = 27 #Grandas de Salime
 fixed_capital = 27 #Grandas de Salime
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Eustaquio"
 		dynasty = "Revilla"

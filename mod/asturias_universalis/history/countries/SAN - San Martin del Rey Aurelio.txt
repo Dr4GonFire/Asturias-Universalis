@@ -6,7 +6,7 @@ technology_group = western
 capital = 60 #San Martín del Rey Aurelio
 fixed_capital = 60 #San Martín del Rey Aurelio
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "José Ramón"
 		dynasty = "Martín"

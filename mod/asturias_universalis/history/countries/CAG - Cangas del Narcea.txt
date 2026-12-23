@@ -6,7 +6,7 @@ technology_group = western
 capital = 11 #Cangas del Narcea
 fixed_capital = 11 #Cangas del Narcea
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "José Luis"
 		dynasty = "Fontaniella"

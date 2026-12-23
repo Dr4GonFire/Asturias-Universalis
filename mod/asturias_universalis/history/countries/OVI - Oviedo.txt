@@ -7,7 +7,7 @@ capital = 44 #Oviedo
 fixed_capital = 44 #Oviedo
 historical_rival = GIJ
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Alfredo"
 		dynasty = "Canteli"

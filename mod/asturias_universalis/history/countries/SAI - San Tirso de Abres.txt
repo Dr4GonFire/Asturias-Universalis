@@ -6,7 +6,7 @@ technology_group = western
 capital = 63 #San Tirso de Abres
 fixed_capital = 63 #San Tirso de Abres
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Clemente"
 		dynasty = "Martínez"

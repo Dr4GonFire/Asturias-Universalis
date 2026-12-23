@@ -6,7 +6,7 @@ technology_group = western
 capital = 9 #Cabranes
 fixed_capital = 9 #Cabranes
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Gerardo"
 		dynasty = "Fabián"

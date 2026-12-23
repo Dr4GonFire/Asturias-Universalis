@@ -6,7 +6,7 @@ technology_group = western
 capital = 15 #Caso
 fixed_capital = 15 #Caso
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Miguel Ángel"
 		dynasty = "Fernández"

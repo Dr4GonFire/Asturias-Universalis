@@ -7,7 +7,7 @@ capital = 24 #Gijón
 fixed_capital = 24 #Gijón
 historical_rival = OVI
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Carmen"
 		dynasty = "Moriyón"

@@ -414,6 +414,8 @@
  oriente_node:0 "Oriente"
  occidente_node:0 "Occidente"
  musel_node:0 "Musel"
+ ASTURIAS_2026_NAME:0 "Asturias (2026 data)"
+ ASTURIAS_2026_DESC:0 "Provisional 1444.11.11 start date with 2026 data: the 78 concejos of Asturias."
  PAP:0 "Holy See"
  PAP_ADJ:0 "Papal"
  REB:0 "Rebels"

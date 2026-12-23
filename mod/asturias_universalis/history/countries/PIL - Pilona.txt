@@ -6,7 +6,7 @@ technology_group = western
 capital = 49 #Piloña
 fixed_capital = 49 #Piloña
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Iván"
 		dynasty = "Allende"

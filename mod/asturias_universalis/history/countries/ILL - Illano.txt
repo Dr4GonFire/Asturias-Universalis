@@ -6,7 +6,7 @@ technology_group = western
 capital = 29 #Illano
 fixed_capital = 29 #Illano
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Iván"
 		dynasty = "Rodríguez"

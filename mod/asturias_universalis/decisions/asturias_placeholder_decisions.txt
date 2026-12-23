@@ -1,0 +1,3 @@
+# Placeholder so that the (replaced) decisions folder is not empty.
+country_decisions = {
+}

@@ -6,7 +6,7 @@ technology_group = western
 capital = 36 #Llanes
 fixed_capital = 36 #Llanes
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Enrique"
 		dynasty = "Riestra"

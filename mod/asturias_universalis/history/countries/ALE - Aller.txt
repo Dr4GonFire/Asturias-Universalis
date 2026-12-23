@@ -6,7 +6,7 @@ technology_group = western
 capital = 2 #Aller
 fixed_capital = 2 #Aller
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Juan Carlos"
 		dynasty = "Iglesias"

@@ -6,7 +6,7 @@ technology_group = western
 capital = 78 #Yernes y Tameza
 fixed_capital = 78 #Yernes y Tameza
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "María"
 		dynasty = "Díaz"

@@ -59,10 +59,10 @@ w("map/area.txt", "# One area per concejo for now (comarca grouping = open decis
 w("map/region.txt", "random_new_world_region = {\n}\n\nasturias_region = {\n\tareas = {\n" + "".join(f"\t\t{sl[i]}_area\n" for i in list(range(1, 79)) + [COV]) + "\t}\n}\n\n"
   "cantabrian_sea_region = {\n\tareas = {\n\t\tcantabrian_sea_area\n\t}\n}\n")
 w("map/superregion.txt", "asturias_superregion = {\n\tasturias_region\n\tcantabrian_sea_region\n}\n")
-w("map/provincegroup.txt", "")
+w("map/provincegroup.txt", "# Province groups (vanilla/Anbennar ship many; one trivial group so the file is not empty)\nasturias_all = {\n\t" + " ".join(str(i) for i in list(range(1, 79)) + [COV]) + "\n}\n")
 w("map/adjacencies.csv", "From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment\n-1;-1;;-1;-1;-1;-1;-1;-1\n", "latin-1")
-w("map/ambient_object.txt", "")
-w("map/trade_winds.txt", "# province id = rotation in degrees (none for now)\n")
+w("map/ambient_object.txt", "type={\n\ttype=\"eagle\"\n\tuse_animation=yes\n\tscale=0.300000\n\ttime_duration=300.000000\n\tobject={\n\t\tname=\"Eagle_Asturias\"\n\t\thidden_on_start=no\n\t\tposition={\n\t\t\t1900.000 15.000 640.000 \n\t\t}\n\t\trotation={\n\t\t\t0.000 45.000 0.000 \n\t\t}\n\t}\n}\n")
+w("map/trade_winds.txt", "# province id = rotation in degrees, 0 is pointing right, then ccw\n79 = 180\n80 = 180\n81 = 180\n82 = 180\n83 = 180\n")
 if (VAN / "seasons.txt").exists(): w("map/seasons.txt", (VAN / "seasons.txt").read_text(encoding="latin-1"))
 # terrain.txt: vanilla definitions with every terrain_override emptied
 tv = ROOT / "reference/vanilla/terrain.txt"
@@ -164,7 +164,7 @@ for i in range(1, 79):
     txt = (f"government = monarchy\nadd_government_reform = feudalism_reform\nprimary_culture = {cult[i]}\nreligion = catholic\ntechnology_group = western\n"
            f"capital = {i} #{names[i]}\nfixed_capital = {i} #{names[i]}\n")
     if tags[i] in RIVAL: txt += f"historical_rival = {RIVAL[tags[i]]}\n"
-    txt += (f"\n2026.1.1 = {{\n\tmonarch = {{\n\t\tname = \"{first}\"\n\t\tdynasty = \"{last}\"\n\t\tadm = {adm}\n\t\tdip = {dip}\n\t\tmil = {mil}\n"
+    txt += (f"\n1444.11.11 = {{\n\tmonarch = {{\n\t\tname = \"{first}\"\n\t\tdynasty = \"{last}\"\n\t\tadm = {adm}\n\t\tdip = {dip}\n\t\tmil = {mil}\n"
             f"\t\tculture = {cult[i]}\n\t\treligion = catholic\n{fem}\t}}\n}}\n")
     w(f"history/countries/{tags[i]} - {fname[i]}.txt", txt, "latin-1")
 
@@ -241,7 +241,7 @@ loc += [f' PROV{COV}:0 "Covadonga"', f' covadonga_area:0 "Covadonga"']
 for i in SEA: loc.append(f' PROV{i}:0 "Cantabrian Sea {i - 78}"')
 for i in WASTE: loc.append(f' PROV{i}:0 "Wasteland {i - 83}"')
 loc += [' cantabrian_sea_area:0 "Cantabrian Sea"', ' asturias_region:0 "Asturias"', ' cantabrian_sea_region:0 "Cantabrian Sea"', ' asturias_superregion:0 "Asturias"',
-        ' asturian:0 "Asturian"', ' cuencas_mineras_node:0 "Cuencas Mineras"', ' centro_node:0 "Centro"', ' oriente_node:0 "Oriente"', ' occidente_node:0 "Occidente"', ' musel_node:0 "Musel"', ' PAP:0 "Holy See"', ' PAP_ADJ:0 "Papal"', ' REB:0 "Rebels"', ' PIR:0 "Pirates"', ' NAT:0 "Natives"', ' REB_ADJ:0 "Rebel"', ' PIR_ADJ:0 "Pirate"', ' NAT_ADJ:0 "Native"']
+        ' asturian:0 "Asturian"', ' cuencas_mineras_node:0 "Cuencas Mineras"', ' centro_node:0 "Centro"', ' oriente_node:0 "Oriente"', ' occidente_node:0 "Occidente"', ' musel_node:0 "Musel"', ' ASTURIAS_2026_NAME:0 "Asturias (2026 data)"', ' ASTURIAS_2026_DESC:0 "Provisional 1444.11.11 start date with 2026 data: the 78 concejos of Asturias."', ' PAP:0 "Holy See"', ' PAP_ADJ:0 "Papal"', ' REB:0 "Rebels"', ' PIR:0 "Pirates"', ' NAT:0 "Natives"', ' REB_ADJ:0 "Rebel"', ' PIR_ADJ:0 "Pirate"', ' NAT_ADJ:0 "Native"']
 (MOD / "localisation").mkdir(parents=True, exist_ok=True)
 (MOD / "localisation/asturias_universalis_l_english.yml").write_text("\n".join(loc) + "\n", encoding="utf-8", newline="\n")
 print("tags", len(tags), "| provinces history", N, "| first tags:", [tags[i] for i in range(1, 9)])

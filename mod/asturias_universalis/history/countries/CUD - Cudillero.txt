@@ -6,7 +6,7 @@ technology_group = western
 capital = 21 #Cudillero
 fixed_capital = 21 #Cudillero
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Carlos"
 		dynasty = "Valle"

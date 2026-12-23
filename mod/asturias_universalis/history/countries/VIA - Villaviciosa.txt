@@ -6,7 +6,7 @@ technology_group = western
 capital = 76 #Villaviciosa
 fixed_capital = 76 #Villaviciosa
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Alejandro"
 		dynasty = "Vega"

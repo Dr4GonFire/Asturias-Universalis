@@ -6,7 +6,7 @@ technology_group = western
 capital = 57 #Ribera de Arriba
 fixed_capital = 57 #Ribera de Arriba
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Tomás Manuel"
 		dynasty = "Fernández"

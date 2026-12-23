@@ -6,7 +6,7 @@ technology_group = western
 capital = 67 #Sobrescobio
 fixed_capital = 67 #Sobrescobio
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Marcelino"
 		dynasty = "Martínez"

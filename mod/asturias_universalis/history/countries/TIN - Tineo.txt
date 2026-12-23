@@ -6,7 +6,7 @@ technology_group = western
 capital = 73 #Tineo
 fixed_capital = 73 #Tineo
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Montserrat"
 		dynasty = "Fernández"

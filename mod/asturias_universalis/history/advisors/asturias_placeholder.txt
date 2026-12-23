@@ -1,0 +1,12 @@
+# Placeholder so that the (replaced) advisors folder is not empty.
+advisor = {
+	advisor_id = 1
+	name = "Placeholder"
+	date = 1444.11.11
+	death_date = 1445.1.1
+	location = 44
+	type = philosopher
+	skill = 1
+	culture = ovetense
+	religion = catholic
+}

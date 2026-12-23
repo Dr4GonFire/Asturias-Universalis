@@ -1,0 +1,19 @@
+# Placeholder so that the (replaced) missions folder is not empty. Never shown.
+asturias_placeholder_missions = {
+	slot = 1
+	generic = no
+	ai = no
+	has_country_shield = no
+	potential = {
+		always = no
+	}
+	asturias_placeholder_mission = {
+		icon = mission_unknown_mission
+		position = 1
+		trigger = {
+			always = no
+		}
+		effect = {
+		}
+	}
+}

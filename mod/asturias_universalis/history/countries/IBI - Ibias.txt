@@ -6,7 +6,7 @@ technology_group = western
 capital = 28 #Ibias
 fixed_capital = 28 #Ibias
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Gemma"
 		dynasty = "Álvarez"

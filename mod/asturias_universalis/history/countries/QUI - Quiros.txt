@@ -6,7 +6,7 @@ technology_group = western
 capital = 53 #Quirós
 fixed_capital = 53 #Quirós
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Rodrigo"
 		dynasty = "Suárez"

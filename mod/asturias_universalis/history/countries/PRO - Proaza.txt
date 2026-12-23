@@ -6,7 +6,7 @@ technology_group = western
 capital = 52 #Proaza
 fixed_capital = 52 #Proaza
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Jesús María"
 		dynasty = "García"

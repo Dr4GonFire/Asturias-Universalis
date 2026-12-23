@@ -6,7 +6,7 @@ technology_group = western
 capital = 34 #Valdés
 fixed_capital = 34 #Valdés
 
-2026.1.1 = {
+1444.11.11 = {
 	monarch = {
 		name = "Óscar"
 		dynasty = "Pérez"
