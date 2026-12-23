@@ -72,7 +72,6 @@ if tv.exists():
 else: print("skip terrain.txt (no reference/vanilla/terrain.txt; committed copy kept)")
 
 # ---- positions.txt (EU4 y axis is bottom-up)
-dist_sea = ndi.distance_transform_edt(~sea_mask)
 def inside_point(i):
     m = ids == i; yy, xx = np.nonzero(m); cx, cy = xx.mean(), yy.mean()
     d = (xx - cx) ** 2 + (yy - cy) ** 2; k = d.argmin(); return float(xx[k]), float(yy[k])
@@ -81,14 +80,15 @@ for i in range(1, LAST + 1):
     x, y = inside_point(i); Y = H - y
     px, py, prot = x, y, 0.0
     if i <= 78 or i == COV:
-        m = (ids == i) & (dist_sea <= 1.5)
+        # the port marker of a coastal province goes on the sea pixel beside its coast, as in EU40K
+        m = sea_mask & ndi.binary_dilation(ids == i, ndi.generate_binary_structure(2, 1))
         if m.any():
             yy, xx = np.nonzero(m); k = ((xx - x) ** 2 + (yy - y) ** 2).argmin(); px, py = float(xx[k]), float(yy[k])
-            sy, sx = np.nonzero(sea_mask[max(0, int(py) - 3):int(py) + 4, max(0, int(px) - 3):int(px) + 4])
+            sy, sx = np.nonzero((ids == i)[max(0, int(py) - 3):int(py) + 4, max(0, int(px) - 3):int(px) + 4])
             if len(sy):
-                dx = sx.mean() + max(0, int(px) - 3) - px; dy = -(sy.mean() + max(0, int(py) - 3) - py); prot = math.atan2(dy, dx)
+                dx = sx.mean() + max(0, int(px) - 3) - px; dy = -(sy.mean() + max(0, int(py) - 3) - py); prot = math.atan2(-dy, -dx)   # faces away from the land
     nm = names.get(i, "Cantabrian Sea" if i in SEA else {84: "Galicia", 85: "Cantabria", 86: "Castilla y Leon"}.get(i))
-    p = [x, Y, x + 3, Y - 3, x, Y + 4, px, H - py, x, Y, x - 3, Y - 3, 0, 0]
+    p = [x, Y, x + 3, Y - 3, x, Y + 4, px + 0.5, H - py - 0.5, x, Y, x - 3, Y - 3, 0, 0]
     out.append(f"#{nm}\n{i}={{\n\tposition={{\n\t\t" + " ".join(f"{v:.3f}" for v in p) + " \n\t}\n\trotation={\n\t\t"
                f"0.000 0.000 0.000 {prot:.3f} 0.000 0.000 0.000 \n\t}}\n\theight={{\n\t\t0.000 0.000 1.000 0.000 0.000 0.000 0.000 \n\t}}\n}}\n")
 w("map/positions.txt", "".join(out), "latin-1")
@@ -142,6 +142,9 @@ NAMES10 = " ".join(f"Name{k}" for k in range(1, 13))
 for nm, c in (("Rebels", (128, 128, 128)), ("Pirates", (30, 30, 30)), ("Natives", (200, 200, 200)), ("Papal", (255, 230, 120))):
     mn = '"Juan #0" = 1 "Pedro #0" = 1' if nm != "Rebels" else ""
     w(f"common/countries/{nm}.txt", f"graphical_culture = westerngfx\n\ncolor = {{ {c[0]} {c[1]} {c[2]} }}\n\nrevolutionary_colors = {{ 15 0 8 }}\n\nhistorical_idea_groups = {{\n}}\n\nhistorical_units = {{\n\twestern_medieval_infantry\n}}\n\nmonarch_names = {{\n\t{mn}\n}}\n\nleader_names = {{\n\tAlfa Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu\n}}\n\nship_names = {{\n\tAlfa Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu\n}}\n\narmy_names = {{\n\t\"Army of $PROVINCE$\"\n}}\n\nfleet_names = {{\n\t\"Fleet of $PROVINCE$\"\n}}\n", "latin-1")
+# Rebels, pirates and natives need a history file too (the game log reports each one that is missing)
+for tag, nm in (("REB", "Rebels"), ("PIR", "Pirates"), ("NAT", "Natives")):
+    w(f"history/countries/{tag} - {nm}.txt", "technology_group = western\n", "latin-1")
 w("history/countries/PAP - Papal.txt", f"government = theocracy\nprimary_culture = {cult[12]}\nreligion = catholic\ntechnology_group = western\ncapital = {COV} #Covadonga\nfixed_capital = {COV} #Covadonga\n", "latin-1")
 RIVAL = {tags[24]: tags[44], tags[44]: tags[24]}    # Gijon <-> Oviedo (user-set historical rivalry)
 for i in range(1, 79):

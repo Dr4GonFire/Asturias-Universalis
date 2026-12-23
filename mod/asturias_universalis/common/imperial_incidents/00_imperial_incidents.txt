@@ -1,0 +1,1 @@
+# Same file name as vanilla so it replaces it: the vanilla incidents use areas that do not exist here.

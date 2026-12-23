@@ -29,8 +29,8 @@ keys = re.findall(r"^ ([A-Za-z0-9_.-]+):\d", loc, re.M); low = [k.lower() for k 
 chk(len(low) == len(set(low)), "duplicate/case-colliding localisation keys: " + str({k for k in low if low.count(k) > 1}))
 for t, f in tags.items():
     chk((R / "common/countries" / f).exists(), f"missing common/countries/{f}")
-    if t in ("REB", "PIR", "NAT"): continue
     chk(t in hist, f"missing history for {t}")
+    if t in ("REB", "PIR", "NAT"): continue
     if t in hist:
         h = rd(hist[t]); cap = int(re.search(r"^capital = (\d+)", h, re.M).group(1))
         pc = re.search(r"^primary_culture = (\w+)", h, re.M).group(1); chk(pc in cultures, f"{t}: culture {pc}")
@@ -75,4 +75,7 @@ for i in range(79, 84): chk((ndi.binary_dilation(ids == i) & ~sea).any(), f"sea 
 pos_txt = rd(M / "positions.txt")
 for i, body in re.findall(r"^(\d+)=\{\n\tposition=\{\n\t\t([^\n]+)", pos_txt, re.M):
     x, y = map(float, body.split()[:2]); chk(ids[H - int(y), int(x)] == int(i), f"city position of {i} is outside the province")
+for i, body in re.findall(r"^(\d+)=\{\n\tposition=\{\n\t\t([^\n]+)", pos_txt, re.M):
+    i = int(i); v = body.split(); x, y = int(float(v[6])), H - 1 - int(float(v[7]))
+    if not (79 <= i <= 86) and (ndi.binary_dilation(ids == i) & sea).any(): chk(sea[y, x], f"port of {i} is not on a sea pixel")
 print("OK" if not bad else "\n".join(bad)); sys.exit(1 if bad else 0)
