@@ -121,13 +121,47 @@ def dds_old(path, rgb):
 def colormap(path, rgb):
     """Uncompressed 32-bit, 2816x1024, no mipmaps: the format of the colormaps in the user's working EU40K mod."""
     dds_old(path, np.array(Image.fromarray(rgb, "RGB").resize((2816, 1024), Image.LANCZOS)))
-base = np.zeros((H, W, 3), np.float32)
-for idx, c in {0: (96, 140, 70), 1: (120, 130, 80), 23: (130, 120, 95), 6: (150, 140, 125), 15: (70, 110, 150)}.items(): base[ter == idx] = c
-shade = np.clip(0.75 + (-gx + gy) * 0.02, 0.5, 1.2)[..., None]
-sea_rgb = np.zeros((H, W, 3), np.float32); sea_rgb[:] = (60, 100, 140)
-for season, tint in {"spring": (1.0, 1.05, 0.95), "summer": (1.05, 1.02, 0.9), "autumn": (1.15, 0.95, 0.8), "winter": (1.1, 1.1, 1.15)}.items():
-    colormap(MAP / "terrain" / f"colormap_{season}.dds", np.clip(base * shade * np.array(tint), 0, 255).astype(np.uint8))
-colormap(MAP / "terrain" / "colormap_water.dds", np.clip(sea_rgb * (1.0 + 0 * shade), 0, 255).astype(np.uint8))
+# seasonal colour maps: colour by altitude (from the heightmap), hill shading, noise; snow on high ground in winter
+metres = 2650 * (np.clip(hm - 96, 0, None) / 159) ** (1 / 0.75)
+rng = np.random.default_rng(5)
+grain = sum(a * ndi.gaussian_filter(rng.standard_normal((H, W)), s) * s for s, a in ((12, 1.0), (3, 0.7), (1, 0.4))) * 3.5
+relief = ndi.gaussian_filter(metres + grain * 25, 1.5)
+shade = np.clip(0.95 + (gx + gy) * 0.035, 0.6, 1.25)[..., None]                 # light from the north-west
+HEIGHTS = [0, 200, 500, 900, 1300, 1800, 2650]
+PALETTES = {
+    "spring": [(86, 122, 54), (76, 112, 46), (66, 98, 42), (98, 106, 60), (126, 114, 82), (142, 134, 118), (212, 214, 216)],
+    "summer": [(104, 122, 56), (86, 108, 46), (74, 96, 42), (120, 110, 66), (138, 116, 82), (148, 138, 120), (172, 168, 160)],
+    "autumn": [(108, 112, 54), (124, 102, 46), (130, 88, 40), (120, 94, 58), (128, 108, 82), (146, 136, 120), (206, 206, 208)],
+    "winter": [(92, 104, 70), (96, 96, 68), (104, 94, 74), (130, 124, 112), (168, 168, 168), (204, 206, 212), (232, 236, 242)],
+}
+SNOWLINE = {"winter": 850, "spring": 1700, "autumn": 1900}                     # metres
+sea_rgb = np.array((66, 96, 130), np.float32)
+def colormap(path, rgb):
+    """Uncompressed 32-bit, 2816x1024, no mipmaps: the format of the colormaps in the user's working EU40K mod."""
+    dds_old(path, np.array(Image.fromarray(rgb, "RGB").resize((2816, 1024), Image.LANCZOS)))
+def water():
+    depth = np.clip(ndi.distance_transform_edt(sea_mask) / 250, 0, 1)[..., None]     # darker away from the coast
+    return (1 - depth) * np.array((88, 132, 152)) + depth * np.array((40, 66, 104)) + grain[..., None] * 1.5
+for season, pal_ in PALETTES.items():
+    rgb = np.stack([np.interp(relief, HEIGHTS, [c[k] for c in pal_]) for k in range(3)], -1)
+    if season in SNOWLINE:
+        snow = np.clip((relief - SNOWLINE[season] + grain * 40) / 350, 0, 1)[..., None]
+        rgb = rgb * (1 - snow) + np.array((234, 238, 244)) * snow
+    rgb = rgb * shade + grain[..., None] * 2.0
+    rgb[sea_mask] = sea_rgb
+    colormap(MAP / "terrain" / f"colormap_{season}.dds", np.clip(rgb, 0, 255).astype(np.uint8))
+colormap(MAP / "terrain" / "colormap_water.dds", np.clip(water(), 0, 255).astype(np.uint8))
+
+# ---- climate.txt: winter severity follows the average altitude of each province
+core_ids = list(range(1, 79)) + [COV]
+alt = dict(zip(core_ids, ndi.mean(metres, ids, core_ids)))
+mild = [i for i in core_ids if alt[i] < 800]
+normal = [i for i in core_ids if alt[i] >= 800]
+def block(name, items=()): return f"{name} = {{\n" + ("\t" + " ".join(map(str, items)) + "\n" if items else "") + "}\n\n"
+w("map/climate.txt", block("tropical") + block("arid") + block("arctic") + block("mild_winter", mild) + block("normal_winter", normal)
+  + block("severe_winter") + block("impassable", WASTE) + block("mild_monsoon") + block("normal_monsoon") + block("severe_monsoon")
+  + "# the whole map is north of the equator\nequator_y_on_province_image = 0\n", "latin-1")
+print("winter: mild", len(mild), "| normal", len(normal))
 
 # ---- tags, countries
 def colour(i): r, g, b = colorsys.hsv_to_rgb((i * 0.61803) % 1, 0.55 + 0.25 * ((i * 7) % 3) / 2, 0.75 + 0.2 * ((i * 5) % 2)); return int(r * 255), int(g * 255), int(b * 255)

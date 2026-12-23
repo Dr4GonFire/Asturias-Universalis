@@ -82,7 +82,10 @@ for i, body in re.findall(r"^(\d+)=\{\n\tposition=\{\n\t\t([^\n]+)", pos_txt, re
 ip = R / "common/institutions/00_Core.txt"; chk(ip.exists(), "vanilla institutions not replaced")
 if ip.exists():
     for k in re.findall(r"(?:historical_start_province|province_id) = (\d+)", rd(ip)): chk(1 <= int(k) <= 87, f"institutions: province {k}")
-lua = "".join(rd(f) for f in (R / "common/defines").glob("*.lua"))
+lua = rd(R / "common/defines.lua")
+clim = rd(M / "climate.txt"); chk("equator_y_on_province_image" in clim, "climate.txt has no equator")
+shared = set(re.findall(r"\d+", rd(R / "common/colonial_regions/asturias_placeholder.txt").split("provinces")[1].split("}")[0])) & set(re.findall(r"\d+", rd(R / "common/trade_companies/00_trade_companies.txt").split("provinces")[1].split("}")[0]))
+chk(not shared, f"province in both a colonial region and a trade company: {shared}")
 for n in range(1, 7):
     m = re.search(rf"CIRCUMNAVIGATION_PROVINCE_{n} = (\d+)", lua); chk(m and 1 <= int(m.group(1)) <= 87, f"CIRCUMNAVIGATION_PROVINCE_{n} not overridden")
 print("OK" if not bad else "\n".join(bad)); sys.exit(1 if bad else 0)

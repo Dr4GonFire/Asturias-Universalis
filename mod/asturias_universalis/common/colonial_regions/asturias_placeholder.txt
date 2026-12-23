@@ -12,6 +12,6 @@ colonial_asturias = {
 		catholic = 1
 	}
 	provinces = {
-		84
+		85
 	}
 }
