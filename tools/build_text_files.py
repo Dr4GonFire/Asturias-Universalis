@@ -102,8 +102,8 @@ treeish = land_mask & (ter != 6) & (hm < 200) & (noise > 0.42)
 tr = np.zeros((H // 4, W // 4), np.uint8)
 tr_full = treeish[::4, ::4]; tr[tr_full] = 4
 tr[(~land_mask[::4, ::4])] = 0
-pal = np.zeros((256, 3), np.uint8); pal[0] = (255, 255, 255); pal[3] = (0, 120, 0); pal[4] = (0, 160, 0); pal[7] = (0, 100, 60); pal[10] = (60, 160, 60)
-ti = Image.fromarray(tr, "P").resize((W * 75 // 256, H * 75 // 256), Image.NEAREST); ti.putpalette(pal.flatten().tolist()); ti.save(MAP / "trees.bmp")
+pal = [int(v) for v in (ROOT / "data/raw/trees_palette.txt").read_text().split()]   # palette of the trees.bmp in EU40K
+ti = Image.fromarray(tr, "P").resize((W * 75 // 256, H * 75 // 256), Image.NEAREST); ti.putpalette(pal); ti.save(MAP / "trees.bmp")
 
 # ---- world_normal.bmp from heightmap
 hs = ndi.gaussian_filter(hm, 0.8)
@@ -118,27 +118,16 @@ def dds_old(path, rgb):
     hdr = b"DDS " + struct.pack("<7I", 124, 0x100F, h, w_, w_ * 4, 0, 1) + b"\0" * 44 + struct.pack("<2I4s4I", 32, 0x41, b"\0\0\0\0", 32, 0xFF0000, 0xFF00, 0xFF) \
           + struct.pack("<I", 0xFF000000) + struct.pack("<5I", 0x1000, 0, 0, 0, 0)
     pathlib.Path(path).parent.mkdir(parents=True, exist_ok=True); open(path, "wb").write(hdr + bgra.tobytes())
-def dds(path, rgb):
-    """DXT1 DDS, 2048x1024 (vanilla colormap size), full mip chain down to 1x1."""
-    import io
-    pathlib.Path(path).parent.mkdir(parents=True, exist_ok=True)
-    im = Image.fromarray(rgb, "RGB").resize((2048, 1024), Image.LANCZOS)
-    levels = []; w_, h_ = im.size
-    while True:
-        b = io.BytesIO(); im.save(b, format="DDS", pixel_format="DXT1"); levels.append(b.getvalue()[128:])
-        if w_ == 1 and h_ == 1: break
-        w_, h_ = max(1, w_ // 2), max(1, h_ // 2); im = im.resize((w_, h_), Image.LANCZOS)
-    hdr = b"DDS " + struct.pack("<7I", 124, 0x1 | 0x2 | 0x4 | 0x1000 | 0x20000 | 0x80000, 1024, 2048, len(levels[0]), 0, len(levels)) \
-          + b"\0" * 44 + struct.pack("<2I4s5I", 32, 0x4, b"DXT1", 0, 0, 0, 0, 0) + struct.pack("<5I", 0x401008, 0, 0, 0, 0)
-    assert len(hdr) == 128
-    open(path, "wb").write(hdr + b"".join(levels))
+def colormap(path, rgb):
+    """Uncompressed 32-bit, 2816x1024, no mipmaps: the format of the colormaps in the user's working EU40K mod."""
+    dds_old(path, np.array(Image.fromarray(rgb, "RGB").resize((2816, 1024), Image.LANCZOS)))
 base = np.zeros((H, W, 3), np.float32)
 for idx, c in {0: (96, 140, 70), 1: (120, 130, 80), 23: (130, 120, 95), 6: (150, 140, 125), 15: (70, 110, 150)}.items(): base[ter == idx] = c
 shade = np.clip(0.75 + (-gx + gy) * 0.02, 0.5, 1.2)[..., None]
 sea_rgb = np.zeros((H, W, 3), np.float32); sea_rgb[:] = (60, 100, 140)
 for season, tint in {"spring": (1.0, 1.05, 0.95), "summer": (1.05, 1.02, 0.9), "autumn": (1.15, 0.95, 0.8), "winter": (1.1, 1.1, 1.15)}.items():
-    dds(MAP / "terrain" / f"colormap_{season}.dds", np.clip(base * shade * np.array(tint), 0, 255).astype(np.uint8))
-dds(MAP / "terrain" / "colormap_water.dds", np.clip(sea_rgb * (1.0 + 0 * shade), 0, 255).astype(np.uint8))
+    colormap(MAP / "terrain" / f"colormap_{season}.dds", np.clip(base * shade * np.array(tint), 0, 255).astype(np.uint8))
+colormap(MAP / "terrain" / "colormap_water.dds", np.clip(sea_rgb * (1.0 + 0 * shade), 0, 255).astype(np.uint8))
 
 # ---- tags, countries
 def colour(i): r, g, b = colorsys.hsv_to_rgb((i * 0.61803) % 1, 0.55 + 0.25 * ((i * 7) % 3) / 2, 0.75 + 0.2 * ((i * 5) % 2)); return int(r * 255), int(g * 255), int(b * 255)

@@ -1,0 +1,11 @@
+trade_company_asturias = {
+	color = { 50 0 200 }
+
+	provinces = {
+		84
+	}
+
+	names = {
+		name = "TRADE_COMPANY_WEST_AFRICA_Africa_Trade_Company"
+	}
+}
