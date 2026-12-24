@@ -5,7 +5,7 @@ natives_american_inuit = {
 	
 	unit = native_indian_archer
 	
-	provinces = { }
+	provinces = { 88 }
 }
 
 natives_american_na = {
@@ -15,7 +15,7 @@ natives_american_na = {
 	
 	unit = native_indian_archer
 	
-	provinces = { }
+	provinces = {88 }
 }
 
 natives_american_ma = {
@@ -25,7 +25,7 @@ natives_american_ma = {
 	
 	unit = native_indian_archer
 	
-	provinces = { }
+	provinces = { 88 }
 }
 
 natives_american_sa = {
@@ -35,7 +35,7 @@ natives_american_sa = {
 	
 	unit = native_indian_archer
 	
-	provinces = { }
+	provinces = {88 }
 }
 
 natives_african = {
@@ -45,7 +45,7 @@ natives_african = {
 	
 	unit = african_spearmen
 	
-	provinces = { }
+	provinces = { 88}
 }
 
 natives_asian = {
@@ -55,7 +55,7 @@ natives_asian = {
 	
 	unit = east_asian_spearmen
 	
-	provinces = { }
+	provinces = {88 }
 }
 
 natives_siberian = {
@@ -65,5 +65,5 @@ natives_siberian = {
 	
 	unit = mongol_bow
 	
-	provinces = { }
+	provinces = {88 }
 }
