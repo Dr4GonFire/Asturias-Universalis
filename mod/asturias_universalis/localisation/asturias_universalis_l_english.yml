@@ -399,6 +399,7 @@
  PROV84:0 "Galicia"
  PROV85:0 "Cantabria"
  PROV86:0 "Castilla y León"
+ neighbour_wasteland_area:0 "Neighbouring Lands"
  cantabrian_sea_area:0 "Cantabrian Sea"
  asturias_region:0 "Asturias"
  cantabrian_sea_region:0 "Cantabrian Sea"

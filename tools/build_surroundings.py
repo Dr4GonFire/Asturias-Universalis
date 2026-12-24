@@ -146,6 +146,9 @@ timg = Image.fromarray(ter, "P"); timg.putpalette(pal); timg.save(MAP / "terrain
 rpal = Image.open(MAP / "rivers.bmp").getpalette()
 rimg = Image.fromarray(np.where(sea, 254, 255).astype(np.uint8), "P"); rimg.putpalette(rpal); rimg.save(MAP / "rivers.bmp")
 
+import runpy
+runpy.run_path(str(ROOT / "tools/add_river.py"))              # EU4 wants at least one river
+
 # ---- default.map, climate.txt
 import re
 p = MAP / "default.map"; t = p.read_text(encoding="utf-8")

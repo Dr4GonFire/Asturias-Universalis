@@ -45,7 +45,7 @@ for f in (R / "history/provinces").glob("*.txt"):
 chk(len(list((R / "history/provinces").glob("*.txt"))) == 79, "province history count")
 # areas / regions / trade
 areas = re.findall(r"^(\w+) = \{\n\s*([\d ]+)\n\}", rd(M / "area.txt"), re.M); allp = sorted(int(x) for a in areas for x in a[1].split())
-chk(allp == list(range(1, 84)) + [87], "areas do not cover land+sea exactly once")
+chk(allp == list(range(1, 88)), "areas do not cover every province exactly once")
 tn = rd(R / "common/tradenodes/00_tradenodes.txt"); mem = sorted(int(x) for b in re.findall(r"members=\{([\d\s]+)\}", tn) for x in b.split())
 chk(mem == list(range(1, 84)) + [87], "trade node members")
 chk(tn.count("end=yes") == 1, "exactly one end node")
@@ -89,4 +89,12 @@ shared = set(re.findall(r"\d+", rd(R / "common/colonial_regions/asturias_placeho
 chk(not shared, f"province in both a colonial region and a trade company: {shared}")
 for n in range(1, 7):
     m = re.search(rf"CIRCUMNAVIGATION_PROVINCE_{n} = (\d+)", lua); chk(m and 1 <= int(m.group(1)) <= 87, f"CIRCUMNAVIGATION_PROVINCE_{n} not overridden")
+# map rules from the EU4 wiki (Map modding)
+for f in sorted((M / "terrain").glob("colormap_*.dds")):
+    b = f.read_bytes()[:128]; dim = (int.from_bytes(b[16:20], "little"), int.from_bytes(b[12:16], "little"))
+    chk(dim == (W // 2, H // 2) and b[84:88] == b"DXT1", f"{f.name}: {dim} {b[84:88]}, expected half the map size in DXT1")
+adj = [l.split(";") for l in rd(M / "adjacencies.csv").splitlines()[1:] if l and not l.startswith("-1")]
+chk(adj, "adjacencies.csv needs at least one entry")
+for a_ in adj: chk(all(1 <= int(a_[k]) <= 87 for k in (0, 1, 3)), f"adjacency with unknown province: {a_}")
+chk((r == 0).sum() == 1, "rivers.bmp needs a river with its source pixel")
 print("OK" if not bad else "\n".join(bad)); sys.exit(1 if bad else 0)

@@ -320,3 +320,7 @@ covadonga_area = {
 	87
 }
 
+# Impassable neighbours: every province needs an area
+neighbour_wasteland_area = {
+	84 85 86
+}
