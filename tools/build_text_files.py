@@ -55,12 +55,13 @@ for d_ in ("common/countries", "history/countries"):
 w("map/continent.txt", "europe = {\n\t" + " ".join(str(i) for i in list(range(1, 79)) + WASTE + [COV]) + "\n}\n")
 areas = "".join(f"{sl[i]}_area = {{\n\t{i}\n}}\n\n" for i in list(range(1, 79)) + [COV])
 w("map/area.txt", "# One area per concejo for now (comarca grouping = open decision D7)\n\n"
-  "cantabrian_sea_area = {\n\t" + " ".join(map(str, SEA)) + "\n}\n\n" + areas)
-w("map/region.txt", "random_new_world_region = {\n}\n\nasturias_region = {\n\tareas = {\n" + "".join(f"\t\t{sl[i]}_area\n" for i in list(range(1, 79)) + [COV]) + "\t}\n}\n\n"
+  "cantabrian_sea_area = {\n\t" + " ".join(map(str, SEA)) + "\n}\n\n" + areas
+  + "# Impassable neighbours: every province needs an area\nneighbour_wasteland_area = {\n\t" + " ".join(map(str, WASTE)) + "\n}\n")
+w("map/region.txt", "random_new_world_region = {\n}\n\nasturias_region = {\n\tareas = {\n" + "".join(f"\t\t{sl[i]}_area\n" for i in list(range(1, 79)) + [COV]) + "\t\tneighbour_wasteland_area\n\t}\n}\n\n"
   "cantabrian_sea_region = {\n\tareas = {\n\t\tcantabrian_sea_area\n\t}\n}\n")
 w("map/superregion.txt", "asturias_superregion = {\n\tasturias_region\n\tcantabrian_sea_region\n}\n")
 w("map/provincegroup.txt", "# Province groups (vanilla/Anbennar ship many; one trivial group so the file is not empty)\nasturias_all = {\n\t" + " ".join(str(i) for i in list(range(1, 79)) + [COV]) + "\n}\n")
-w("map/adjacencies.csv", "From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment\n-1;-1;;-1;-1;-1;-1;-1;-1\n", "latin-1")
+w("map/adjacencies.csv", "From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment\n39;16;sea;81;-1;-1;-1;-1;Nalon estuary\n-1;-1;;-1;-1;-1;-1;-1;-1\n", "latin-1")
 w("map/ambient_object.txt", "type={\n\ttype=\"eagle\"\n\tuse_animation=yes\n\tscale=0.300000\n\ttime_duration=300.000000\n\tobject={\n\t\tname=\"Eagle_Asturias\"\n\t\thidden_on_start=no\n\t\tposition={\n\t\t\t1900.000 15.000 640.000 \n\t\t}\n\t\trotation={\n\t\t\t0.000 45.000 0.000 \n\t\t}\n\t}\n}\n")
 w("map/trade_winds.txt", "# province id = rotation in degrees, 0 is pointing right, then ccw\n79 = 180\n80 = 180\n81 = 180\n82 = 180\n83 = 180\n")
 if (VAN / "seasons.txt").exists(): w("map/seasons.txt", (VAN / "seasons.txt").read_text(encoding="latin-1"))
@@ -111,16 +112,31 @@ gx = ndi.sobel(hs, axis=1) / 8; gy = ndi.sobel(hs, axis=0) / 8
 nz = np.full_like(gx, 1.0 / 1.2); n = np.stack([-gx, gy, nz], -1); n /= np.linalg.norm(n, axis=-1, keepdims=True)
 Image.fromarray(((n * 0.5 + 0.5) * 255).astype(np.uint8)).resize((W // 2, H // 2), Image.LANCZOS).save(MAP / "world_normal.bmp")
 
-# ---- colormaps (uncompressed 32-bit DDS, 2560x1280 -> same size as the map)
-def dds_old(path, rgb):
-    h, w_, _ = rgb.shape
-    bgra = np.dstack([rgb[..., 2], rgb[..., 1], rgb[..., 0], np.full((h, w_), 255, np.uint8)]).astype(np.uint8)
-    hdr = b"DDS " + struct.pack("<7I", 124, 0x100F, h, w_, w_ * 4, 0, 1) + b"\0" * 44 + struct.pack("<2I4s4I", 32, 0x41, b"\0\0\0\0", 32, 0xFF0000, 0xFF00, 0xFF) \
-          + struct.pack("<I", 0xFF000000) + struct.pack("<5I", 0x1000, 0, 0, 0, 0)
-    pathlib.Path(path).parent.mkdir(parents=True, exist_ok=True); open(path, "wb").write(hdr + bgra.tobytes())
+# ---- colormaps
+def bc1(rgb):
+    """BC1/DXT1 blocks for an RGB image (bounding-box endpoints, nearest of the four colours)."""
+    h, w_ = rgb.shape[:2]
+    a = np.pad(rgb, ((0, -h % 4), (0, -w_ % 4), (0, 0)), "edge").astype(np.int32)
+    b = a.reshape(a.shape[0] // 4, 4, a.shape[1] // 4, 4, 3).swapaxes(1, 2).reshape(-1, 16, 3)
+    def to565(c): return ((c[:, 0] * 31 + 127) // 255 << 11) | ((c[:, 1] * 63 + 127) // 255 << 5) | ((c[:, 2] * 31 + 127) // 255)
+    def from565(v): return np.stack([(v >> 11) * 255 // 31, ((v >> 5) & 63) * 255 // 63, (v & 31) * 255 // 31], 1)
+    c0, c1 = to565(b.max(1)), to565(b.min(1))          # c0 >= c1; equal means a flat block, index 0
+    e0, e1 = from565(c0), from565(c1)
+    pal = np.stack([e0, e1, (2 * e0 + e1) // 3, (e0 + 2 * e1) // 3], 1)
+    idx = ((b[:, :, None] - pal[:, None]) ** 2).sum(-1).argmin(-1)
+    idx[c0 == c1] = 0
+    out = np.empty(len(b), dtype=[("c0", "<u2"), ("c1", "<u2"), ("idx", "<u4")])
+    out["c0"], out["c1"], out["idx"] = c0, c1, (idx.astype(np.uint32) << (2 * np.arange(16, dtype=np.uint32))).sum(1)
+    return out.tobytes()
 def colormap(path, rgb):
-    """Uncompressed 32-bit, 2816x1024, no mipmaps: the format of the colormaps in the user's working EU40K mod."""
-    dds_old(path, np.array(Image.fromarray(rgb, "RGB").resize((2816, 1024), Image.LANCZOS)))
+    """Half the default.map resolution, DXT1 with mipmaps (Map modding wiki; same format as Iberia Universalis)."""
+    im = Image.fromarray(rgb, "RGB").resize((W // 2, H // 2), Image.LANCZOS)
+    levels = [bc1(np.array(im))]
+    while max(im.size) > 1:
+        im = im.resize((max(1, im.width // 2), max(1, im.height // 2)), Image.BOX); levels.append(bc1(np.array(im)))
+    hdr = b"DDS " + struct.pack("<7I", 124, 0xA1007, H // 2, W // 2, len(levels[0]), 0, len(levels)) + b"\0" * 44 \
+          + struct.pack("<2I4s5I", 32, 0x4, b"DXT1", 0, 0, 0, 0, 0) + struct.pack("<5I", 0x401008, 0, 0, 0, 0)
+    pathlib.Path(path).parent.mkdir(parents=True, exist_ok=True); open(path, "wb").write(hdr + b"".join(levels))
 # seasonal colour maps: colour by altitude (from the heightmap), hill shading, noise; snow on high ground in winter
 metres = 2650 * (np.clip(hm - 96, 0, None) / 159) ** (1 / 0.75)
 rng = np.random.default_rng(5)
@@ -136,9 +152,6 @@ PALETTES = {
 }
 SNOWLINE = {"winter": 850, "spring": 1700, "autumn": 1900}                     # metres
 sea_rgb = np.array((66, 96, 130), np.float32)
-def colormap(path, rgb):
-    """Uncompressed 32-bit, 2816x1024, no mipmaps: the format of the colormaps in the user's working EU40K mod."""
-    dds_old(path, np.array(Image.fromarray(rgb, "RGB").resize((2816, 1024), Image.LANCZOS)))
 def water():
     depth = np.clip(ndi.distance_transform_edt(sea_mask) / 250, 0, 1)[..., None]     # darker away from the coast
     return (1 - depth) * np.array((88, 132, 152)) + depth * np.array((40, 66, 104)) + grain[..., None] * 1.5
@@ -266,7 +279,7 @@ for i in range(1, 79):
 loc += [f' PROV{COV}:0 "Covadonga"', f' covadonga_area:0 "Covadonga"']
 for i in SEA: loc.append(f' PROV{i}:0 "Cantabrian Sea {i - 78}"')
 loc += [' PROV84:0 "Galicia"', ' PROV85:0 "Cantabria"', ' PROV86:0 "Castilla y León"']
-loc += [' cantabrian_sea_area:0 "Cantabrian Sea"', ' asturias_region:0 "Asturias"', ' cantabrian_sea_region:0 "Cantabrian Sea"', ' asturias_superregion:0 "Asturias"',
+loc += [' neighbour_wasteland_area:0 "Neighbouring Lands"', ' cantabrian_sea_area:0 "Cantabrian Sea"', ' asturias_region:0 "Asturias"', ' cantabrian_sea_region:0 "Cantabrian Sea"', ' asturias_superregion:0 "Asturias"',
         ' asturian:0 "Asturian"', ' cuencas_mineras_node:0 "Cuencas Mineras"', ' centro_node:0 "Centro"', ' oriente_node:0 "Oriente"', ' occidente_node:0 "Occidente"', ' musel_node:0 "Musel"', ' ASTURIAS_2026_NAME:0 "Asturias (2026 data)"', ' ASTURIAS_2026_DESC:0 "Provisional 1444.11.11 start date with 2026 data: the 78 concejos of Asturias."', ' PAP:0 "Holy See"', ' PAP_ADJ:0 "Papal"', ' REB:0 "Rebels"', ' PIR:0 "Pirates"', ' NAT:0 "Natives"', ' REB_ADJ:0 "Rebel"', ' PIR_ADJ:0 "Pirate"', ' NAT_ADJ:0 "Native"']
 (MOD / "localisation").mkdir(parents=True, exist_ok=True)
 (MOD / "localisation/asturias_universalis_l_english.yml").write_text("\n".join(loc) + "\n", encoding="utf-8", newline="\n")
