@@ -156,7 +156,7 @@ t = re.sub(r"max_provinces\s*=\s*(\d+)", lambda m: f"max_provinces = {max(int(m.
 t = re.sub(r"sea_starts\s*=\s*\{[^}]*\}", "sea_starts = {\n\t" + " ".join(map(str, SEA)) + "\n}", t)
 p.write_text(t, encoding="utf-8", newline="\n")
 p = MAP / "climate.txt"; t = p.read_text(encoding="utf-8")
-p.write_text(re.sub(r"impassable\s*=\s*\{[^}]*\}", "impassable = {\n\t" + "84 85" + "\n}", t), encoding="utf-8", newline="\n")
+p.write_text(re.sub(r"impassable\s*=\s*\{[^}]*\}", "impassable = {\n\t" + "84 85 86" + "\n}", t), encoding="utf-8", newline="\n")
 
 # ---- province table and preview
 tab = list(csv.DictReader(open(ROOT / "data/processed/provinces_78.csv", encoding="utf-8")))

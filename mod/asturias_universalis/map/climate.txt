@@ -19,7 +19,7 @@ severe_winter = {
 }
 
 impassable = {
-	84 85 
+	84 85 86 
 }
 
 mild_monsoon = {
