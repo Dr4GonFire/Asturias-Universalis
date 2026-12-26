@@ -14,7 +14,7 @@ from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import dijkstra
 
 MAP = pathlib.Path(__file__).resolve().parent.parent / "mod/asturias_universalis/map"
-X0, Y1, RES = 580478.0, 4867994.5, 62.5
+X0, Y1, RES = 628478.0, 4867994.5, 100
 Image.MAX_IMAGE_PIXELS = None
 
 def pts(s): return [tuple(map(float, p.split(","))) for p in s.split()]
@@ -23,7 +23,7 @@ RIVERS = [
     ("Eo", None, "-7.19,43.09 -7.19,43.35 -7.14,43.41 -7.05,43.47 -7.03,43.60"),
     ("Porcia", None, "-6.84,43.44 -6.88,43.51 -6.89,43.62"),
     ("Navia", None, "-6.97,42.91 -6.91,43.10 -6.87,43.21 -6.85,43.34 -6.81,43.40 -6.74,43.50 -6.72,43.62"),
-    ("Negro", None, "-6.61,43.42 -6.55,43.48 -6.535,43.62"),
+    ("Negro", None, "-6.56,43.47 -6.535,43.53 -6.535,43.62"),
     ("Esva", None, "-6.44,43.33 -6.47,43.43 -6.46,43.50 -6.45,43.62"),
     ("Nalon", None, "-5.23,43.11 -5.35,43.18 -5.45,43.22 -5.56,43.25 -5.69,43.31 -5.78,43.31 -5.87,43.31 -5.97,43.35 "
                     "-6.05,43.39 -6.11,43.49 -6.07,43.62"),

@@ -61,8 +61,8 @@ w("map/region.txt", "random_new_world_region = {\n}\n\nasturias_region = {\n\tar
   "cantabrian_sea_region = {\n\tareas = {\n\t\tcantabrian_sea_area\n\t}\n}\n")
 w("map/superregion.txt", "asturias_superregion = {\n\tasturias_region\n\tcantabrian_sea_region\n}\n")
 w("map/provincegroup.txt", "# Province groups (vanilla/Anbennar ship many; one trivial group so the file is not empty)\nasturias_all = {\n\t" + " ".join(str(i) for i in list(range(1, 79)) + [COV]) + "\n}\n")
-w("map/adjacencies.csv", "From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment\n39;69;sea;81;-1;-1;-1;-1;Nalon estuary\n-1;-1;;-1;-1;-1;-1;-1;-1\n", "latin-1")
-w("map/ambient_object.txt", "type={\n\ttype=\"eagle\"\n\tuse_animation=yes\n\tscale=0.300000\n\ttime_duration=300.000000\n\tobject={\n\t\tname=\"Eagle_Asturias\"\n\t\thidden_on_start=no\n\t\tposition={\n\t\t\t3808.000 15.000 1024.000 \n\t\t}\n\t\trotation={\n\t\t\t0.000 45.000 0.000 \n\t\t}\n\t}\n}\n")
+w("map/adjacencies.csv", "From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment\n39;69;sea;81;1073;873;1079;873;Nalon estuary\n-1;-1;;-1;-1;-1;-1;-1;-1\n", "latin-1")
+w("map/ambient_object.txt", "type={\n\ttype=\"eagle\"\n\tuse_animation=yes\n\tscale=0.300000\n\ttime_duration=300.000000\n\tobject={\n\t\tname=\"Eagle_Asturias\"\n\t\thidden_on_start=no\n\t\tposition={\n\t\t\t1900.000 15.000 640.000 \n\t\t}\n\t\trotation={\n\t\t\t0.000 45.000 0.000 \n\t\t}\n\t}\n}\n")
 w("map/trade_winds.txt", "# province id = rotation in degrees, 0 is pointing right, then ccw\n79 = 180\n80 = 180\n81 = 180\n82 = 180\n83 = 180\n")
 if (VAN / "seasons.txt").exists(): w("map/seasons.txt", (VAN / "seasons.txt").read_text(encoding="latin-1"))
 # terrain.txt: vanilla definitions with every terrain_override emptied
@@ -153,7 +153,7 @@ PALETTES = {
 SNOWLINE = {"winter": 850, "spring": 1700, "autumn": 1900}                     # metres
 sea_rgb = np.array((66, 96, 130), np.float32)
 def water():
-    depth = np.clip(ndi.distance_transform_edt(sea_mask) / 400, 0, 1)[..., None]     # darker away from the coast
+    depth = np.clip(ndi.distance_transform_edt(sea_mask) / 250, 0, 1)[..., None]     # darker away from the coast
     return (1 - depth) * np.array((88, 132, 152)) + depth * np.array((40, 66, 104)) + grain[..., None] * 1.5
 for season, pal_ in PALETTES.items():
     rgb = np.stack([np.interp(relief, HEIGHTS, [c[k] for c in pal_]) for k in range(3)], -1)

@@ -7,7 +7,7 @@ type={
 		name="Eagle_Asturias"
 		hidden_on_start=no
 		position={
-			3808.000 15.000 1024.000 
+			1900.000 15.000 640.000 
 		}
 		rotation={
 			0.000 45.000 0.000 
