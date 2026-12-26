@@ -89,5 +89,6 @@ asturias_region = {
 cantabrian_sea_region = {
 	areas = {
 		cantabrian_sea_area
+		cares_area
 	}
 }
