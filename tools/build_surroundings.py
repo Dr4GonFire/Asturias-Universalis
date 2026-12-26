@@ -16,12 +16,12 @@ from scipy import ndimage as ndi
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MAP = ROOT / "mod/asturias_universalis/map"
-W, H = 2560, 1280
-X0, Y1, RES = 628478.0, 4867994.5, 100           # EPSG:25829 of the top-left canvas corner (fitted to the concejos)
+W, H = 5632, 2048
+X0, Y1, RES = 580478.0, 4867994.5, 62.5          # EPSG:25829 of the top-left canvas corner (fitted to the concejos)
 SEA = list(range(79, 84))
 REGIONS = {84: ("Galicia", 450), 85: ("Cantabria", 500), 86: ("Castilla y León", 950)}   # id: (name, typical altitude m)
 WASTE = list(REGIONS); COV = 87; LAST = COV
-CX, CY, R, PARENT = 1911, 672, 11, 12            # Covadonga sanctuary, cut out of Cangas de Onis
+CX, CY, R, PARENT = 3826, 1075, 18, 12            # Covadonga sanctuary, cut out of Cangas de Onis
 NAMES = {**{s: f"Cantabrian Sea {s - 78}" for s in SEA}, **{k: v[0] for k, v in REGIONS.items()}, COV: "Covadonga"}
 CROSS = ndi.generate_binary_structure(2, 1)
 def rgb(i): return ((i * 67) % 256, (i * 131) % 256, (i * 193) % 256)
@@ -152,17 +152,17 @@ runpy.run_path(str(ROOT / "tools/add_river.py"))              # EU4 wants at lea
 # ---- default.map, climate.txt
 import re
 p = MAP / "default.map"; t = p.read_text(encoding="utf-8")
-t = re.sub(r"max_provinces\s*=\s*\d+", f"max_provinces = {LAST + 1}", t)
+t = re.sub(r"max_provinces\s*=\s*(\d+)", lambda m: f"max_provinces = {max(int(m.group(1)), LAST + 1)}", t)
 t = re.sub(r"sea_starts\s*=\s*\{[^}]*\}", "sea_starts = {\n\t" + " ".join(map(str, SEA)) + "\n}", t)
 p.write_text(t, encoding="utf-8", newline="\n")
 p = MAP / "climate.txt"; t = p.read_text(encoding="utf-8")
-p.write_text(re.sub(r"impassable\s*=\s*\{[^}]*\}", "impassable = {\n\t" + " ".join(map(str, WASTE)) + "\n}", t), encoding="utf-8", newline="\n")
+p.write_text(re.sub(r"impassable\s*=\s*\{[^}]*\}", "impassable = {\n\t" + "84 85" + "\n}", t), encoding="utf-8", newline="\n")
 
 # ---- province table and preview
 tab = list(csv.DictReader(open(ROOT / "data/processed/provinces_78.csv", encoding="utf-8")))
 for r in tab:
     y, x = np.nonzero(ids == int(r["province_id"]))
-    r.update(pixels=len(y), area_km2=round(len(y) / 100, 1), centroid_x=int(x.mean()), centroid_y=int(y.mean()))
+    r.update(pixels=len(y), area_km2=round(len(y) * (RES / 1000) ** 2, 1), centroid_x=int(x.mean()), centroid_y=int(y.mean()))
 with open(ROOT / "data/processed/provinces_78.csv", "w", newline="", encoding="utf-8") as f:
     wr = csv.DictWriter(f, tab[0].keys()); wr.writeheader(); wr.writerows(tab)
 pv = lut[ids]; line = (ids != np.roll(ids, -1, 0)) | (ids != np.roll(ids, -1, 1)); line[-1] = line[:, -1] = False

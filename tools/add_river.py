@@ -1,38 +1,146 @@
 #!/usr/bin/env python3
-"""Draw the Nalon into map/rivers.bmp: 1 px wide, 4-connected, one source, ending at the coast.
+"""Draw the Asturian rivers into map/rivers.bmp, following the base game's conventions.
 
-The course is approximate (hand-picked waypoints), not surveyed data.
-Palette indices: 0 source (green), 3 and 4 widths (blues), 254 sea, 255 land.
+1 px wide, 4-connected. Each river system has one green source (0) and ends at the coast; a tributary is a blue line
+whose last pixel, touching the river it joins, is red (1). Widths: 3 upper course, 4 middle, 6 lower. 254 sea, 255 land.
+Courses follow the valleys of heightmap.bmp between hand-picked, approximate waypoints (lon, lat); not surveyed data.
 """
 import pathlib
 import numpy as np
 from PIL import Image
 from pyproj import Transformer
+from scipy import ndimage as ndi
+from scipy.sparse import coo_matrix
+from scipy.sparse.csgraph import dijkstra
 
-PATH = pathlib.Path(__file__).resolve().parent.parent / "mod/asturias_universalis/map/rivers.bmp"
-X0, Y1, RES = 628478.0, 4867994.5, 100
-POINTS = [(-5.23, 43.11), (-5.40, 43.19), (-5.56, 43.25), (-5.69, 43.30), (-5.84, 43.31),   # lon, lat
-          (-5.97, 43.34), (-6.05, 43.39), (-6.11, 43.49), (-6.08, 43.56), (-6.08, 43.62)]
+MAP = pathlib.Path(__file__).resolve().parent.parent / "mod/asturias_universalis/map"
+X0, Y1, RES = 580478.0, 4867994.5, 62.5
+Image.MAX_IMAGE_PIXELS = None
 
-img = Image.open(PATH); pal = img.getpalette(); r = np.array(img)
+def pts(s): return [tuple(map(float, p.split(","))) for p in s.split()]
+# name, river it joins (None: flows to the sea), waypoints from the headwater down
+RIVERS = [
+    ("Eo", None, "-7.19,43.09 -7.19,43.35 -7.14,43.41 -7.05,43.47 -7.03,43.60"),
+    ("Porcia", None, "-6.84,43.44 -6.88,43.51 -6.89,43.62"),
+    ("Navia", None, "-6.97,42.91 -6.91,43.10 -6.87,43.21 -6.85,43.34 -6.81,43.40 -6.74,43.50 -6.72,43.62"),
+    ("Negro", None, "-6.61,43.42 -6.55,43.48 -6.535,43.62"),
+    ("Esva", None, "-6.44,43.33 -6.47,43.43 -6.46,43.50 -6.45,43.62"),
+    ("Nalon", None, "-5.23,43.11 -5.35,43.18 -5.45,43.22 -5.56,43.25 -5.69,43.31 -5.78,43.31 -5.87,43.31 -5.97,43.35 "
+                    "-6.05,43.39 -6.11,43.49 -6.07,43.62"),
+    ("Aviles", None, "-5.99,43.50 -5.92,43.555 -5.93,43.65"),
+    ("Abono", None, "-5.84,43.46 -5.74,43.54 -5.72,43.65"),
+    ("Piles", None, "-5.61,43.47 -5.64,43.54 -5.64,43.65"),
+    ("Villaviciosa", None, "-5.50,43.42 -5.43,43.48 -5.39,43.62"),
+    ("Sella", None, "-5.04,43.14 -5.10,43.24 -5.13,43.35 -5.18,43.39 -5.06,43.46 -5.06,43.55"),
+    ("Bedon", None, "-4.95,43.37 -4.87,43.50"),
+    ("Puron", None, "-4.75,43.38 -4.70,43.50"),
+    ("Deva", None, "-4.62,43.15 -4.58,43.33 -4.52,43.39 -4.51,43.46"),
+    ("Ibias", "Navia", "-6.66,42.99 -6.87,43.04 -6.90,43.13"),
+    ("Agueira", "Navia", "-7.03,43.26 -6.94,43.25 -6.85,43.27"),
+    ("Narcea", "Nalon", "-6.54,42.99 -6.55,43.17 -6.41,43.25 -6.25,43.36 -6.16,43.41 -6.07,43.43"),
+    ("Naviego", "Narcea", "-6.45,43.00 -6.50,43.08 -6.55,43.17"),
+    ("Piguena", "Narcea", "-6.27,43.05 -6.22,43.20 -6.25,43.36"),
+    ("Somiedo", "Piguena", "-6.33,43.04 -6.26,43.10 -6.22,43.20"),
+    ("Cubia", "Nalon", "-6.15,43.27 -6.07,43.39"),
+    ("Trubia", "Nalon", "-6.00,43.07 -6.09,43.15 -6.03,43.25 -5.97,43.35"),
+    ("Quiros", "Trubia", "-5.90,43.09 -5.97,43.15 -6.04,43.22"),
+    ("Caudal-Lena", "Nalon", "-5.77,43.01 -5.83,43.16 -5.77,43.25 -5.86,43.31"),
+    ("Aller", "Caudal-Lena", "-5.42,43.07 -5.58,43.16 -5.73,43.17 -5.82,43.19"),
+    ("Nora", "Nalon", "-5.55,43.41 -5.66,43.39 -5.81,43.41 -5.95,43.39 -6.02,43.37"),
+    ("Norena", "Nora", "-5.71,43.34 -5.71,43.40"),
+    ("Pilona", "Sella", "-5.55,43.39 -5.36,43.35 -5.18,43.39"),
+    ("Ponga", "Sella", "-5.16,43.12 -5.16,43.22 -5.11,43.28"),
+    ("Dobra", "Sella", "-4.98,43.19 -5.06,43.28 -5.13,43.33"),
+    ("Guena", "Sella", "-4.93,43.34 -5.01,43.35 -5.13,43.35"),
+    ("Cares", "Deva", "-4.93,43.16 -4.84,43.26 -4.81,43.31 -4.58,43.33"),
+    ("Duje", "Cares", "-4.79,43.19 -4.84,43.26"),
+    ("Casano", "Cares", "-4.92,43.28 -4.81,43.31"),
+]
+
+img = Image.open(MAP / "rivers.bmp"); pal = img.getpalette(); r = np.array(img)
+H, W = r.shape
 r[r < 254] = 255
+sea = r == 254
+hm = np.array(Image.open(MAP / "heightmap.bmp").convert("L")).astype(float)
+# cheap on valley floors, dear on slopes and ridges
+cost = 0.2 + np.exp(np.clip(hm - ndi.minimum_filter(hm, 41), 0, 60) / 5.0)
 tf = Transformer.from_crs(4258, 25829, always_xy=True)
-pts = [(int((Y1 - y) // RES), int((x - X0) // RES)) for x, y in (tf.transform(*p) for p in POINTS)]
-path = [pts[0]]
-for (y1, x1) in pts[1:]:
-    y0, x0 = path[-1]; dy, dx = abs(y1 - y0), abs(x1 - x0); iy = ix = 0
-    while (iy, ix) != (dy, dx):                       # one orthogonal step at a time along the straight line
-        if iy == dy or (ix < dx and (ix + 0.5) * dy < (iy + 0.5) * dx): ix += 1
-        else: iy += 1
-        path.append((y0 + iy * np.sign(y1 - y0), x0 + ix * np.sign(x1 - x0)))
-# stop on the last land pixel before the sea
-end = next(n for n, p in enumerate(path) if r[p] == 254)
-path = path[:end]
-for n, p in enumerate(path): r[p] = 0 if n == 0 else 3 if n < len(path) // 2 else 4
-# validate: every pixel touches only its neighbours in the path (no branches, loops or 2x2 blocks)
-cells = set(path)
-for n, (y, x) in enumerate(path):
-    touching = sum(c in cells for c in ((y - 1, x), (y + 1, x), (y, x - 1), (y, x + 1)))
-    assert touching == (1 if n in (0, len(path) - 1) else 2), (n, y, x)
-out = Image.fromarray(r, "P"); out.putpalette(pal); out.save(PATH)
-print("river:", len(path), "px, source", path[0], "mouth", path[-1])
+def pixel(p):
+    x, y = tf.transform(*p)
+    return (int(np.clip((Y1 - y) // RES, 1, H - 2)), int(np.clip((x - X0) // RES, 1, W - 2)))
+
+def route(a, b, margin=60):
+    y0, x0 = min(a[0], b[0]) - margin, min(a[1], b[1]) - margin
+    y0, x0 = max(y0, 0), max(x0, 0)
+    c = cost[y0:max(a[0], b[0]) + margin, x0:max(a[1], b[1]) + margin]
+    h, w = c.shape; n = np.arange(h * w).reshape(h, w)
+    src, dst, val = [], [], []
+    for u, v in ((n[:, :-1], n[:, 1:]), (n[:-1], n[1:])):
+        for s, d in ((u, v), (v, u)):
+            src.append(s.ravel()); dst.append(d.ravel()); val.append(c.ravel()[d.ravel()])
+    g = coo_matrix((np.concatenate(val), (np.concatenate(src), np.concatenate(dst))), shape=(h * w, h * w)).tocsr()
+    start, k = n[a[0] - y0, a[1] - x0], n[b[0] - y0, b[1] - x0]
+    _, prev = dijkstra(g, indices=start, return_predecessors=True)
+    out = []
+    while k != start: out.append((y0 + k // w, x0 + k % w)); k = prev[k]
+    return [a] + [(int(y), int(x)) for y, x in out[::-1]]
+
+def beside(p): return [(p[0] - 1, p[1]), (p[0] + 1, p[1]), (p[0], p[1] - 1), (p[0], p[1] + 1)]
+
+def unloop(path):
+    """Cut every place where the line comes back to touch itself."""
+    at = {p: n for n, p in enumerate(path)}; out = [path[0]]; n = 0
+    while n < len(path) - 1:
+        n = max(at[q] for q in beside(path[n]) if q in at and at[q] > n)
+        out.append(path[n])
+    return out
+
+def join(cut, parent):
+    """End a tributary on a pixel that touches exactly one river pixel, belonging to its parent."""
+    for back in range(1, min(80, len(cut))):
+        head = cut[:-back]; seen = set(head) | {cut[-back]}; blocked = set(head[:-1])
+        queue = [(cut[-back], [cut[-back]])]
+        for p, way in queue:
+            touch = [q for q in beside(p) if q in river]
+            if touch:
+                if len(touch) == 1 and river[touch[0]] == parent: return head + way
+                continue
+            if len(way) > back + 40: continue
+            for q in beside(p):
+                if q in seen or q in river or sea[q]: continue
+                if any(s in blocked or s in way[:-1] for s in beside(q)): continue   # no touching itself
+                seen.add(q); queue.append((q, way + [q]))
+    return []
+
+river = {}                                   # pixel -> name
+for name, parent, spec in RIVERS:
+    way = [pixel(p) for p in pts(spec)]
+    path = [way[0]]
+    for a, b in zip(way, way[1:]): path += route(a, b)[1:]
+    if parent and river:                     # make sure the line reaches its parent: aim at the closest point of it
+        goal = min((q for q, n in river.items() if n == parent), key=lambda q: (q[0] - path[-1][0]) ** 2 + (q[1] - path[-1][1]) ** 2, default=None)
+        if goal: path += route(path[-1], goal)[1:]
+    path = unloop(path)
+    cut, hit = [], False
+    for p in path:
+        if sea[p]: break
+        if p in river or any(q in river for q in beside(p)):
+            hit = True
+            break                                  # never cross another line
+        cut.append(p)
+    if parent:
+        cut = join(cut, parent) if hit else []
+        ok = bool(cut)
+    else:
+        ok = bool(cut) and any(sea[q] for q in beside(cut[-1]))
+    if not ok or len(cut) < 8:
+        print("SKIPPED", name, "(did not reach", parent or "the sea", ")"); continue
+    for n, p in enumerate(cut):
+        f = n / len(cut)
+        width = 3 if f < 0.45 or parent and f < 0.7 else 4 if f < 0.8 or parent else 6
+        r[p] = width; river[p] = name
+    if parent: r[cut[-1]] = 1
+    else: r[cut[0]] = 0
+    print(f"{name}: {len(cut)} px" + (f", joins {parent}" if parent else ", to the sea"))
+
+out = Image.fromarray(r, "P"); out.putpalette(pal); out.save(MAP / "rivers.bmp")

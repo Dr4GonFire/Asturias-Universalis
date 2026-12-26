@@ -16,7 +16,7 @@ for l in rd(M / "definition.csv").splitlines()[1:]:
     if len(p) > 3: d[int(p[0])] = tuple(map(int, p[1:4]))
 chk(cols == set(d.values()) and len(set(d.values())) == len(d), "province colours != definition.csv")
 chk(sorted(d) == list(range(1, 88)), "definition ids not 1..87")
-chk(re.search(r"max_provinces\s*=\s*88", rd(M / "default.map")), "max_provinces != 88")
+dm = rd(M / "default.map"); chk(int(re.search(r"max_provinces\s*=\s*(\d+)", dm).group(1)) >= 88, "max_provinces below 88")
 pos = set(map(int, re.findall(r"^(\d+)=\{", rd(M / "positions.txt"), re.M))); chk(pos == set(range(1, 88)), "positions.txt ids")
 # tags / countries / history
 tags = dict(re.findall(r'^([A-Z]{3}) = "countries/([^"]+)"', rd(R / "common/country_tags/00_countries.txt"), re.M))
@@ -96,5 +96,5 @@ for f in sorted((M / "terrain").glob("colormap_*.dds")):
 adj = [l.split(";") for l in rd(M / "adjacencies.csv").splitlines()[1:] if l and not l.startswith("-1")]
 chk(adj, "adjacencies.csv needs at least one entry")
 for a_ in adj: chk(all(1 <= int(a_[k]) <= 87 for k in (0, 1, 3)), f"adjacency with unknown province: {a_}")
-chk((r == 0).sum() == 1, "rivers.bmp needs a river with its source pixel")
+chk((r == 0).sum() >= 1, "rivers.bmp needs a river with its source pixel")
 print("OK" if not bad else "\n".join(bad)); sys.exit(1 if bad else 0)
