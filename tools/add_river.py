@@ -14,7 +14,7 @@ from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import dijkstra
 
 MAP = pathlib.Path(__file__).resolve().parent.parent / "mod/asturias_universalis/map"
-X0, Y1, RES = 628478.0, 4867994.5, 100
+X0, Y1, RES = 580478.0, 4867994.5, 62.5
 Image.MAX_IMAGE_PIXELS = None
 
 def pts(s): return [tuple(map(float, p.split(","))) for p in s.split()]
