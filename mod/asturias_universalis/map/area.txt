@@ -324,3 +324,7 @@ covadonga_area = {
 neighbour_wasteland_area = {
 	84 85 86
 }
+
+cares_area = {
+	88
+}
