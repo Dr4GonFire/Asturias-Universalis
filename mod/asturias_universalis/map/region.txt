@@ -82,6 +82,7 @@ asturias_region = {
 		villayon_area
 		yernes_y_tameza_area
 		covadonga_area
+		la_colladona_area
 		neighbour_wasteland_area
 	}
 }
@@ -89,6 +90,5 @@ asturias_region = {
 cantabrian_sea_region = {
 	areas = {
 		cantabrian_sea_area
-		cares_area
 	}
 }

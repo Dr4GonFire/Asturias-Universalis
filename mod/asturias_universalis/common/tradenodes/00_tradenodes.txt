@@ -13,7 +13,7 @@ cuencas_mineras_node={
 		}
 	}
 	members={
-		2 6 15 31 32 33 37 38 58 60 67 
+		2 6 15 31 32 33 37 38 58 60 67 88 
 	}
 }
 centro_node={

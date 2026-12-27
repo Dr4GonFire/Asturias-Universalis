@@ -10,7 +10,6 @@ only_used_for_random = {
 }
 
 lakes = {
-	88
 }
 
 force_coastal = {

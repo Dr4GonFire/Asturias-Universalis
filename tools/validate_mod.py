@@ -24,7 +24,7 @@ chk(len(tags) == 82, f"{len(tags)} tags")
 hist = {f.name.split(" - ")[0]: f for f in (R / "history/countries").glob("*.txt")}
 cult_txt = rd(R / "common/cultures/00_cultures.txt"); cultures = set(re.findall(r"^\t(\w+) = \{\n\t\tprimary", cult_txt, re.M))
 chk(len(cultures) == 78, f"{len(cultures)} cultures")
-loc = (R / "localisation/asturias_universalis_l_english.yml").read_text(encoding="utf-8")
+loc = (R / "localisation/replace/asturias_universalis_l_english.yml").read_text(encoding="utf-8")
 keys = re.findall(r"^ ([A-Za-z0-9_.-]+):\d", loc, re.M); low = [k.lower() for k in keys]
 chk(len(low) == len(set(low)), "duplicate/case-colliding localisation keys: " + str({k for k in low if low.count(k) > 1}))
 for t, f in tags.items():
@@ -42,12 +42,11 @@ for f in (R / "history/provinces").glob("*.txt"):
     t = rd(f)
     for k in re.findall(r"^culture = (\w+)", t, re.M): chk(k in cultures, f"{f.name}: culture {k}")
     for k in re.findall(r"^owner = (\w+)", t, re.M): chk(k in tags, f"{f.name}: owner {k}")
-chk(len(list((R / "history/provinces").glob("*.txt"))) == 79, "province history count")
 # areas / regions / trade
 areas = re.findall(r"^(\w+) = \{\n\s*([\d ]+)\n\}", rd(M / "area.txt"), re.M); allp = sorted(int(x) for a in areas for x in a[1].split())
 chk(allp == list(range(1, 89)), "areas do not cover every province exactly once")
 tn = rd(R / "common/tradenodes/00_tradenodes.txt"); mem = sorted(int(x) for b in re.findall(r"members=\{([\d\s]+)\}", tn) for x in b.split())
-chk(mem == list(range(1, 84)) + [87], "trade node members")
+chk(mem == list(range(1, 84)) + [87, 88], "trade node members")
 chk(tn.count("end=yes") == 1, "exactly one end node")
 for name in re.findall(r'name="(\w+)"', tn): chk(re.search(rf"^{name}=\{{", tn, re.M), f"outgoing target {name} undefined")
 # ---- bitmap rules the game is strict about
@@ -67,10 +66,12 @@ for i in range(4):
 chk(not x4.any(), f"{x4.sum()} points where 4 provinces meet")
 for i in range(79, 89):
     n = ndi.label(ids == i)[1]; chk(n == 1, f"province {i} is in {n} pieces")
-sea = (ids >= 79) & (ids <= 83); lake = ids == 88; h = np.array(Image.open(M / "heightmap.bmp")); r = np.array(Image.open(M / "rivers.bmp")); tr = np.array(Image.open(M / "terrain.bmp"))
-chk((h[sea | lake] < 95).all() and (h[~(sea | lake)] >= 95).all(), "heightmap land/sea does not match provinces")
-chk(((r == 254) == (sea | lake)).all(), "rivers.bmp sea mask does not match provinces")
-chk((tr[lake] == 17).all() and ((tr == 15) == sea).all(), "terrain.bmp ocean does not match provinces")
+sea = (ids >= 79) & (ids <= 83); h = np.array(Image.open(M / "heightmap.bmp")); r = np.array(Image.open(M / "rivers.bmp")); tr = np.array(Image.open(M / "terrain.bmp"))
+channel = ~sea & (ndi.distance_transform_edt(~(r < 12)) <= 5)    # rivers are sunk below sea level inside land provinces
+chk((h[sea | channel] < 95).all() and (h[~(sea | channel)] >= 95).all(), "heightmap land/water does not match provinces and rivers")
+chk(((r == 254) == sea).all(), "rivers.bmp sea mask does not match provinces")
+chk(((tr == 15) == sea).all(), "terrain.bmp ocean does not match provinces")
+chk(sorted(int(f.name.split()[0]) for f in (R / "history/provinces").glob("*.txt")) == list(range(1, 89)), "every province needs exactly one history file")
 for i in range(79, 84): chk((ndi.binary_dilation(ids == i) & ~sea).any(), f"sea zone {i} touches no land")
 pos_txt = rd(M / "positions.txt")
 for i, body in re.findall(r"^(\d+)=\{\n\tposition=\{\n\t\t([^\n]+)", pos_txt, re.M):

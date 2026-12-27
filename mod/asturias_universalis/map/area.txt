@@ -325,6 +325,6 @@ neighbour_wasteland_area = {
 	84 85 86
 }
 
-cares_area = {
+la_colladona_area = {
 	88
 }
