@@ -2,8 +2,10 @@
 """Draw the Asturian rivers into map/rivers.bmp, following the base game's conventions.
 
 1 px wide, 4-connected. Each river system has one green source (0) and ends at the coast; a tributary is a blue line
-whose last pixel, touching the river it joins, is red (1). Widths: 3 upper course, 4 middle, 6 lower. 254 sea, 255 land.
-Courses follow the valleys of heightmap.bmp between hand-picked, approximate waypoints (lon, lat); not surveyed data.
+whose last pixel, touching the river it joins, is red (1). The blue index grows with the flow. 254 sea, 255 land.
+Courses follow the valleys of heightmap.bmp between hand-picked, approximate waypoints (lon, lat); where a concejo
+border runs along a valley floor the river follows it, because those borders are usually the real river. Not surveyed data.
+`paths` and `flows` (per river) are left behind for tools/shape_rivers.py.
 """
 import pathlib
 import numpy as np
@@ -46,12 +48,13 @@ RIVERS = [
     ("Quiros", "Trubia", "-5.90,43.09 -5.97,43.15 -6.04,43.22"),
     ("Caudal-Lena", "Nalon", "-5.77,43.01 -5.83,43.16 -5.77,43.25 -5.86,43.31"),
     ("Aller", "Caudal-Lena", "-5.42,43.07 -5.58,43.16 -5.73,43.17 -5.82,43.19"),
-    ("Nora", "Nalon", "-5.55,43.41 -5.66,43.39 -5.81,43.41 -5.95,43.39 -6.02,43.37"),
+    ("Nora", "Nalon", "-5.55,43.41 -5.66,43.39 -5.81,43.41 "
+                     "-5.934,43.394 -5.929,43.387 -5.929,43.377 -5.938,43.371 -5.948,43.375 -5.957,43.373 -5.962,43.373 -5.964,43.379 -5.972,43.383 -5.976,43.384"),
     ("Norena", "Nora", "-5.71,43.34 -5.71,43.40"),
     ("Pilona", "Sella", "-5.55,43.39 -5.36,43.35 -5.18,43.39"),
     ("Ponga", "Sella", "-5.16,43.12 -5.16,43.22 -5.11,43.28"),
+    ("Guena", "Sella", "-4.93,43.34 -5.01,43.35 -5.10,43.355"),
     ("Dobra", "Sella", "-4.98,43.19 -5.06,43.28 -5.13,43.33"),
-    ("Guena", "Sella", "-4.93,43.34 -5.01,43.35 -5.13,43.35"),
     ("Cares", "Deva", "-4.93,43.16 -4.84,43.26 -4.81,43.31 -4.58,43.33"),
     ("Duje", "Cares", "-4.79,43.19 -4.84,43.26"),
     ("Casano", "Cares", "-4.92,43.28 -4.81,43.31"),
@@ -64,6 +67,16 @@ sea = r == 254
 hm = np.array(Image.open(MAP / "heightmap.bmp").convert("L")).astype(float)
 # cheap on valley floors, dear on slopes and ridges
 cost = 0.2 + np.exp(np.clip(hm - ndi.minimum_filter(hm, 41), 0, 60) / 5.0)
+# approximate mean flow (m3/s) each river adds on its own, without its tributaries: relative sizes, not gauge data
+LOCAL = {"Eo": 20, "Porcia": 3, "Navia": 50, "Negro": 2, "Esva": 10, "Nalon": 28, "Aviles": 2, "Abono": 3, "Piles": 1.5,
+         "Villaviciosa": 3, "Sella": 14, "Bedon": 4, "Puron": 1.5, "Deva": 14, "Ibias": 12, "Agueira": 5, "Narcea": 22,
+         "Naviego": 5, "Piguena": 8, "Somiedo": 6, "Cubia": 3, "Trubia": 8, "Quiros": 8, "Caudal-Lena": 14, "Aller": 10,
+         "Nora": 8, "Norena": 1, "Pilona": 10, "Ponga": 6, "Dobra": 6, "Guena": 4, "Cares": 12, "Duje": 4, "Casano": 3}
+# concejo borders attract the line (ridge borders stay dear: the slope cost dwarfs the discount)
+prov = np.array(Image.open(MAP / "provinces.bmp").convert("RGB")).astype(np.int32)
+key = prov[..., 0] << 16 | prov[..., 1] << 8 | prov[..., 2]
+border = (key != np.roll(key, 1, 0)) | (key != np.roll(key, 1, 1))
+cost = np.where(border & ~sea, cost * 0.15, cost)
 tf = Transformer.from_crs(4258, 25829, always_xy=True)
 def pixel(p):
     x, y = tf.transform(*p)
@@ -113,6 +126,7 @@ def join(cut, parent):
     return []
 
 river = {}                                   # pixel -> name
+paths, parents = {}, {}
 for name, parent, spec in RIVERS:
     way = [pixel(p) for p in pts(spec)]
     path = [way[0]]
@@ -135,12 +149,23 @@ for name, parent, spec in RIVERS:
         ok = bool(cut) and any(sea[q] for q in beside(cut[-1]))
     if not ok or len(cut) < 8:
         print("SKIPPED", name, "(did not reach", parent or "the sea", ")"); continue
-    for n, p in enumerate(cut):
-        f = n / len(cut)
-        width = 3 if f < 0.45 or parent and f < 0.7 else 4 if f < 0.8 or parent else 6
-        r[p] = width; river[p] = name
-    if parent: r[cut[-1]] = 1
-    else: r[cut[0]] = 0
+    for p in cut: river[p] = name
+    paths[name] = cut; parents[name] = parent
     print(f"{name}: {len(cut)} px" + (f", joins {parent}" if parent else ", to the sea"))
+
+# flow along each river: its own water grows from the source down, a tributary adds its whole flow where it joins
+def total(name): return LOCAL[name] + sum(total(n) for n, p in parents.items() if p == name)
+flows = {}
+for name, path in paths.items():
+    q = LOCAL[name] * np.linspace(0.02, 1, len(path))
+    for trib, par in parents.items():
+        if par != name: continue
+        end = paths[trib][-1]
+        at = min(range(len(path)), key=lambda k: abs(path[k][0] - end[0]) + abs(path[k][1] - end[1]))
+        q[at:] += total(trib)
+    flows[name] = q
+    for p, v in zip(path, q): r[p] = 3 + int(np.searchsorted([6, 15, 30, 55, 80], v))
+    if parents[name]: r[path[-1]] = 1
+    else: r[path[0]] = 0
 
 out = Image.fromarray(r, "P"); out.putpalette(pal); out.save(MAP / "rivers.bmp")

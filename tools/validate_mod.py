@@ -67,8 +67,9 @@ chk(not x4.any(), f"{x4.sum()} points where 4 provinces meet")
 for i in range(79, 89):
     n = ndi.label(ids == i)[1]; chk(n == 1, f"province {i} is in {n} pieces")
 sea = (ids >= 79) & (ids <= 83); h = np.array(Image.open(M / "heightmap.bmp")); r = np.array(Image.open(M / "rivers.bmp")); tr = np.array(Image.open(M / "terrain.bmp"))
-channel = ~sea & (ndi.distance_transform_edt(~(r < 12)) <= 5)    # rivers are sunk below sea level inside land provinces
-chk((h[sea | channel] < 95).all() and (h[~(sea | channel)] >= 95).all(), "heightmap land/water does not match provinces and rivers")
+# rivers are sunk below sea level inside land provinces, wider downstream (tools/shape_rivers.py)
+chk((h[sea] < 95).all(), "sea above water level")
+chk((ndi.distance_transform_edt(~(r < 12))[~sea & (h < 95)] <= 14).all(), "water on land away from any river")
 chk(((r == 254) == sea).all(), "rivers.bmp sea mask does not match provinces")
 chk(((tr == 15) == sea).all(), "terrain.bmp ocean does not match provinces")
 chk(sorted(int(f.name.split()[0]) for f in (R / "history/provinces").glob("*.txt")) == list(range(1, 89)), "every province needs exactly one history file")
