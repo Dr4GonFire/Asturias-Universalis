@@ -3,7 +3,7 @@
 owner = SAN
 controller = SAN
 add_core = SAN
-culture = maureliano
+culture = aureliano
 religion = catholic
 hre = no
 base_tax = 7

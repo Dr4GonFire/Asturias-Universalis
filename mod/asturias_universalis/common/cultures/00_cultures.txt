@@ -300,7 +300,7 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	maureliano = {
+	aureliano = {
 		primary = SAN
 		country = { }
 		province = { }
