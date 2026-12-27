@@ -164,7 +164,7 @@ for name, path in paths.items():
         at = min(range(len(path)), key=lambda k: abs(path[k][0] - end[0]) + abs(path[k][1] - end[1]))
         q[at:] += total(trib)
     flows[name] = q
-    for p, v in zip(path, q): r[p] = 3 + int(np.searchsorted([6, 15, 30, 55, 80], v))
+    for p, v in zip(path, q): r[p] = 3 + int(np.searchsorted([5, 10, 18, 28, 42, 60, 85, 110], v))
     if parents[name]: r[path[-1]] = 1
     else: r[path[0]] = 0
 
