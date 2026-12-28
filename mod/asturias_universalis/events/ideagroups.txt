@@ -1,0 +1,18 @@
+# The base game event that offers the new national ideas; replace_path="events" had removed it.
+namespace = ideagroups
+
+country_event = {
+	id = ideagroups.1
+	title = "asturias_ideas.t"
+	desc = "asturias_ideas.d"
+	picture = ADVISOR_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = "asturias_ideas.a"
+		swap_free_idea_group = yes
+	}
+	option = {
+		name = "asturias_ideas.b"
+	}
+}

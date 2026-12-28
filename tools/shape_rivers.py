@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Rivers that widen downstream and concejo borders snapped to them.
+Then turns the lower Nalon (from the Narcea down) and the Sella mouth into estuaries that belong to the sea zones,
+so they are wide water and no concejo border crosses them.
 
-The land stays dry: like the base game, rivers live only in rivers.bmp, where the engine draws them as moving water
+Everywhere else the land stays dry: like the base game, rivers live only in rivers.bmp, where the engine draws them as moving water
 whose width follows the colour index. Water cut into the heightmap would hide that and show borders across the sea. Starts from fixed commits, so it is safe to re-run.
 Usage: python3 -I tools/shape_rivers.py      (needs the full git history)
 """
@@ -45,6 +47,8 @@ if wet.any():
     near = ndi.distance_transform_edt(wet | sea, return_distances=False, return_indices=True)
     hm[wet] = np.maximum(96, hm[tuple(i[wet] for i in near)])
 write_bmp(MAP / "heightmap.bmp", hm, hhead)
+for name in ("rivers.bmp", "terrain.bmp"):     # the router reads the sea mask: undo any estuaries from a previous run
+    (MAP / name).write_bytes(old(BASE, name))
 
 # ---- river lines
 riv = runpy.run_path(str(ROOT / "tools/add_river.py"))
@@ -134,6 +138,53 @@ assert (np.bincount(ids.ravel(), minlength=LAST + 1)[1:] > 0).all()
 assert not (ndi.binary_dilation(ids == 2, SQUARE) & (ids == 32)).any(), "Aller touches Laviana: the strait is pointless"
 write_bmp(MAP / "provinces.bmp", colours[ids], phead)
 
+# ---- estuaries: real sea (not sunken concejo land), widening to the mouth
+before = ids.copy()
+def smooth(t): return t * t * (3 - 2 * t)
+def estuary(name, start, w0, w1, mouth, east=0):
+    """Water along paths[name][start:]: half width w0 -> w1, plus `mouth` over the last pixels."""
+    path = np.array(paths[name][start:]); mid = ndi.uniform_filter1d(path.astype(float), 15, axis=0, mode="nearest")
+    f = np.linspace(0, 1, len(path))
+    mid[:, 1] += east * np.clip((f - 0.7) / 0.2, 0, 1)                # lean the mouth away from a small concejo
+    half = w0 + (w1 - w0) * smooth(f) + mouth * np.clip((f - 0.8) / 0.2, 0, 1)
+    water = np.zeros((H, W), bool); yy, xx = np.mgrid[-20:21, -20:21]
+    for (y, x), v in zip(np.rint(mid).astype(int), half):
+        water[y - 20:y + 21, x - 20:x + 21] |= yy * yy + xx * xx <= v * v
+    core = np.zeros((H, W), bool); core[tuple(path[2:].T)] = True      # the old line itself never stays dry
+    water |= ndi.binary_dilation(core, CROSS, iterations=2)
+    water &= ~np.isin(before, SEA)
+    zone = before[tuple(i[path[-1][0], path[-1][1]] for i in ndi.distance_transform_edt(
+        ~np.isin(before, SEA), return_distances=False, return_indices=True))]
+    ids[water] = zone
+narcea = paths["Narcea"][-1]
+confluence = min(range(len(paths["Nalon"])), key=lambda k: abs(paths["Nalon"][k][0] - narcea[0]) + abs(paths["Nalon"][k][1] - narcea[1]))
+estuary("Nalon", confluence + 10, 2.5, 9, 4, east=6)       # Muros de Nalon is tiny, Soto del Barco is not
+estuary("Sella", len(paths["Sella"]) - 55, 2.0, 7.5, 3)
+sea = np.isin(ids, SEA)
+for pid in range(1, LAST + 1):                                        # land cut off by the water joins its own bank
+    if pid in SEA: continue
+    lab, n = ndi.label(ids == pid, CROSS)
+    if n <= pieces(base, pid): continue
+    sizes = ndi.sum(ids == pid, lab, range(1, n + 1))
+    for j in np.argsort(sizes)[: n - pieces(base, pid)] + 1:
+        frag = lab == j
+        other = ids[ndi.binary_dilation(frag, CROSS) & ~frag]; near_sea = other[np.isin(other, SEA)]
+        other = other[(other != pid) & ~np.isin(other, SEA)]
+        ids[frag] = np.bincount(other if len(other) else near_sea).argmax()
+tidy(); sea = np.isin(ids, SEA)
+assert not len(crossings()) and (np.bincount(ids.ravel(), minlength=LAST + 1)[1:] > 0).all()
+write_bmp(MAP / "provinces.bmp", colours[ids], phead)
+new = sea & ~np.isin(before, SEA)
+de = ndi.distance_transform_edt(~new)
+hm[~sea & (de <= 8)] = np.maximum(96, np.minimum(hm[~sea & (de <= 8)], 96 + (de[~sea & (de <= 8)] - 1) * 3)).astype(np.uint8)
+hm[new] = 88
+write_bmp(MAP / "heightmap.bmp", hm, hhead)
+terrain, thead = parse_bmp(old(BASE, "terrain.bmp")); terrain[sea] = 15
+write_bmp(MAP / "terrain.bmp", terrain, thead)
+rivers, rhead = parse_bmp((MAP / "rivers.bmp").read_bytes()); rivers[sea] = 254      # the river ends where the estuary starts
+write_bmp(MAP / "rivers.bmp", rivers, rhead)
+line &= ~sea
+
 # ---- positions: every marker (ports apart) on dry land inside its province
 dry = ~sea & (ndi.distance_transform_edt(~line) > 3)          # keep markers off the river
 def nearest_in(mask, x, y):
@@ -145,6 +196,10 @@ def position(m):
     for k in (0, 1, 2, 4, 5):
         x, y = v[2 * k], v[2 * k + 1]; r, c = H - 1 - int(y), int(x)
         if ids[r, c] != i or not dry[r, c]: v[2 * k], v[2 * k + 1] = nearest_in((ids == i) & dry, x, y)
+    mine = ids == i
+    if i < 84 or i > 86:                                              # a coastal province needs its port on water
+        shore = sea & ndi.binary_dilation(mine, CROSS)
+        if shore.any() and not sea[H - 1 - int(v[7]), int(v[6])]: v[6], v[7] = nearest_in(shore, v[0], v[1])
     return m[1] + " ".join(f"{q:.3f}" for q in v) + m[4]
 text = old(BASE, "positions.txt").decode("utf-8", "surrogateescape")
 text, k = re.subn(r"((\d+)=\{\s*position=\{\s*)([^\r\n]*?)([ \t]*\r?\n)", position, text); assert k == LAST
@@ -162,4 +217,13 @@ recipe = dict(np=np, Image=Image, ndi=ndi, struct=struct, pathlib=pathlib, ROOT=
               ids=ids, sea_mask=sea, land_mask=~sea & ~np.isin(ids, [84, 85, 86]))
 exec(src, recipe)
 
-print("moved px", int((ids != base).sum()))
+def touching(a):
+    pairs = set()
+    for u, w in ((a[1:], a[:-1]), (a[:, 1:], a[:, :-1])):
+        m = (u != w) & ~np.isin(u, SEA) & ~np.isin(w, SEA)
+        pairs |= {tuple(sorted(x)) for x in zip(u[m].tolist(), w[m].tolist())}
+    return pairs
+def coast(a): return set(np.unique(a[ndi.binary_dilation(np.isin(a, SEA), CROSS) & ~np.isin(a, SEA)]).tolist())
+print("estuary px", int(new.sum()), "| newly coastal", sorted(coast(ids) - coast(before)),
+      "| no longer neighbours", sorted(touching(before) - touching(ids)))
+for i in sorted(coast(ids) - coast(before) | {39, 56}): print("  land px", i, int((before == i).sum()), "->", int((ids == i).sum()))

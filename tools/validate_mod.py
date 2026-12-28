@@ -20,7 +20,7 @@ dm = rd(M / "default.map"); chk(int(re.search(r"max_provinces\s*=\s*(\d+)", dm).
 pos = set(map(int, re.findall(r"^(\d+)=\{", rd(M / "positions.txt"), re.M))); chk(pos == set(range(1, 89)), "positions.txt ids")
 # tags / countries / history
 tags = dict(re.findall(r'^([A-Z]{3}) = "countries/([^"]+)"', rd(R / "common/country_tags/00_countries.txt"), re.M))
-chk(len(tags) == 82, f"{len(tags)} tags")
+chk(len(tags) == 83, f"{len(tags)} tags")
 hist = {f.name.split(" - ")[0]: f for f in (R / "history/countries").glob("*.txt")}
 cult_txt = rd(R / "common/cultures/00_cultures.txt"); cultures = set(re.findall(r"^\t(\w+) = \{\n\t\tprimary", cult_txt, re.M))
 chk(len(cultures) == 78, f"{len(cultures)} cultures")
@@ -30,14 +30,14 @@ chk(len(low) == len(set(low)), "duplicate/case-colliding localisation keys: " + 
 for t, f in tags.items():
     chk((R / "common/countries" / f).exists(), f"missing common/countries/{f}")
     chk(t in hist, f"missing history for {t}")
-    if t in ("REB", "PIR", "NAT"): continue
+    if t in ("REB", "PIR", "NAT", "ASU"): continue        # ASU is formable: it owns nothing at the start
     if t in hist:
         h = rd(hist[t]); cap = int(re.search(r"^capital = (\d+)", h, re.M).group(1))
         pc = re.search(r"^primary_culture = (\w+)", h, re.M).group(1); chk(pc in cultures, f"{t}: culture {pc}")
         ph = [x for x in (R / "history/provinces").glob(f"{cap} - *.txt")]; chk(len(ph) == 1, f"{t}: capital {cap} history")
         if ph: chk(re.search(rf"^owner = {t}$", rd(ph[0]), re.M), f"{t} does not own capital {cap}")
         for k in re.findall(r"culture = (\w+)", h): chk(k in cultures, f"{t}: monarch culture {k}")
-chk(len(list((R / "common/countries").glob("*.txt"))) == 82, "common/countries count")
+chk(len(list((R / "common/countries").glob("*.txt"))) == 83, "common/countries count")
 for f in (R / "history/provinces").glob("*.txt"):
     t = rd(f)
     for k in re.findall(r"^culture = (\w+)", t, re.M): chk(k in cultures, f"{f.name}: culture {k}")

@@ -1,0 +1,37 @@
+# Asturias's national ideas: the base game's ASU set with the colonial idea swapped for a mountain one.
+# The file name sorts before 00_country_ideas.txt and the set has its own name, so this one is picked for ASU.
+ASTUR_ideas = {
+	start = {
+		missionaries = 1
+		merchants = 1
+	}
+	bonus = {
+		global_manpower_modifier = 0.15
+	}
+	trigger = {
+		tag = ASU
+	}
+	free = yes
+
+	astur_reconquista = {
+		province_warscore_cost = -0.15
+	}
+	astur_camino_de_santiago = {
+		tolerance_own = 2
+	}
+	astur_aristocracy = {
+		diplomats = 1
+	}
+	astur_mountain_refuge = {
+		defensiveness = 0.15
+	}
+	astur_millenarian_revival = {
+		global_missionary_strength = 0.02
+	}
+	astur_unify_the_provinces = {
+		global_autonomy = -0.05
+	}
+	astur_early_industrialism = {
+		global_trade_goods_size_modifier = 0.1
+	}
+}
