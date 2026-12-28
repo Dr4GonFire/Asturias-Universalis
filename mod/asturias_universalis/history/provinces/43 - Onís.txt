@@ -1,3 +1,7 @@
+add_permanent_province_modifier = {
+	name = queso_gamoneu
+	duration = -1
+}
 #43 - Onís
 
 owner = ONI
@@ -9,7 +13,7 @@ hre = no
 base_tax = 3
 base_production = 1
 base_manpower = 1
-trade_goods = livestock
+trade_goods = cheese
 capital = "Onís"
 is_city = yes
 discovered_by = western

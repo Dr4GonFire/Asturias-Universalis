@@ -1,3 +1,6 @@
+add_province_triggered_modifier = felguera_1
+add_province_triggered_modifier = felguera_2
+add_province_triggered_modifier = felguera_3
 #31 - Langreo
 
 owner = LAN
@@ -9,7 +12,7 @@ hre = no
 base_tax = 11
 base_production = 11
 base_manpower = 11
-trade_goods = livestock
+trade_goods = coal
 capital = "Langreo"
 is_city = yes
 discovered_by = western

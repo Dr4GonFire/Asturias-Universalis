@@ -146,3 +146,37 @@ cheese = {
 unknown = {
 	base_price = 0
 }
+
+queso_casin = {
+	base_price = 3.5
+}
+chosco = {
+	base_price = 3.5
+}
+fabes = {
+	base_price = 3.0
+}
+sidra = {
+	base_price = 3.0
+}
+ternera = {
+	base_price = 3.0
+}
+vaques = {
+	base_price = 2.5
+}
+gochu = {
+	base_price = 2.5
+}
+orizios = {
+	base_price = 3.0
+}
+manteca = {
+	base_price = 3.0
+}
+miel = {
+	base_price = 3.0
+}
+steel = {
+	base_price = 4.0
+}
