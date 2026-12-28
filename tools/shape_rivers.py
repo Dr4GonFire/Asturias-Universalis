@@ -3,13 +3,15 @@
 Then turns the lower Nalon (from the Narcea down) and the Sella mouth into estuaries that belong to the sea zones,
 so they are wide water and no concejo border crosses them.
 
+The Ribadesella ria is traced from a street map, and the sea is split into named bays with open sea beyond.
+
 Everywhere else the land stays dry: like the base game, rivers live only in rivers.bmp, where the engine draws them as moving water
 whose width follows the colour index. Water cut into the heightmap would hide that and show borders across the sea. Starts from fixed commits, so it is safe to re-run.
 Usage: python3 -I tools/shape_rivers.py      (needs the full git history)
 """
 import pathlib, re, runpy, struct, subprocess
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 from scipy import ndimage as ndi
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -159,7 +161,23 @@ def estuary(name, start, w0, w1, mouth, east=0):
 narcea = paths["Narcea"][-1]
 confluence = min(range(len(paths["Nalon"])), key=lambda k: abs(paths["Nalon"][k][0] - narcea[0]) + abs(paths["Nalon"][k][1] - narcea[1]))
 estuary("Nalon", confluence + 10, 2.5, 9, 4, east=6)       # Muros de Nalon is tiny, Soto del Barco is not
-estuary("Sella", len(paths["Sella"]) - 55, 2.0, 7.5, 3)
+estuary("Sella", len(paths["Sella"]) - 40, 1.8, 3.5, 0)
+
+# Ribadesella, traced from a street map of the town (image pixels), about twice life size so it reads in game
+def ria(points):
+    img = Image.new("1", (W, H))
+    ImageDraw.Draw(img).polygon([(3806 + 0.22 * (x - 475), 771 + 0.22 * (y - 170)) for x, y in points], fill=1)
+    return np.array(img)
+ZONE = 82; RIA_ID = 56
+beach_bay = ria([(236, 100), (250, 152), (300, 178), (370, 196), (430, 194), (462, 180), (470, 150), (480, 90)])
+channel_ = ria([(448, 150), (466, 185), (470, 215), (462, 245), (440, 250), (400, 244), (380, 232), (352, 230), (352, 246),
+                (385, 252), (405, 270), (420, 292), (405, 330), (440, 345), (495, 320), (522, 285), (528, 235), (515, 195),
+                (495, 165), (485, 140), (480, 90), (445, 90)])
+headland = ria([(398, 146), (412, 126), (440, 120), (475, 132), (520, 150), (575, 168), (640, 200), (600, 225), (545, 215),
+                (512, 180), (492, 158), (455, 152), (420, 156)])
+ids[(beach_bay | channel_) & ~headland & ~np.isin(ids, SEA)] = ZONE
+raised = headland & np.isin(ids, SEA) & ~channel_
+ids[raised] = RIA_ID
 sea = np.isin(ids, SEA)
 for pid in range(1, LAST + 1):                                        # land cut off by the water joins its own bank
     if pid in SEA: continue
@@ -175,24 +193,74 @@ tidy(); sea = np.isin(ids, SEA)
 assert not len(crossings()) and (np.bincount(ids.ravel(), minlength=LAST + 1)[1:] > 0).all()
 write_bmp(MAP / "provinces.bmp", colours[ids], phead)
 new = sea & ~np.isin(before, SEA)
+raised = ~sea & np.isin(before, SEA)
+hm[raised] = (96 + np.minimum(ndi.distance_transform_edt(~sea)[raised] * 3, 14)).astype(np.uint8)
 de = ndi.distance_transform_edt(~new)
 hm[~sea & (de <= 8)] = np.maximum(96, np.minimum(hm[~sea & (de <= 8)], 96 + (de[~sea & (de <= 8)] - 1) * 3)).astype(np.uint8)
 hm[new] = 88
 write_bmp(MAP / "heightmap.bmp", hm, hhead)
-terrain, thead = parse_bmp(old(BASE, "terrain.bmp")); terrain[sea] = 15
+terrain, thead = parse_bmp(old(BASE, "terrain.bmp"))
+land_near = ndi.distance_transform_edt(np.isin(before, SEA), return_distances=False, return_indices=True)
+terrain[raised] = terrain[tuple(i[raised] for i in land_near)]
+terrain[sea] = 15
 write_bmp(MAP / "terrain.bmp", terrain, thead)
-rivers, rhead = parse_bmp((MAP / "rivers.bmp").read_bytes()); rivers[sea] = 254      # the river ends where the estuary starts
+rivers, rhead = parse_bmp((MAP / "rivers.bmp").read_bytes()); rivers[sea] = 254; rivers[raised] = 255      # the river ends where the estuary starts
 write_bmp(MAP / "rivers.bmp", rivers, rhead)
 line &= ~sea
+
+# ---- sea zones: a bay along each stretch of the Asturian coast, open Cantabrian Sea (79-83) beyond
+BAYS = {89: (1250, 1700), 90: (1700, 2200), 91: (2200, 2620), 92: (2620, 2790), 93: (2790, 3150),
+        94: (3150, 3600), 95: (3600, 3950), 96: (3950, 4560)}          # columns of the map, west to east
+asturias = ~sea & ~np.isin(ids, [84, 85, 86])
+inshore = sea & (ndi.distance_transform_edt(~asturias) <= 80)
+column = np.arange(W)[None, :]
+for bay, (west, east) in BAYS.items():
+    ids[inshore & (column >= west) & (column < east)] = bay
+SEA = SEA + list(BAYS); LAST = max(SEA)
+colours = np.array([(0, 0, 0)] + [rgb(i)[::-1] for i in range(1, LAST + 1)], np.uint8)
+for z in SEA:                                                          # one piece per zone
+    lab, n = ndi.label(ids == z, CROSS)
+    if n < 2: continue
+    sizes = ndi.sum(ids == z, lab, range(1, n + 1))
+    for j in np.argsort(sizes)[:-1] + 1:
+        frag = lab == j
+        other = ids[ndi.binary_dilation(frag, CROSS) & ~frag]; other = other[np.isin(other, SEA) & (other != z)]
+        assert len(other), ("cut-off water in zone", z)
+        ids[frag] = np.bincount(other).argmax()
+for _ in range(10):                                                    # no four provinces at a point
+    xc = crossings()
+    if not len(xc): break
+    for y, x in xc:
+        if sea[y, x] and sea[y, x + 1]: ids[y, x] = ids[y, x + 1]
+        elif sea[y + 1, x] and sea[y + 1, x + 1]: ids[y + 1, x + 1] = ids[y + 1, x]
+        elif sea[y, x] == sea[y + 1, x]: ids[y, x] = ids[y + 1, x]
+        else: ids[y, x + 1] = ids[y + 1, x + 1]
+assert not len(crossings()) and (sea == np.isin(ids, SEA)).all()
+assert all(ndi.label(ids == z, CROSS)[1] == 1 for z in SEA)
+write_bmp(MAP / "provinces.bmp", colours[ids], phead)
 
 # ---- positions: every marker (ports apart) on dry land inside its province
 dry = ~sea & (ndi.distance_transform_edt(~line) > 3)          # keep markers off the river
 def nearest_in(mask, x, y):
     yy, xx = np.nonzero(mask); k = ((xx + 0.5 - x) ** 2 + (H - yy - 0.5 - y) ** 2).argmin()
     return xx[k] + 0.5, H - yy[k] - 0.5
+def sea_markers(z):
+    inner = ndi.distance_transform_edt(np.pad(ids == z, 1))[1:-1, 1:-1]
+    y, x = np.unravel_index(np.argmax(inner), inner.shape); x, y = x + 0.5, H - y - 0.5
+    pts = (x, y, x + 3, y - 3, x, y + 4, x, y, x, y, x - 3, y - 3, 0, 0)
+    return " ".join(f"{q:.3f}" for q in pts)
+sella = np.array(paths["Sella"]); east = np.zeros((H, W), bool)         # right bank of the Sella
+for row in range(H):
+    near = sella[np.abs(sella[:, 0] - row) <= 3]
+    at = near[:, 1].max() if len(near) else 3806
+    east[row, at + 5:] = True
 def position(m):
     i = int(m[2]); v = [float(q) for q in m[3].split()]; assert len(v) == 14
-    if i in SEA: return m[0]
+    if i in SEA: return m[1] + sea_markers(i) + m[4]
+    if i == RIA_ID:                                                    # the town side: east of the river
+        for k, (x, row) in {0: (3824, 789), 1: (3834, 795), 2: (3834, 808), 4: (3822, 797), 5: (3836, 786)}.items():
+            v[2 * k], v[2 * k + 1] = nearest_in((ids == i) & dry & east, x, H - row)
+        v[6], v[7] = nearest_in(sea & ndi.binary_dilation(ids == i, CROSS), 3808, H - 776)
     for k in (0, 1, 2, 4, 5):
         x, y = v[2 * k], v[2 * k + 1]; r, c = H - 1 - int(y), int(x)
         if ids[r, c] != i or not dry[r, c]: v[2 * k], v[2 * k + 1] = nearest_in((ids == i) & dry, x, y)
@@ -202,7 +270,11 @@ def position(m):
         if shore.any() and not sea[H - 1 - int(v[7]), int(v[6])]: v[6], v[7] = nearest_in(shore, v[0], v[1])
     return m[1] + " ".join(f"{q:.3f}" for q in v) + m[4]
 text = old(BASE, "positions.txt").decode("utf-8", "surrogateescape")
-text, k = re.subn(r"((\d+)=\{\s*position=\{\s*)([^\r\n]*?)([ \t]*\r?\n)", position, text); assert k == LAST
+text, k = re.subn(r"((\d+)=\{\s*position=\{\s*)([^\r\n]*?)([ \t]*\r?\n)", position, text); assert k == 88
+for z in BAYS:
+    block = re.search(r"^83=\{.*?^\}[ \t]*\r?\n", text, re.M | re.S)[0]
+    block = re.sub(r"(position=\{\s*)[^\r\n]*?([ \t]*\r?\n)", lambda m: m[1] + sea_markers(z) + m[2], block, count=1)
+    text = text.rstrip() + "\n" + block.replace("83={", f"{z}={{", 1)
 (MAP / "positions.txt").write_bytes(text.encode("utf-8", "surrogateescape"))
 for line_ in (MAP / "adjacencies.csv").read_text().splitlines()[1:]:          # strait ends stay on dry land
     f = line_.split(";")

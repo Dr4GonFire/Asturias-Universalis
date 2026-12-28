@@ -51,7 +51,7 @@ asturian = {
 		province = { }
 	}
 	candamin = {
-		primary = CAN
+		primary = CDM
 		country = { }
 		province = { }
 	}
