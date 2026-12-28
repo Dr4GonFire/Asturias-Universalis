@@ -222,6 +222,14 @@ for radius in (30, 45, 60):
         disc = (np.hypot(yy - r, xx - c) <= radius) & np.isin(before, pair)
         gap |= disc; ids[disc] = before[disc]
     tidy()
+# Onis is narrow: it keeps its real outline, and the ranges round it are a thin rim on the neighbours' side
+onis = before == 43
+from_onis = ndi.distance_transform_edt(~onis)
+ids[onis & np.isin(ids, RID)] = 43
+spare = np.isin(ids, RID) & (from_onis > 9) & (from_onis <= 45)
+ids[spare] = before[spare]
+tidy()
+print("Onis keeps", f"{(ids == 43).sum() / onis.sum():.1%}", "| neighbours", sorted(p for p in pairs_of(ids) if 43 in p))
 assert (sea == np.isin(ids, SEAS)).all()
 used = [i for i in RID if (ids == i).any()]
 assert used == RID, ("ranges with no pixels", [RANGES[n][0] for n, i in enumerate(RID) if i not in used])
