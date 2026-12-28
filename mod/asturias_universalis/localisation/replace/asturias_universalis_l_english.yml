@@ -445,7 +445,7 @@
  astur_unify_the_provinces_desc:0 "Many valleys, one principality."
  astur_early_industrialism:0 "Early Industrialism"
  astur_early_industrialism_desc:0 "Our forges and mines can feed far more than our own needs."
- PROV89:0 "Ribadeo Bay"
+ PROV89:0 "Tapia Bay"
  PROV90:0 "Luarca Bay"
  PROV91:0 "Nalón Bay"
  PROV92:0 "Avilés Bay"
@@ -453,3 +453,4 @@
  PROV94:0 "Villaviciosa Bay"
  PROV95:0 "Ribadesella Bay"
  PROV96:0 "Llanes Bay"
+ PROV97:0 "Candás Bay"

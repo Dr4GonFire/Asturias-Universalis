@@ -162,6 +162,10 @@ narcea = paths["Narcea"][-1]
 confluence = min(range(len(paths["Nalon"])), key=lambda k: abs(paths["Nalon"][k][0] - narcea[0]) + abs(paths["Nalon"][k][1] - narcea[1]))
 estuary("Nalon", confluence + 10, 2.5, 9, 4, east=6)       # Muros de Nalon is tiny, Soto del Barco is not
 estuary("Sella", len(paths["Sella"]) - 40, 1.8, 3.5, 0)
+# the ria de Aviles: a narrow tidal inlet from the river mouth up to the town
+town = (653, 2690)
+head = min(range(len(paths["Aviles"])), key=lambda k: np.hypot(paths["Aviles"][k][0] - town[0], paths["Aviles"][k][1] - town[1]))
+estuary("Aviles", head, 2.2, 3.2, 1.0)
 
 # Ribadesella, traced from a street map of the town (image pixels), about twice life size so it reads in game
 def ria(points):
@@ -169,9 +173,8 @@ def ria(points):
     ImageDraw.Draw(img).polygon([(3806 + 0.22 * (x - 475), 771 + 0.22 * (y - 170)) for x, y in points], fill=1)
     return np.array(img)
 ZONE = 82; RIA_ID = 56
-beach_bay = ria([(236, 100), (250, 152), (300, 178), (370, 196), (430, 194), (462, 180), (470, 150), (480, 90)])
-channel_ = ria([(448, 150), (466, 185), (470, 215), (462, 245), (440, 250), (400, 244), (380, 232), (352, 230), (352, 246),
-                (385, 252), (405, 270), (420, 292), (405, 330), (440, 345), (495, 320), (522, 285), (528, 235), (515, 195),
+beach_bay = ria([(215, 40), (480, 40), (480, 90), (470, 150), (462, 180), (430, 194), (370, 196), (300, 178), (250, 152)])
+channel_ = ria([(448, 150), (466, 185), (470, 215), (462, 245), (448, 262), (425, 296), (405, 330), (440, 345), (495, 320), (522, 285), (528, 235), (515, 195),
                 (495, 165), (485, 140), (480, 90), (445, 90)])
 headland = ria([(398, 146), (412, 126), (440, 120), (475, 132), (520, 150), (575, 168), (640, 200), (600, 225), (545, 215),
                 (512, 180), (492, 158), (455, 152), (420, 156)])
@@ -209,13 +212,15 @@ write_bmp(MAP / "rivers.bmp", rivers, rhead)
 line &= ~sea
 
 # ---- sea zones: a bay along each stretch of the Asturian coast, open Cantabrian Sea (79-83) beyond
-BAYS = {89: (1250, 1700), 90: (1700, 2200), 91: (2200, 2620), 92: (2620, 2790), 93: (2790, 3150),
-        94: (3150, 3600), 95: (3600, 3950), 96: (3950, 4560)}          # columns of the map, west to east
+BAYS = {89: (1250, 1700), 90: (1700, 2200), 91: (2200, 2620), 92: (2620, 2790), 97: (2790, 2963), 93: (2963, 3118),
+        94: (3118, 3600), 95: (3600, 3950), 96: (3950, 4560)}          # columns of the map, west to east
+NORTH = {93: 550, 97: 550}                    # Gijon and Candas bays stay close inshore: nothing north of this row
 asturias = ~sea & ~np.isin(ids, [84, 85, 86])
 inshore = sea & (ndi.distance_transform_edt(~asturias) <= 80)
 column = np.arange(W)[None, :]
 for bay, (west, east) in BAYS.items():
-    ids[inshore & (column >= west) & (column < east)] = bay
+    ids[inshore & (column >= west) & (column < east) & (np.arange(H)[:, None] >= NORTH.get(bay, 0))] = bay
+ids[(ids == 80) & (column < BAYS[89][0])] = 79         # off Galicia the water belongs to the westernmost zone
 SEA = SEA + list(BAYS); LAST = max(SEA)
 colours = np.array([(0, 0, 0)] + [rgb(i)[::-1] for i in range(1, LAST + 1)], np.uint8)
 for z in SEA:                                                          # one piece per zone
@@ -261,6 +266,10 @@ def position(m):
         for k, (x, row) in {0: (3824, 789), 1: (3834, 795), 2: (3834, 808), 4: (3822, 797), 5: (3836, 786)}.items():
             v[2 * k], v[2 * k + 1] = nearest_in((ids == i) & dry & east, x, H - row)
         v[6], v[7] = nearest_in(sea & ndi.binary_dilation(ids == i, CROSS), 3808, H - 776)
+    if i == 4:
+        for k, (x, row) in {0: (2680, 652), 1: (2678, 662)}.items():
+            v[2 * k], v[2 * k + 1] = nearest_in((ids == i) & dry, x, H - row)
+        v[6], v[7] = nearest_in(sea & ndi.binary_dilation(ids == i, CROSS), 2687, H - 650)
     for k in (0, 1, 2, 4, 5):
         x, y = v[2 * k], v[2 * k + 1]; r, c = H - 1 - int(y), int(x)
         if ids[r, c] != i or not dry[r, c]: v[2 * k], v[2 * k + 1] = nearest_in((ids == i) & dry, x, y)
