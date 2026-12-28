@@ -14,3 +14,9 @@ source GIS (concejos/parroquias, DEM, rivers) -> QGIS province plan -> `tools/bu
 
 Validation checklist: same dimensions everywhere; every colour in provinces.bmp is in definition.csv and vice versa;
 no 4-colour junctions; no 1-pixel provinces; max_provinces = highest ID + 1; check EU4 error log after each boot.
+
+## Graphics (Orbis Terranum)
+
+`python3 -I tools/import_orbis.py <unpacked Orbis_Terranum>` merges the graphics mod into ours. It replaces the
+former procedural textures. Re-run it after changing the coastline, so the colormaps and minimap follow.
+Do not enable the standalone Orbis Terranum in the same playset.

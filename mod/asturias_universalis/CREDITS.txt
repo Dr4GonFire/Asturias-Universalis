@@ -1,0 +1,3 @@
+Graphics based on the "Orbis Terranum" mod (shaders, terrain textures, map models, interface art, map font).
+All credit for that artwork goes to its author(s). The terrain atlas is filtered, and the colormaps and
+minimap are repainted for Asturias by tools/import_orbis.py.
