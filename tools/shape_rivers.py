@@ -212,14 +212,18 @@ write_bmp(MAP / "rivers.bmp", rivers, rhead)
 line &= ~sea
 
 # ---- sea zones: a bay along each stretch of the Asturian coast, open Cantabrian Sea (79-83) beyond
-BAYS = {89: (1250, 1700), 90: (1700, 2200), 91: (2200, 2620), 92: (2620, 2790), 97: (2790, 2963), 93: (2963, 3118),
-        94: (3118, 3600), 95: (3600, 3950), 96: (3950, 4560)}          # columns of the map, west to east
-NORTH = {93: 550, 97: 550}                    # Gijon and Candas bays stay close inshore: nothing north of this row
+BAYS = {89: (1250, 1700), 90: (1700, 2200), 91: (2200, 2620), 92: (2620, 2790), 97: (2790, 3043), 93: (3005, 3084),
+        94: (3043, 3600), 95: (3600, 3950), 96: (3950, 4560)}          # columns of the map, west to east
 asturias = ~sea & ~np.isin(ids, [84, 85, 86])
 inshore = sea & (ndi.distance_transform_edt(~asturias) <= 80)
 column = np.arange(W)[None, :]
 for bay, (west, east) in BAYS.items():
-    ids[inshore & (column >= west) & (column < east) & (np.arange(H)[:, None] >= NORTH.get(bay, 0))] = bay
+    ids[inshore & (column >= west) & (column < east) & (bay != 93)] = bay
+# Gijon Bay is only the water inside a straight line between its two headlands
+row = np.arange(H)[:, None]
+inside = inshore & (row > np.interp(column, [3005, 3084], [590, 634])) & (column <= 3084) & (column >= 2963)
+lab, n = ndi.label(inside, CROSS)
+ids[lab == np.argmax(ndi.sum(inside, lab, range(1, n + 1))) + 1] = 93
 ids[(ids == 80) & (column < BAYS[89][0])] = 79         # off Galicia the water belongs to the westernmost zone
 SEA = SEA + list(BAYS); LAST = max(SEA)
 colours = np.array([(0, 0, 0)] + [rgb(i)[::-1] for i in range(1, LAST + 1)], np.uint8)
