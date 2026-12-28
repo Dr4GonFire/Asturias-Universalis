@@ -1,7 +1,6 @@
-bookmark =
-{
-	name = "ASTURIAS_2026_NAME"
-	desc = "ASTURIAS_2026_DESC"
+bookmark = {
+	name = "Rex sine Regno"
+	desc = "Spain has splintered, it is up to each individual mayor to rise to the ocassion and reclaim the title of King of the Astures."
 	date = 1444.11.11
 
 	center = 44
@@ -9,4 +8,16 @@ bookmark =
 	default = yes
 
 	country = OVI
+	country = GIJ
+	country = AVL
+	country = LAN
+	country = MIE
+	country = CAG
+	country = TIN
+	country = LLN
+	country = PAP
+	
+	easy_country = OVI
+	easy_country = GIJ
+	easy_country = LAN
 }
