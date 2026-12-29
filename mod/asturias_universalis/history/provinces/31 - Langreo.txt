@@ -1,6 +1,3 @@
-add_province_triggered_modifier = felguera_1
-add_province_triggered_modifier = felguera_2
-add_province_triggered_modifier = felguera_3
 #31 - Langreo
 
 owner = LAN
@@ -19,3 +16,10 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
+center_of_trade = 1
+
+
+
+add_province_triggered_modifier = felguera_1
+add_province_triggered_modifier = felguera_2
+add_province_triggered_modifier = felguera_3

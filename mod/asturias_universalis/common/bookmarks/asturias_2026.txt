@@ -9,7 +9,7 @@ bookmark = {
 
 	country = OVI
 	country = GIJ
-	country = AVL
+	country = AVI
 	country = LAN
 	country = MIE
 	country = CAG

@@ -13,6 +13,10 @@ trade_goods = steel
 capital = "Gijón"
 is_city = yes
 discovered_by = western
-discovered_by = eastern
-discovered_by = muslim
-discovered_by = ottoman
+center_of_trade = 1
+
+add_permanent_province_modifier = {
+	name = la_perla_del_norte_modifier
+	duration = -1
+}
+

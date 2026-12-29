@@ -1,4 +1,4 @@
-government = monarchy
+government = dutch_republic
 add_government_reform = feudalism_reform
 primary_culture = langreano
 religion = catholic
