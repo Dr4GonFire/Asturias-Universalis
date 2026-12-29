@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_great_project_basilica_de_santa_maria_la_real_de_covadonga"
+		texturefile = "gfx//interface//great_projects//great_project_basilica_de_santa_maria_la_real_de_covadonga.dds"
+	}
+}

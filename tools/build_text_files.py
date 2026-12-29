@@ -62,7 +62,8 @@ w("map/region.txt", "random_new_world_region = {\n}\n\nasturias_region = {\n\tar
 w("map/superregion.txt", "asturias_superregion = {\n\tasturias_region\n\tcantabrian_sea_region\n}\n")
 w("map/provincegroup.txt", "# Province groups (vanilla/Anbennar ship many; one trivial group so the file is not empty)\nasturias_all = {\n\t" + " ".join(str(i) for i in list(range(1, 79)) + [COV]) + "\n}\n")
 w("map/adjacencies.csv", "From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment\n-1;-1;;-1;-1;-1;-1;-1;-1\n", "latin-1")
-w("map/ambient_object.txt", "type={\n\ttype=\"eagle\"\n\tuse_animation=yes\n\tscale=0.300000\n\ttime_duration=300.000000\n\tobject={\n\t\tname=\"Eagle_Asturias\"\n\t\thidden_on_start=no\n\t\tposition={\n\t\t\t3808.000 15.000 1024.000 \n\t\t}\n\t\trotation={\n\t\t\t0.000 45.000 0.000 \n\t\t}\n\t}\n}\n")
+w("map/ambient_object.txt", "type={\n\ttype=\"eagle\"\n\tuse_animation=yes\n\tscale=0.300000\n\ttime_duration=300.000000\n\tobject={\n\t\tname=\"Eagle_Asturias\"\n\t\thidden_on_start=no\n\t\tposition={\n\t\t\t3808.000 15.000 1024.000 \n\t\t}\n\t\trotation={\n\t\t\t0.000 45.000 0.000 \n\t\t}\n\t}\n}\n" +
+  'type={\n\ttype="covadonga_basilica_entity"\n\tuse_animation=no\n\tscale=0.800000\n\ttime_duration=300.000000\n\tobject={\n\t\tname="basilica_de_santa_maria_la_real_de_covadonga"\n\t\thidden_on_start=no\n\t\tposition={\n\t\t\t3826.000 0.000 983.000 \n\t\t}\n\t\trotation={\n\t\t\t0.000 0.000 0.000 \n\t\t}\n\t}\n}\n')
 w("map/trade_winds.txt", "# province id = rotation in degrees, 0 is pointing right, then ccw\n79 = 180\n80 = 180\n81 = 180\n82 = 180\n83 = 180\n")
 if (VAN / "seasons.txt").exists(): w("map/seasons.txt", (VAN / "seasons.txt").read_text(encoding="latin-1"))
 # terrain.txt: vanilla definitions with every terrain_override emptied

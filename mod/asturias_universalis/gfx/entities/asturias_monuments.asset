@@ -1,0 +1,4 @@
+entity = {
+	name = "covadonga_basilica_entity"
+	pdxmesh = "covadonga_basilica_mesh"
+}

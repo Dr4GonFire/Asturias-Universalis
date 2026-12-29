@@ -1,4 +1,4 @@
-basílica_de_santa_maría_la_real_de_covadonga = {
+basilica_de_santa_maria_la_real_de_covadonga = {
 	# province it starts in
 	start = 87
 	
@@ -32,12 +32,12 @@ basílica_de_santa_maría_la_real_de_covadonga = {
 
 	#what to do when it's built
 	on_built = {
-		show_ambient_object = basílica_de_santa_maría_la_real_de_covadonga 
+		show_ambient_object = basilica_de_santa_maria_la_real_de_covadonga 
 	}
 	
 	#what to do when it's destroyed
 	on_destroyed = {
-		hide_ambient_object = basílica_de_santa_maría_la_real_de_covadonga 
+		hide_ambient_object = basilica_de_santa_maria_la_real_de_covadonga 
 	}
 
 	#can our country use it?
@@ -177,7 +177,7 @@ basílica_de_santa_maría_la_real_de_covadonga = {
 		#what modifiers are added to the country when we have this project here on this tier
 		country_modifiers = {
 			manpower_in_true_faith_provinces= 0.4
-			legitimacy = 0.1
+			legitimacy = 1
 			administrative_efficiency = 0.05
 		}
 

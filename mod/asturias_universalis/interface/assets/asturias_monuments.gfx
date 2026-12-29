@@ -1,0 +1,7 @@
+objectTypes = {
+	pdxmesh = {
+		name = "covadonga_basilica_mesh"
+		file = "gfx/models/covadonga/covadonga.mesh"
+		scale = 1.0
+	}
+}
