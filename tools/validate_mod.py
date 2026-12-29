@@ -17,7 +17,8 @@ for l in rd(M / "definition.csv").splitlines()[1:]:
 chk(cols == set(d.values()) and len(set(d.values())) == len(d), "province colours != definition.csv")
 SEAS = [79, 80, 81, 82, 83] + list(range(89, 98)); LAND = list(range(1, 79)) + [87]
 LAST = max(int(l.split(";")[0]) for l in rd(M / "definition.csv").splitlines()[1:] if ";" in l)
-RANGES = [88] + list(range(98, LAST + 1))          # mountain wastelands
+RANGES = [88] + list(range(98, 119))               # mountain wastelands
+LAKES = list(range(119, LAST + 1))                 # reservoirs of the Navia
 WASTE = [84, 85, 86] + RANGES
 chk(sorted(d) == list(range(1, LAST + 1)), "definition ids have gaps")
 dm = rd(M / "default.map"); chk(int(re.search(r"max_provinces\s*=\s*(\d+)", dm).group(1)) > LAST, "max_provinces too low")
@@ -68,9 +69,9 @@ nxt = np.roll(ids, -1, 1); q = [ids[:-1], nxt[:-1], ids[1:], nxt[1:]]; x4 = np.o
 for i in range(4):
     for j in range(i + 1, 4): x4 &= q[i] != q[j]
 chk(not x4.any(), f"{x4.sum()} points where 4 provinces meet")
-for i in SEAS:
+for i in SEAS + LAKES:
     n = ndi.label(ids == i)[1]; chk(n == 1, f"province {i} is in {n} pieces")
-sea = np.isin(ids, SEAS); h = np.array(Image.open(M / "heightmap.bmp")); r = np.array(Image.open(M / "rivers.bmp")); tr = np.array(Image.open(M / "terrain.bmp"))
+sea = np.isin(ids, SEAS + LAKES); h = np.array(Image.open(M / "heightmap.bmp")); r = np.array(Image.open(M / "rivers.bmp")); tr = np.array(Image.open(M / "terrain.bmp"))
 # land stays above water, so the game draws the rivers (moving water) and borders never cross a flooded channel
 chk((h[sea] < 95).all() and (h[~sea] >= 95).all(), "heightmap land/water does not match provinces")
 chk(((r == 254) == sea).all(), "rivers.bmp sea mask does not match provinces")
@@ -82,7 +83,7 @@ for i, body in re.findall(r"^(\d+)=\{\n\tposition=\{\n\t\t([^\n]+)", pos_txt, re
     x, y = map(float, body.split()[:2]); chk(ids[H - int(y), int(x)] == int(i), f"city position of {i} is outside the province")
 for i, body in re.findall(r"^(\d+)=\{\n\tposition=\{\n\t\t([^\n]+)", pos_txt, re.M):
     i = int(i); v = body.split(); x, y = int(float(v[6])), H - 1 - int(float(v[7]))
-    if i in LAND and (ndi.binary_dilation(ids == i) & sea).any(): chk(sea[y, x], f"port of {i} is not on a sea pixel")
+    if i in LAND and (ndi.binary_dilation(ids == i) & np.isin(ids, SEAS)).any(): chk(np.isin(ids[y, x], SEAS), f"port of {i} is not on a sea pixel")
 # province ids hardcoded by the base game must be overridden with ids that exist here
 ip = R / "common/institutions/00_Core.txt"; chk(ip.exists(), "vanilla institutions not replaced")
 if ip.exists():
@@ -103,6 +104,7 @@ chk(adj, "adjacencies.csv needs at least one entry")
 for a_ in adj: chk(all(1 <= int(a_[k]) <= LAST for k in (0, 1, 3)), f"adjacency with unknown province: {a_}")
 chk((r == 0).sum() >= 1, "rivers.bmp needs a river with its source pixel")
 imp = set(map(int, re.search(r"impassable = \{([^}]*)\}", rd(M / "climate.txt")).group(1).split()))
+lk = re.search(r"lakes = \{([^}]*)\}", dm).group(1).split(); chk(sorted(map(int, lk)) == LAKES, "default.map lakes")
 chk(imp == set(WASTE), "climate.txt impassable list != wastelands")
 for a_ in adj: chk(not {int(a_[0]), int(a_[1])} & imp, "strait ends in a wasteland")
 print("OK" if not bad else "\n".join(bad)); sys.exit(1 if bad else 0)
