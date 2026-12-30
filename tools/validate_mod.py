@@ -15,10 +15,10 @@ for l in rd(M / "definition.csv").splitlines()[1:]:
     p = l.split(";")
     if len(p) > 3: d[int(p[0])] = tuple(map(int, p[1:4]))
 chk(cols == set(d.values()) and len(set(d.values())) == len(d), "province colours != definition.csv")
-SEAS = [79, 80, 81, 82, 83] + list(range(89, 98)); LAND = list(range(1, 79)) + [87]
+SEAS = [79, 80, 81, 82, 83] + list(range(89, 98)) + [122]; LAND = list(range(1, 79)) + [87]
 LAST = max(int(l.split(";")[0]) for l in rd(M / "definition.csv").splitlines()[1:] if ";" in l)
 RANGES = [88] + list(range(98, 119))               # mountain wastelands
-LAKES = list(range(119, LAST + 1))                 # reservoirs of the Navia
+LAKES = [119, 120, 121]                           # reservoirs of the Navia
 WASTE = [84, 85, 86] + RANGES
 chk(sorted(d) == list(range(1, LAST + 1)), "definition ids have gaps")
 dm = rd(M / "default.map"); chk(int(re.search(r"max_provinces\s*=\s*(\d+)", dm).group(1)) > LAST, "max_provinces too low")
@@ -77,7 +77,7 @@ chk((h[sea] < 95).all() and (h[~sea] >= 95).all(), "heightmap land/water does no
 chk(((r == 254) == sea).all(), "rivers.bmp sea mask does not match provinces")
 chk(((tr == 15) == sea).all(), "terrain.bmp ocean does not match provinces")
 chk(sorted(int(f.name.split()[0]) for f in (R / "history/provinces").glob("*.txt")) == list(range(1, LAST + 1)), "every province needs exactly one history file")
-for i in [79, 83] + list(range(89, 98)): chk((ndi.binary_dilation(ids == i) & ~sea).any(), f"sea zone {i} touches no land")
+for i in [79, 83] + list(range(89, 98)) + [122]: chk((ndi.binary_dilation(ids == i) & ~sea).any(), f"sea zone {i} touches no land")
 pos_txt = rd(M / "positions.txt")
 for i, body in re.findall(r"^(\d+)=\{\n\tposition=\{\n\t\t([^\n]+)", pos_txt, re.M):
     x, y = map(float, body.split()[:2]); chk(ids[H - int(y), int(x)] == int(i), f"city position of {i} is outside the province")

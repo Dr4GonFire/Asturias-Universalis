@@ -1,5 +1,5 @@
-government = dutch_republic
-add_government_reform = feudalism_reform
+government = republic
+add_government_reform = dutch_republic
 primary_culture = langreano
 religion = catholic
 technology_group = western
