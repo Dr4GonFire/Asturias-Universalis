@@ -15,7 +15,7 @@ for l in rd(M / "definition.csv").splitlines()[1:]:
     p = l.split(";")
     if len(p) > 3: d[int(p[0])] = tuple(map(int, p[1:4]))
 chk(cols == set(d.values()) and len(set(d.values())) == len(d), "province colours != definition.csv")
-SEAS = [79, 80, 81, 82, 83] + list(range(89, 98)) + [122, 123, 124] + list(range(125, 132)); LAND = list(range(1, 79)) + [87]
+SEAS = [int(v) for v in re.search(r"sea_starts = \{([^}]*)\}", (M / "default.map").read_text(encoding="latin-1"))[1].split()]; LAND = list(range(1, 79)) + [87]
 LAST = max(int(l.split(";")[0]) for l in rd(M / "definition.csv").splitlines()[1:] if ";" in l)
 RANGES = [88] + list(range(98, 119))               # mountain wastelands
 LAKES = [119, 120, 121]                           # reservoirs of the Navia
