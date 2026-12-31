@@ -9,7 +9,7 @@ pozo_candin_i_santa_eulalia = {	# Langreo (province 31)
 			has_province_flag = pozo_candin_i_santa_eulalia_restored
 		}
 	}
-	trade_goods_size = 0.2
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -21,7 +21,7 @@ pozo_candin_ii_llascares = {	# Langreo (province 31)
 			has_province_flag = pozo_candin_ii_llascares_restored
 		}
 	}
-	trade_goods_size = 0.2
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -33,7 +33,7 @@ pozo_fondon = {	# Langreo (province 31)
 			has_province_flag = pozo_fondon_restored
 		}
 	}
-	trade_goods_size = 0.2
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -45,7 +45,7 @@ pozo_maria_luisa = {	# Langreo (province 31)
 			has_province_flag = pozo_maria_luisa_restored
 		}
 	}
-	trade_goods_size = 0.2
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -57,7 +57,7 @@ pozo_samuno = {	# Langreo (province 31)
 			has_province_flag = pozo_samuno_restored
 		}
 	}
-	trade_goods_size = 0.2
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -69,7 +69,7 @@ pozo_san_luis = {	# Langreo (province 31)
 			has_province_flag = pozo_san_luis_restored
 		}
 	}
-	trade_goods_size = 0.15
+	trade_goods_size = 0.3
 	picture = "pozo_candin"
 }
 
@@ -81,7 +81,7 @@ pozo_modesta = {	# Langreo (province 31)
 			has_province_flag = pozo_modesta_restored
 		}
 	}
-	trade_goods_size = 0.2
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -93,7 +93,7 @@ pozo_mosquitera_ii_terreron = {	# Langreo (province 31)
 			has_province_flag = pozo_mosquitera_ii_terreron_restored
 		}
 	}
-	trade_goods_size = 0.1
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -105,7 +105,7 @@ pozo_la_moral = {	# Langreo (province 31)
 			has_province_flag = pozo_la_moral_restored
 		}
 	}
-	trade_goods_size = 0.1
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -117,7 +117,7 @@ pozo_soton_1 = {	# San Martín del Rey Aurelio (province 60)
 			has_province_flag = pozo_soton_1_restored
 		}
 	}
-	trade_goods_size = 0.15
+	trade_goods_size = 0.3
 	picture = "pozo_candin"
 }
 
@@ -129,7 +129,7 @@ pozo_soton_2 = {	# San Martín del Rey Aurelio (province 60)
 			has_province_flag = pozo_soton_2_restored
 		}
 	}
-	trade_goods_size = 0.2
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -141,7 +141,7 @@ pozo_sorriego = {	# San Martín del Rey Aurelio (province 60)
 			has_province_flag = pozo_sorriego_restored
 		}
 	}
-	trade_goods_size = 0.1
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -153,7 +153,7 @@ pozo_entrego_nespral = {	# San Martín del Rey Aurelio (province 60)
 			has_province_flag = pozo_entrego_nespral_restored
 		}
 	}
-	trade_goods_size = 0.2
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -165,7 +165,7 @@ pozo_san_vicente = {	# San Martín del Rey Aurelio (province 60)
 			has_province_flag = pozo_san_vicente_restored
 		}
 	}
-	trade_goods_size = 0.1
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -177,7 +177,7 @@ pozo_villar_san_mames = {	# San Martín del Rey Aurelio (province 60)
 			has_province_flag = pozo_villar_san_mames_restored
 		}
 	}
-	trade_goods_size = 0.15
+	trade_goods_size = 0.3
 	picture = "pozo_candin"
 }
 
@@ -189,7 +189,7 @@ pozo_venturo = {	# San Martín del Rey Aurelio (province 60)
 			has_province_flag = pozo_venturo_restored
 		}
 	}
-	trade_goods_size = 0.1
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -201,7 +201,7 @@ pozo_cerezal_santa_barbara = {	# San Martín del Rey Aurelio (province 60)
 			has_province_flag = pozo_cerezal_santa_barbara_restored
 		}
 	}
-	trade_goods_size = 0.15
+	trade_goods_size = 0.3
 	picture = "pozo_candin"
 }
 
@@ -213,7 +213,7 @@ pozo_ignacia = {	# San Martín del Rey Aurelio (province 60)
 			has_province_flag = pozo_ignacia_restored
 		}
 	}
-	trade_goods_size = 0.1
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -237,7 +237,7 @@ pozo_san_nicolas_nicolasa = {	# Mieres (province 37)
 			has_province_flag = pozo_san_nicolas_nicolasa_restored
 		}
 	}
-	trade_goods_size = 0.2
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -249,7 +249,7 @@ pozo_barredo = {	# Mieres (province 37)
 			has_province_flag = pozo_barredo_restored
 		}
 	}
-	trade_goods_size = 0.15
+	trade_goods_size = 0.3
 	picture = "pozo_candin"
 }
 
@@ -261,7 +261,7 @@ pozo_polio_1 = {	# Mieres (province 37)
 			has_province_flag = pozo_polio_1_restored
 		}
 	}
-	trade_goods_size = 0.15
+	trade_goods_size = 0.3
 	picture = "pozo_candin"
 }
 
@@ -273,7 +273,7 @@ pozo_polio_2 = {	# Mieres (province 37)
 			has_province_flag = pozo_polio_2_restored
 		}
 	}
-	trade_goods_size = 0.15
+	trade_goods_size = 0.3
 	picture = "pozo_candin"
 }
 
@@ -285,7 +285,7 @@ pozo_tres_amigos = {	# Mieres (province 37)
 			has_province_flag = pozo_tres_amigos_restored
 		}
 	}
-	trade_goods_size = 0.15
+	trade_goods_size = 0.3
 	picture = "pozo_candin"
 }
 
@@ -297,7 +297,7 @@ pozo_llamas = {	# Mieres (province 37)
 			has_province_flag = pozo_llamas_restored
 		}
 	}
-	trade_goods_size = 0.1
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -309,31 +309,19 @@ pozo_penon = {	# Mieres (province 37)
 			has_province_flag = pozo_penon_restored
 		}
 	}
-	trade_goods_size = 0.1
-	picture = "pozo_candin"
-}
-
-pozo_santa_barbara_auxiliary = {	# Mieres (province 37)
-	potential = { province_id = 37 }
-	trigger = {
-		custom_trigger_tooltip = {
-			tooltip = pozo_santa_barbara_auxiliary_restored_tt
-			has_province_flag = pozo_santa_barbara_auxiliary_restored
-		}
-	}
 	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
-pozo_santa_barbara_main = {	# Mieres (province 37)
+pozo_santa_barbara = {	# Mieres (province 37)
 	potential = { province_id = 37 }
 	trigger = {
 		custom_trigger_tooltip = {
-			tooltip = pozo_santa_barbara_main_restored_tt
-			has_province_flag = pozo_santa_barbara_main_restored
+			tooltip = pozo_santa_barbara_restored_tt
+			has_province_flag = pozo_santa_barbara_restored
 		}
 	}
-	trade_goods_size = 0.15
+	trade_goods_size = 0.3
 	picture = "pozo_candin"
 }
 
@@ -345,7 +333,7 @@ pozo_san_jose = {	# Mieres (province 37)
 			has_province_flag = pozo_san_jose_restored
 		}
 	}
-	trade_goods_size = 0.15
+	trade_goods_size = 0.3
 	picture = "pozo_candin"
 }
 
@@ -357,7 +345,7 @@ pozo_espinos = {	# Mieres (province 37)
 			has_province_flag = pozo_espinos_restored
 		}
 	}
-	trade_goods_size = 0.1
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -369,7 +357,7 @@ pozo_san_inocencio = {	# Mieres (province 37)
 			has_province_flag = pozo_san_inocencio_restored
 		}
 	}
-	trade_goods_size = 0.2
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -381,7 +369,7 @@ pozo_san_vicente_figaredo = {	# Mieres (province 37)
 			has_province_flag = pozo_san_vicente_figaredo_restored
 		}
 	}
-	trade_goods_size = 0.2
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -393,7 +381,7 @@ pozo_fortuna = {	# Mieres (province 37)
 			has_province_flag = pozo_fortuna_restored
 		}
 	}
-	trade_goods_size = 0.1
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -405,7 +393,7 @@ pozo_la_riquela = {	# Mieres (province 37)
 			has_province_flag = pozo_la_riquela_restored
 		}
 	}
-	trade_goods_size = 0.1
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 

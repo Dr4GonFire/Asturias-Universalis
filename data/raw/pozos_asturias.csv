@@ -1,4 +1,4 @@
-﻿Pozo,Concejo,Comarca,Status,Condition,Notes,Levels,Depth (m),Shaft Ø (m)
+Pozo,Concejo,Comarca,Status,Condition,Notes,Levels,Depth (m),Shaft Ø (m)
 Candín I (Santa Eulalia),Langreo,Nalón,Closed,To check,"Closed 2012; also El Cabritu",13,692,4.5
 Candín II (Lláscares),Langreo,Nalón,Closed,To check,,8,678,4.5
 Fondón,Langreo,Nalón,Closed,To check,One of two headframes left,8,662,5
@@ -25,8 +25,7 @@ Polio 2,Mieres,Caudal,Closed,To check,Extraction ended 1992,5,396,5
 Tres Amigos,Mieres,Caudal,Closed,To check,Closed 2000,10,495,4.25
 Llamas,Mieres,Caudal,Closed,To check,Ablaña,6,270,
 Peñón,Mieres,Caudal,Closed,To check,Balance shaft,,,5
-Santa Bárbara (auxiliary),Mieres,Caudal,Closed,To check,"Turón; BIC",11,545,4
-Santa Bárbara (main),Mieres,Caudal,Closed,To check,"Turón; BIC",9,435,5.5
+Santa Bárbara,Mieres,Caudal,Closed,To check,"Turón; BIC",9,435,5.5
 San José,Mieres,Caudal,Closed,OK,Headframe restored 2008,8,398,6.2
 Espinos,Mieres,Caudal,Closed,OK,Restored 2002–03,1,32,
 San Inocencio,Mieres,Caudal,Closed,To check,Figaredo,11,598,
