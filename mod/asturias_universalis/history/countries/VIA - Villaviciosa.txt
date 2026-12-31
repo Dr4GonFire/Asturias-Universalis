@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = villaviciosano
+primary_culture = maliayo
 religion = catholic
 technology_group = western
 capital = 76 #Villaviciosa
@@ -13,7 +13,7 @@ fixed_capital = 76 #Villaviciosa
 		adm = 5
 		dip = 2
 		mil = 5
-		culture = villaviciosano
+		culture = maliayo
 		religion = catholic
 	}
 }

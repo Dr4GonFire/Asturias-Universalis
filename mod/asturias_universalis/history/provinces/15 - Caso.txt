@@ -1,8 +1,8 @@
 #15 - Caso
 
-owner = CAS
-controller = CAS
-add_core = CAS
+owner = CSO
+controller = CSO
+add_core = CSO
 culture = casin
 religion = catholic
 hre = no

@@ -47,6 +47,8 @@ names[COV] = "Covadonga"; sl[COV] = "covadonga"
 cult = {i: slug(CD.DEMONYM[names[i]]) for i in range(1, 79)}   # culture key = slug of the demonym
 cult_name = {i: CD.DEMONYM[names[i]] for i in range(1, 79)}
 fname = {i: CD.ascii_name(names[i]) for i in range(1, 79)}     # "Cangas de Onis"
+tags[15] = "CSO"                                      # CAS is Castile
+CASTILIAN = {46, 47, 55}
 # start from clean country dirs so old lowercase file names do not linger
 for d_ in ("common/countries", "history/countries"):
     for f_ in (MOD / d_).glob("*.txt"): f_.unlink()
@@ -181,11 +183,16 @@ print("winter: mild", len(mild), "| normal", len(normal))
 def colour(i): r, g, b = colorsys.hsv_to_rgb((i * 0.61803) % 1, 0.55 + 0.25 * ((i * 7) % 3) / 2, 0.75 + 0.2 * ((i * 5) % 2)); return int(r * 255), int(g * 255), int(b * 255)
 tagl = ['REB = "countries/Rebels.txt"', 'PIR = "countries/Pirates.txt"', 'NAT = "countries/Natives.txt"', 'PAP = "countries/Papal.txt"', ""]
 tagl += [f'{tags[i]} = "countries/{fname[i]}.txt"' for i in range(1, 79)]
+tagl += ['CAS = "countries/Castile.txt"', 'EON = "countries/Eonavia.txt"']
 w("common/country_tags/00_countries.txt", "\n".join(tagl) + "\n", "latin-1")
 tmpl = (ROOT / "tools/templates/country.txt").read_text(encoding="utf-8")
 for i in range(1, 79):
     r, g, b = colour(i); body = tmpl.replace("@COLOR@", f"{r} {g} {b}")
     w(f"common/countries/{fname[i]}.txt", body, "latin-1")
+for nm, c in (("Castile", "193 171 8"), ("Eonavia", "56 150 40")):
+    w(f"common/countries/{nm}.txt", tmpl.replace("@COLOR@", c), "latin-1")
+for tag, nm, c, tg, cap in (("CAS", "Castile", "castillian", "western", 46), ("EON", "Eonavia", "naviego", "eastern", 41)):
+    w(f"history/countries/{tag} - {nm}.txt", f"government = monarchy\nadd_government_reform = feudalism_reform\nprimary_culture = {c}\nreligion = catholic\ntechnology_group = {tg}\ncapital = {cap}\n", "latin-1")
 NAMES10 = " ".join(f"Name{k}" for k in range(1, 13))
 for nm, c in (("Rebels", (128, 128, 128)), ("Pirates", (30, 30, 30)), ("Natives", (200, 200, 200)), ("Papal", (255, 230, 120))):
     mn = '"Juan #0" = 1 "Pedro #0" = 1' if nm != "Rebels" else ""
@@ -214,7 +221,7 @@ for i in range(1, 79):
     d = max(3, int(round(math.sqrt(pops[i]) / 6)))       # sqrt scaling: Gijon ~ 50, Pesoz 3
     tx = max(1, d // 3 + d % 3); pr = max(1, d // 3); mp = max(1, d - tx - pr)
     w(f"history/provinces/{i} - {names[i]}.txt",
-      f"#{i} - {names[i]}\n\nowner = {tags[i]}\ncontroller = {tags[i]}\nadd_core = {tags[i]}\nculture = {cult[i]}\nreligion = catholic\nhre = no\n"
+      f"#{i} - {names[i]}\n\nowner = {tags[i]}\ncontroller = {tags[i]}\nadd_core = {tags[i]}\n{'add_core = CAS' + chr(10) if i in CASTILIAN else ''}culture = {'castillian' if i in CASTILIAN else cult[i]}\nreligion = catholic\nhre = no\n"
       f"base_tax = {tx}\nbase_production = {pr}\nbase_manpower = {mp}\ntrade_goods = livestock\ncapital = \"{names[i]}\"\nis_city = yes\n"
       ("discovered_by = eastern\n" if names[i] in CD.EONAVIAN else "discovered_by = western\ndiscovered_by = muslim\ndiscovered_by = ottoman\n"), "latin-1")
 
@@ -230,12 +237,12 @@ dyn = '"de Valdés" "de Miranda" "de Quirós" "de Navia" "de Bernaldo" "de Llano
 cl = ""
 prim = {}                                               # concejos sharing a demonym share one culture
 for i in range(1, 79): prim.setdefault(cult[i], i)
-prim["cangues"] = next(i for i in names if names[i] == "Cangas del Narcea")
 for group, eo in (("asturian", False), ("eonavian", True)):
     cl += group + " = {\n\tgraphical_culture = westerngfx\n\n\tmale_names = { " + male + " }\n\tfemale_names = { " + female + " }\n\tdynasty_names = { " + dyn + " }\n\n"
     for key, i in sorted(prim.items(), key=lambda kv: kv[1]):
         if (names[i] in CD.EONAVIAN) == eo: cl += f"\t{key} = {{\n\t\tprimary = {tags[i]}\n\t\tcountry = {{ }}\n\t\tprovince = {{ }}\n\t}}\n"
     cl += "}\n\n"
+cl += "iberian = {\n\tgraphical_culture = latingfx\n\n\tcastillian = {\n\t\tprimary = CAS\n\t\tcountry = { }\n\t\tprovince = { }\n\t}\n}\n"
 w("common/cultures/00_cultures.txt", cl.rstrip("\n") + "\n", "latin-1")
 
 # ---- trade nodes: one per comarca, everything flows into the Musel (Gijon) end node
@@ -287,6 +294,7 @@ for i in SEA: loc.append(f' PROV{i}:0 "Cantabrian Sea {i - 78}"')
 loc += [' PROV84:0 "Galicia"', ' PROV85:0 "Cantabria"', ' PROV86:0 "Castilla y León"']
 loc += [' neighbour_wasteland_area:0 "Neighbouring Lands"', ' cantabrian_sea_area:0 "Cantabrian Sea"', ' asturias_region:0 "Asturias"', ' cantabrian_sea_region:0 "Cantabrian Sea"', ' asturias_superregion:0 "Asturias"',
         ' asturian:0 "Asturian"', ' eonavian:0 "Eonavian"', ' cuencas_mineras_node:0 "Cuencas Mineras"', ' centro_node:0 "Centro"', ' oriente_node:0 "Oriente"', ' occidente_node:0 "Occidente"', ' musel_node:0 "Musel"', ' ASTURIAS_2026_NAME:0 "Asturias (2026 data)"', ' ASTURIAS_2026_DESC:0 "Provisional 1444.11.11 start date with 2026 data: the 78 concejos of Asturias."', ' PAP:0 "Holy See"', ' PAP_ADJ:0 "Papal"', ' REB:0 "Rebels"', ' PIR:0 "Pirates"', ' NAT:0 "Natives"', ' REB_ADJ:0 "Rebel"', ' PIR_ADJ:0 "Pirate"', ' NAT_ADJ:0 "Native"']
+loc += [' CAS:0 "Castile"', ' CAS_ADJ:0 "Castilian"', ' iberian:0 "Iberian"', ' castillian:0 "Castilian"', ' EON:0 "Eonavia"', ' EON_ADJ:0 "Eonavian"']
 loc = list(dict.fromkeys(loc))                          # shared cultures are listed once
 (MOD / "localisation/replace").mkdir(parents=True, exist_ok=True)
 (MOD / "localisation/replace/asturias_universalis_l_english.yml").write_text("\n".join(loc) + "\n", encoding="utf-8", newline="\n")

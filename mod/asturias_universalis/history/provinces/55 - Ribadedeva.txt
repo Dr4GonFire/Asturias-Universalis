@@ -3,7 +3,8 @@
 owner = RIB
 controller = RIB
 add_core = RIB
-culture = riodevano
+add_core = CAS
+culture = castillian
 religion = catholic
 hre = no
 base_tax = 3

@@ -45,8 +45,13 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	cangues = {
+	cangueso = {
 		primary = CAG
+		country = { }
+		province = { }
+	}
+	cangues = {
+		primary = CAA
 		country = { }
 		province = { }
 	}
@@ -61,7 +66,7 @@ asturian = {
 		province = { }
 	}
 	casin = {
-		primary = CAS
+		primary = CSO
 		country = { }
 		province = { }
 	}
@@ -285,7 +290,7 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	villaviciosano = {
+	maliayo = {
 		primary = VIA
 		country = { }
 		province = { }
@@ -391,6 +396,16 @@ eonavian = {
 	}
 	villayonense = {
 		primary = VIY
+		country = { }
+		province = { }
+	}
+}
+
+iberian = {
+	graphical_culture = latingfx
+
+	castillian = {
+		primary = CAS
 		country = { }
 		province = { }
 	}

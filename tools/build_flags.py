@@ -49,7 +49,7 @@ def charge(d, kind, f, e):
             d.line(pts, fill=e, width=15 * S, joint="curve"); d.line(pts, fill=f, width=10 * S, joint="curve")
 
 tags = re.findall(r'^([A-Z]{3}) = "(countries/[^"]+)"', (MOD / "common/country_tags/00_countries.txt").read_text(encoding="latin-1"), re.M)
-concejos = [(t, f) for t, f in tags if t not in ("REB", "PIR", "NAT", "PAP")]
+concejos = [(t, f) for t, f in tags if t not in ("REB", "PIR", "NAT", "PAP", "CAS", "EON")]
 assert len(concejos) == 78
 out = MOD / "gfx/flags"; out.mkdir(parents=True, exist_ok=True)
 for n, (tag, f) in enumerate(concejos):

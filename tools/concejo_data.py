@@ -5,7 +5,7 @@ import re, unicodedata
 DEMONYM = {
  "Allande": "Allandés", "Aller": "Allerano", "Amieva": "Amievense", "Avilés": "Avilesino", "Belmonte de Miranda": "Belmontino",
  "Bimenes": "Yerbato", "Boal": "Boalés", "Cabrales": "Cabraliego", "Cabranes": "Cabranés", "Candamo": "Candamino",
- "Cangas del Narcea": "Cangués", "Cangas de Onís": "Cangués", "Caravia": "Caraviense", "Carreño": "Carreñero",
+ "Cangas del Narcea": "Cangueso", "Cangas de Onís": "Cangués", "Caravia": "Caraviense", "Carreño": "Carreñero",
  "Caso": "Casín", "Castrillón": "Castrillonense", "Castropol": "Castropolense", "Coaña": "Coañés", "Colunga": "Colungués",
  "Corvera de Asturias": "Corverano", "Cudillero": "Cudillerense", "Degaña": "Degañés", "El Franco": "Franquino", "Gijón": "Gijonés",
  "Gozón": "Gozoniego", "Grado": "Gradense", "Grandas de Salime": "Grandalés", "Ibias": "Ibiense", "Illano": "Illanés",
@@ -18,7 +18,7 @@ DEMONYM = {
  "San Martín del Rey Aurelio": "Aureliano", "San Martín de Oscos": "Sanmartiego", "Santa Eulalia de Oscos": "Santalleno",
  "San Tirso de Abres": "Santirsiago", "Santo Adriano": "Santadrín", "Sariego": "Saregano", "Siero": "Sierense", "Sobrescobio": "Coyano",
  "Somiedo": "Somedano", "Soto del Barco": "Sotriano", "Tapia de Casariego": "Tapiego", "Taramundi": "Taramundés", "Teverga": "Tevergano",
- "Tineo": "Tinetense", "Vegadeo": "Vegadense", "Villanueva de Oscos": "Villanovés", "Villaviciosa": "Villaviciosano",
+ "Tineo": "Tinetense", "Vegadeo": "Vegadense", "Villanueva de Oscos": "Villanovés", "Villaviciosa": "Maliayo",
  "Villayón": "Villayonense", "Yernes y Tameza": "Tamezano",
 }
 

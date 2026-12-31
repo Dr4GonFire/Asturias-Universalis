@@ -3,7 +3,8 @@
 owner = PEA
 controller = PEA
 add_core = PEA
-culture = penamellero
+add_core = CAS
+culture = castillian
 religion = catholic
 hre = no
 base_tax = 2

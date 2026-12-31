@@ -9,10 +9,8 @@ country_decisions = {
 				ai = no
 			}
 			
-			OR = {
-				culture_group = asturian
-				culture_group = eonavian
-			}
+			culture_group = asturian
+			technology_group = western
 		}
 		provinces_to_highlight = {
 			OR = {
@@ -20,6 +18,8 @@ country_decisions = {
 				province_id = 87		# Santuario de Covadonga
 				province_id = 44		# Oviedo
 				province_id = 4			# Aviles
+				province_id = 51		# Pravia
+				province_id = 31		# Langreo
 	
 			}
 			OR = {
@@ -35,10 +35,12 @@ country_decisions = {
 			NOT = { exists = ASU }
 			owns_core_province  = 24		# Gijon
 			owns_core_province  = 87		# Santuario de Covadonga
+			owns_core_province = 44			# Oviedo
+			owns_core_province = 51			# Pravia
 
 			OR = {
 				owns_core_province = 4			# Aviles
-				owns_core_province = 44			# Oviedo
+				owns_core_province = 31			# Langreo
 			}
 			is_great_power = yes
 			grown_by_development = 300
@@ -75,5 +77,51 @@ country_decisions = {
 		}
 		ai_importance = 400
 	}
-}
 
+	form_eonavia = {
+		major = yes
+		potential = {
+			was_never_end_game_tag_trigger = yes
+			culture_group = eonavian
+			NOT = { has_country_flag = formed_eonavia_flag }
+			NOT = { tag = EON }
+			OR = {
+				is_free_or_tributary_trigger = yes
+				ai = no
+			}
+		}
+		provinces_to_highlight = {
+			culture_group = eonavian
+			NOT = { owned_by = ROOT }
+		}
+		allow = {
+			is_free_or_tributary_trigger = yes
+			is_nomad = no
+			is_at_war = no
+			NOT = { exists = EON }
+			custom_trigger_tooltip = {
+				tooltip = eonavia_development_tt
+				has_country_flag = holds_eonavia_flag
+			}
+		}
+		effect = {
+			change_tag = EON
+			swap_non_generic_missions = yes
+			on_change_tag_effect = yes
+			set_government_rank = 2
+			every_province = {
+				limit = {
+					culture_group = eonavian
+					NOT = { owned_by = ROOT }
+				}
+				add_permanent_claim = EON
+			}
+			add_prestige = 25
+			set_country_flag = formed_eonavia_flag
+		}
+		ai_will_do = {
+			factor = 100
+		}
+		ai_importance = 400
+	}
+}

@@ -428,6 +428,33 @@ on_monarch_death = {
 }
 
 on_monthly_pulse = {
+	# Eonavia formable: does this country own 75% of all Eonavian development?
+	if = {
+		limit = {
+			culture_group = eonavian
+			NOT = { tag = EON }
+		}
+		set_variable = { which = eo_total value = 0 }
+		set_variable = { which = eo_owned value = 0 }
+		every_province = {
+			limit = { culture_group = eonavian }
+			PREV = {
+				export_to_variable = { which = eo_step value = development who = PREV }
+				change_variable = { which = eo_total which = eo_step }
+			}
+			if = {
+				limit = { owned_by = ROOT }
+				ROOT = { change_variable = { which = eo_owned which = eo_step } }
+			}
+		}
+		multiply_variable = { which = eo_owned value = 4 }
+		multiply_variable = { which = eo_total value = 3 }
+		if = {
+			limit = { check_variable = { which = eo_owned which = eo_total } }
+			set_country_flag = holds_eonavia_flag
+		}
+		else = { clr_country_flag = holds_eonavia_flag }
+	}
 }
 
 on_musketeer_raised = {
