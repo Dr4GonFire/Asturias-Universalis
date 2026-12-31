@@ -14,3 +14,6 @@ capital = "Oviedo"
 is_city = yes
 discovered_by = western
 center_of_trade = 1
+
+add_province_triggered_modifier = pozo_olloniego
+add_province_triggered_modifier = pozo_san_julian_de_box
