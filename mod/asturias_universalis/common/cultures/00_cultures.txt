@@ -410,3 +410,273 @@ iberian = {
 		province = { }
 	}
 }
+
+# --- vanilla stubs (tools/add_vanilla_stubs.py) ---
+aboriginal_australian = {
+	graphical_culture = westerngfx
+	vanilla_stub_aboriginal_australian = { }
+}
+african = {
+	graphical_culture = westerngfx
+	vanilla_stub_african = { }
+}
+altaic = {
+	graphical_culture = westerngfx
+	vanilla_stub_altaic = { }
+}
+andean_group = {
+	graphical_culture = westerngfx
+	vanilla_stub_andean_group = { }
+}
+apachean = {
+	graphical_culture = westerngfx
+	vanilla_stub_apachean = { }
+}
+araucanian = {
+	graphical_culture = westerngfx
+	vanilla_stub_araucanian = { }
+}
+aridoamerican = {
+	graphical_culture = westerngfx
+	vanilla_stub_aridoamerican = { }
+}
+baltic = {
+	graphical_culture = westerngfx
+	vanilla_stub_baltic = { }
+}
+british = {
+	graphical_culture = westerngfx
+	vanilla_stub_british = { }
+}
+burman = {
+	graphical_culture = westerngfx
+	vanilla_stub_burman = { }
+}
+byzantine = {
+	graphical_culture = westerngfx
+	vanilla_stub_byzantine = { }
+}
+caddoan = {
+	graphical_culture = westerngfx
+	vanilla_stub_caddoan = { }
+}
+carpathian = {
+	graphical_culture = westerngfx
+	vanilla_stub_carpathian = { }
+}
+carribean = {
+	graphical_culture = westerngfx
+	vanilla_stub_carribean = { }
+}
+caucasian = {
+	graphical_culture = westerngfx
+	vanilla_stub_caucasian = { }
+}
+central_algonquian = {
+	graphical_culture = westerngfx
+	vanilla_stub_central_algonquian = { }
+}
+central_american = {
+	graphical_culture = westerngfx
+	vanilla_stub_central_american = { }
+}
+central_indic = {
+	graphical_culture = westerngfx
+	vanilla_stub_central_indic = { }
+}
+chibchan = {
+	graphical_culture = westerngfx
+	vanilla_stub_chibchan = { }
+}
+cushitic = {
+	graphical_culture = westerngfx
+	vanilla_stub_cushitic = { }
+}
+dravidian = {
+	graphical_culture = westerngfx
+	vanilla_stub_dravidian = { }
+}
+east_asian = {
+	graphical_culture = westerngfx
+	vanilla_stub_east_asian = { }
+}
+east_slavic = {
+	graphical_culture = westerngfx
+	vanilla_stub_east_slavic = { }
+}
+eastern_algonquian = {
+	graphical_culture = westerngfx
+	vanilla_stub_eastern_algonquian = { }
+}
+eastern_aryan = {
+	graphical_culture = westerngfx
+	vanilla_stub_eastern_aryan = { }
+}
+evenks = {
+	graphical_culture = westerngfx
+	vanilla_stub_evenks = { }
+}
+finno_ugric = {
+	graphical_culture = westerngfx
+	vanilla_stub_finno_ugric = { }
+}
+french = {
+	graphical_culture = westerngfx
+	vanilla_stub_french = { }
+}
+gaelic = {
+	graphical_culture = westerngfx
+	vanilla_stub_gaelic = { }
+}
+germanic = {
+	graphical_culture = westerngfx
+	vanilla_stub_germanic = { }
+}
+great_lakes_group = {
+	graphical_culture = westerngfx
+	vanilla_stub_great_lakes_group = { }
+}
+hindusthani = {
+	graphical_culture = westerngfx
+	vanilla_stub_hindusthani = { }
+}
+iranian = {
+	graphical_culture = westerngfx
+	vanilla_stub_iranian = { }
+}
+iroquoian = {
+	graphical_culture = westerngfx
+	vanilla_stub_iroquoian = { }
+}
+japanese_g = {
+	graphical_culture = westerngfx
+	vanilla_stub_japanese_g = { }
+}
+je = {
+	graphical_culture = westerngfx
+	vanilla_stub_je = { }
+}
+je_tupi = {
+	graphical_culture = westerngfx
+	vanilla_stub_je_tupi = { }
+}
+kamchatkan_g = {
+	graphical_culture = westerngfx
+	vanilla_stub_kamchatkan_g = { }
+}
+kongo_group = {
+	graphical_culture = westerngfx
+	vanilla_stub_kongo_group = { }
+}
+korean_g = {
+	graphical_culture = westerngfx
+	vanilla_stub_korean_g = { }
+}
+latin = {
+	graphical_culture = westerngfx
+	vanilla_stub_latin = { }
+}
+maghrebi = {
+	graphical_culture = westerngfx
+	vanilla_stub_maghrebi = { }
+}
+malay = {
+	graphical_culture = westerngfx
+	vanilla_stub_malay = { }
+}
+mande = {
+	graphical_culture = westerngfx
+	vanilla_stub_mande = { }
+}
+maranon = {
+	graphical_culture = westerngfx
+	vanilla_stub_maranon = { }
+}
+maya = {
+	graphical_culture = westerngfx
+	vanilla_stub_maya = { }
+}
+muskogean = {
+	graphical_culture = westerngfx
+	vanilla_stub_muskogean = { }
+}
+otomanguean = {
+	graphical_culture = westerngfx
+	vanilla_stub_otomanguean = { }
+}
+pacific = {
+	graphical_culture = westerngfx
+	vanilla_stub_pacific = { }
+}
+penutian = {
+	graphical_culture = westerngfx
+	vanilla_stub_penutian = { }
+}
+plains_algonquian = {
+	graphical_culture = westerngfx
+	vanilla_stub_plains_algonquian = { }
+}
+sahelian = {
+	graphical_culture = westerngfx
+	vanilla_stub_sahelian = { }
+}
+scandinavian = {
+	graphical_culture = westerngfx
+	vanilla_stub_scandinavian = { }
+}
+siouan = {
+	graphical_culture = westerngfx
+	vanilla_stub_siouan = { }
+}
+slavic = {
+	graphical_culture = westerngfx
+	vanilla_stub_slavic = { }
+}
+sonoran = {
+	graphical_culture = westerngfx
+	vanilla_stub_sonoran = { }
+}
+south_slavic = {
+	graphical_culture = westerngfx
+	vanilla_stub_south_slavic = { }
+}
+southeastasian_group = {
+	graphical_culture = westerngfx
+	vanilla_stub_southeastasian_group = { }
+}
+southern_african = {
+	graphical_culture = westerngfx
+	vanilla_stub_southern_african = { }
+}
+sudanese = {
+	graphical_culture = westerngfx
+	vanilla_stub_sudanese = { }
+}
+tartar = {
+	graphical_culture = westerngfx
+	vanilla_stub_tartar = { }
+}
+thai_group = {
+	graphical_culture = westerngfx
+	vanilla_stub_thai_group = { }
+}
+tibetan_group = {
+	graphical_culture = westerngfx
+	vanilla_stub_tibetan_group = { }
+}
+turko_semitic = {
+	graphical_culture = westerngfx
+	vanilla_stub_turko_semitic = { }
+}
+west_african = {
+	graphical_culture = westerngfx
+	vanilla_stub_west_african = { }
+}
+west_slavic = {
+	graphical_culture = westerngfx
+	vanilla_stub_west_slavic = { }
+}
+western_aryan = {
+	graphical_culture = westerngfx
+	vanilla_stub_western_aryan = { }
+}
