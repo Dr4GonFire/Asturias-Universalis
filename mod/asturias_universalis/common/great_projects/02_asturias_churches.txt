@@ -1,0 +1,287 @@
+oviedo_cathedral = {
+	start = 44
+	date = 1444.01.01
+	time = { months = 0 }
+	build_cost = 0
+	can_be_moved = no
+	move_days_per_unit_distance = 1
+	starting_tier = 1
+	type = monument
+	build_trigger = { religion = catholic }
+	on_built = { show_ambient_object = oviedo_cathedral }
+	on_destroyed = { hide_ambient_object = oviedo_cathedral }
+	can_use_modifiers_trigger = { religion = catholic }
+	can_upgrade_trigger = { religion = catholic }
+	keep_trigger = { }
+	tier_0 = {
+		upgrade_time = { months = 0 }
+		cost_to_upgrade = { factor = 0 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+		}
+		on_upgraded = { }
+	}
+	tier_1 = {
+		upgrade_time = { months = 120 }
+		cost_to_upgrade = { factor = 1000 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			global_unrest = -0.5
+			infantry_power = 0.05
+		}
+		on_upgraded = { }
+	}
+	tier_2 = {
+		upgrade_time = { months = 240 }
+		cost_to_upgrade = { factor = 2500 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			global_unrest = -1
+			infantry_power = 0.1
+		}
+		on_upgraded = { }
+	}
+	tier_3 = {
+		upgrade_time = { months = 480 }
+		cost_to_upgrade = { factor = 5000 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			global_unrest = -2
+			infantry_power = 0.15
+		}
+		on_upgraded = { }
+	}
+}
+prerromanico = {
+	start = 44
+	date = 1444.01.01
+	time = { months = 0 }
+	build_cost = 0
+	can_be_moved = no
+	move_days_per_unit_distance = 1
+	starting_tier = 1
+	type = monument
+	build_trigger = { religion = catholic }
+	on_built = { show_ambient_object = prerromanico }
+	on_destroyed = { hide_ambient_object = prerromanico }
+	can_use_modifiers_trigger = { religion = catholic }
+	can_upgrade_trigger = { religion = catholic }
+	keep_trigger = { }
+	tier_0 = {
+		upgrade_time = { months = 0 }
+		cost_to_upgrade = { factor = 0 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+		}
+		on_upgraded = { }
+	}
+	tier_1 = {
+		upgrade_time = { months = 120 }
+		cost_to_upgrade = { factor = 1000 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			core_creation = -0.1
+		}
+		on_upgraded = { }
+	}
+	tier_2 = {
+		upgrade_time = { months = 240 }
+		cost_to_upgrade = { factor = 2500 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			core_creation = -0.2
+		}
+		on_upgraded = { }
+	}
+	tier_3 = {
+		upgrade_time = { months = 480 }
+		cost_to_upgrade = { factor = 5000 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			core_creation = -0.33
+		}
+		on_upgraded = { }
+	}
+}
+santa_cristina_de_lena = {
+	start = 33
+	date = 1444.01.01
+	time = { months = 0 }
+	build_cost = 0
+	can_be_moved = no
+	move_days_per_unit_distance = 1
+	starting_tier = 1
+	type = monument
+	build_trigger = { religion = catholic }
+	on_built = { show_ambient_object = santa_cristina_de_lena }
+	on_destroyed = { hide_ambient_object = santa_cristina_de_lena }
+	can_use_modifiers_trigger = { religion = catholic }
+	can_upgrade_trigger = { religion = catholic }
+	keep_trigger = { }
+	tier_0 = {
+		upgrade_time = { months = 0 }
+		cost_to_upgrade = { factor = 0 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+		}
+		on_upgraded = { }
+	}
+	tier_1 = {
+		upgrade_time = { months = 120 }
+		cost_to_upgrade = { factor = 1000 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			province_warscore_cost = -0.1
+			diplomatic_reputation = 1
+		}
+		on_upgraded = { }
+	}
+	tier_2 = {
+		upgrade_time = { months = 240 }
+		cost_to_upgrade = { factor = 2500 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			province_warscore_cost = -0.15
+			diplomatic_reputation = 2
+		}
+		on_upgraded = { }
+	}
+	tier_3 = {
+		upgrade_time = { months = 480 }
+		cost_to_upgrade = { factor = 5000 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			province_warscore_cost = -0.2
+			diplomatic_reputation = 3
+		}
+		on_upgraded = { }
+	}
+}
+santianes_de_pravia = {
+	start = 51
+	date = 1444.01.01
+	time = { months = 0 }
+	build_cost = 0
+	can_be_moved = no
+	move_days_per_unit_distance = 1
+	starting_tier = 1
+	type = monument
+	build_trigger = { religion = catholic }
+	on_built = { show_ambient_object = santianes_de_pravia }
+	on_destroyed = { hide_ambient_object = santianes_de_pravia }
+	can_use_modifiers_trigger = { religion = catholic }
+	can_upgrade_trigger = { religion = catholic }
+	keep_trigger = { }
+	tier_0 = {
+		upgrade_time = { months = 0 }
+		cost_to_upgrade = { factor = 0 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+		}
+		on_upgraded = { }
+	}
+	tier_1 = {
+		upgrade_time = { months = 120 }
+		cost_to_upgrade = { factor = 1000 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			tolerance_own = 1
+			global_missionary_strength = 0.01
+		}
+		on_upgraded = { }
+	}
+	tier_2 = {
+		upgrade_time = { months = 240 }
+		cost_to_upgrade = { factor = 2500 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			tolerance_own = 2
+			global_missionary_strength = 0.02
+		}
+		on_upgraded = { }
+	}
+	tier_3 = {
+		upgrade_time = { months = 480 }
+		cost_to_upgrade = { factor = 5000 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			tolerance_own = 3
+			global_missionary_strength = 0.03
+		}
+		on_upgraded = { }
+	}
+}
+valdedios = {
+	start = 76
+	date = 1444.01.01
+	time = { months = 0 }
+	build_cost = 0
+	can_be_moved = no
+	move_days_per_unit_distance = 1
+	starting_tier = 1
+	type = monument
+	build_trigger = { religion = catholic }
+	on_built = { show_ambient_object = valdedios }
+	on_destroyed = { hide_ambient_object = valdedios }
+	can_use_modifiers_trigger = { religion = catholic }
+	can_upgrade_trigger = { religion = catholic }
+	keep_trigger = { }
+	tier_0 = {
+		upgrade_time = { months = 0 }
+		cost_to_upgrade = { factor = 0 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+		}
+		on_upgraded = { }
+	}
+	tier_1 = {
+		upgrade_time = { months = 120 }
+		cost_to_upgrade = { factor = 1000 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			global_tax_modifier = 0.05
+			development_cost = -0.03
+		}
+		on_upgraded = { }
+	}
+	tier_2 = {
+		upgrade_time = { months = 240 }
+		cost_to_upgrade = { factor = 2500 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			global_tax_modifier = 0.1
+			development_cost = -0.05
+		}
+		on_upgraded = { }
+	}
+	tier_3 = {
+		upgrade_time = { months = 480 }
+		cost_to_upgrade = { factor = 5000 }
+		province_modifiers = { }
+		area_modifier = { }
+		country_modifiers = {
+			global_tax_modifier = 0.15
+			development_cost = -0.1
+		}
+		on_upgraded = { }
+	}
+}

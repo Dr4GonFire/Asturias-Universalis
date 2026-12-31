@@ -3,4 +3,24 @@ spriteTypes = {
 		name = "GFX_great_project_basilica_de_santa_maria_la_real_de_covadonga"
 		texturefile = "gfx//interface//great_projects//great_project_basilica_de_santa_maria_la_real_de_covadonga.dds"
 	}
+	spriteType = {
+		name = "GFX_great_project_oviedo_cathedral"
+		texturefile = "gfx//interface//great_projects//great_project_oviedo_cathedral.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_prerromanico"
+		texturefile = "gfx//interface//great_projects//great_project_prerromanico.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_santa_cristina_de_lena"
+		texturefile = "gfx//interface//great_projects//great_project_santa_cristina_de_lena.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_santianes_de_pravia"
+		texturefile = "gfx//interface//great_projects//great_project_santianes_de_pravia.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_valdedios"
+		texturefile = "gfx//interface//great_projects//great_project_valdedios.dds"
+	}
 }

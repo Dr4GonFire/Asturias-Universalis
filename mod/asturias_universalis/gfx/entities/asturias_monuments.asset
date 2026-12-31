@@ -2,3 +2,23 @@ entity = {
 	name = "covadonga_basilica_entity"
 	pdxmesh = "covadonga_basilica_mesh"
 }
+entity = {
+	name = "oviedo_cathedral_entity"
+	pdxmesh = "oviedo_cathedral_mesh"
+}
+entity = {
+	name = "prerromanico_entity"
+	pdxmesh = "prerromanico_mesh"
+}
+entity = {
+	name = "santa_cristina_de_lena_entity"
+	pdxmesh = "santa_cristina_de_lena_mesh"
+}
+entity = {
+	name = "santianes_de_pravia_entity"
+	pdxmesh = "santianes_de_pravia_mesh"
+}
+entity = {
+	name = "valdedios_entity"
+	pdxmesh = "valdedios_mesh"
+}

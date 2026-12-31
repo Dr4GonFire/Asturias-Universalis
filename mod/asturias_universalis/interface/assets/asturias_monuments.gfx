@@ -4,4 +4,29 @@ objectTypes = {
 		file = "gfx/models/covadonga/covadonga.mesh"
 		scale = 1.0
 	}
+	pdxmesh = {
+		name = "oviedo_cathedral_mesh"
+		file = "gfx/models/asturias_churches/oviedo_cathedral.mesh"
+		scale = 1.0
+	}
+	pdxmesh = {
+		name = "prerromanico_mesh"
+		file = "gfx/models/asturias_churches/prerromanico.mesh"
+		scale = 1.0
+	}
+	pdxmesh = {
+		name = "santa_cristina_de_lena_mesh"
+		file = "gfx/models/asturias_churches/santa_cristina_de_lena.mesh"
+		scale = 1.0
+	}
+	pdxmesh = {
+		name = "santianes_de_pravia_mesh"
+		file = "gfx/models/asturias_churches/santianes_de_pravia.mesh"
+		scale = 1.0
+	}
+	pdxmesh = {
+		name = "valdedios_mesh"
+		file = "gfx/models/asturias_churches/valdedios.mesh"
+		scale = 1.0
+	}
 }
