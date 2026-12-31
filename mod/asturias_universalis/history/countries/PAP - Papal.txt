@@ -1,5 +1,5 @@
 government = theocracy
-primary_culture = cangues_de_onis
+primary_culture = cangues
 religion = catholic
 technology_group = western
 capital = 87 #Covadonga

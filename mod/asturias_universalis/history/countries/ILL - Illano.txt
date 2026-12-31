@@ -2,7 +2,7 @@ government = monarchy
 add_government_reform = feudalism_reform
 primary_culture = illanes
 religion = catholic
-technology_group = western
+technology_group = eastern
 capital = 29 #Illano
 fixed_capital = 29 #Illano
 

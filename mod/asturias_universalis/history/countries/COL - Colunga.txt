@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = colunguense
+primary_culture = colungues
 religion = catholic
 technology_group = western
 capital = 19 #Colunga
@@ -13,7 +13,7 @@ fixed_capital = 19 #Colunga
 		adm = 4
 		dip = 4
 		mil = 3
-		culture = colunguense
+		culture = colungues
 		religion = catholic
 	}
 }

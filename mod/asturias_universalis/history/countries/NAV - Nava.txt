@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = navense
+primary_culture = naveto
 religion = catholic
 technology_group = western
 capital = 40 #Nava
@@ -13,7 +13,7 @@ fixed_capital = 40 #Nava
 		adm = 2
 		dip = 2
 		mil = 3
-		culture = navense
+		culture = naveto
 		religion = catholic
 	}
 }

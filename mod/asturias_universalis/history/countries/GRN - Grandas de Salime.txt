@@ -2,7 +2,7 @@ government = monarchy
 add_government_reform = feudalism_reform
 primary_culture = grandales
 religion = catholic
-technology_group = western
+technology_group = eastern
 capital = 27 #Grandas de Salime
 fixed_capital = 27 #Grandas de Salime
 

@@ -3,7 +3,7 @@
 owner = CAV
 controller = CAV
 add_core = CAV
-culture = caraviego
+culture = caraviense
 religion = catholic
 hre = no
 base_tax = 2
@@ -13,6 +13,5 @@ trade_goods = fish
 capital = "Caravia"
 is_city = yes
 discovered_by = western
-discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman

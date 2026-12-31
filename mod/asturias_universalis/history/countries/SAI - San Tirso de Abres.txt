@@ -1,8 +1,8 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = abrense
+primary_culture = santirsiago
 religion = catholic
-technology_group = western
+technology_group = eastern
 capital = 63 #San Tirso de Abres
 fixed_capital = 63 #San Tirso de Abres
 
@@ -13,7 +13,7 @@ fixed_capital = 63 #San Tirso de Abres
 		adm = 5
 		dip = 4
 		mil = 3
-		culture = abrense
+		culture = santirsiago
 		religion = catholic
 	}
 }

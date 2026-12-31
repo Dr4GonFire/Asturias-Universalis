@@ -1,8 +1,8 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = francotano
+primary_culture = franquino
 religion = catholic
-technology_group = western
+technology_group = eastern
 capital = 23 #El Franco
 fixed_capital = 23 #El Franco
 
@@ -13,7 +13,7 @@ fixed_capital = 23 #El Franco
 		adm = 2
 		dip = 3
 		mil = 3
-		culture = francotano
+		culture = franquino
 		religion = catholic
 		female = yes
 	}

@@ -3,7 +3,7 @@
 owner = PRA
 controller = PRA
 add_core = PRA
-culture = pravianes
+culture = praviano
 religion = catholic
 hre = no
 base_tax = 5
@@ -13,6 +13,5 @@ trade_goods = fish
 capital = "Pravia"
 is_city = yes
 discovered_by = western
-discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman

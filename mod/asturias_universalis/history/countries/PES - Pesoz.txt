@@ -1,8 +1,8 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = pesozano
+primary_culture = pesocense
 religion = catholic
-technology_group = western
+technology_group = eastern
 capital = 48 #Pesoz
 fixed_capital = 48 #Pesoz
 
@@ -13,7 +13,7 @@ fixed_capital = 48 #Pesoz
 		adm = 3
 		dip = 4
 		mil = 4
-		culture = pesozano
+		culture = pesocense
 		religion = catholic
 		female = yes
 	}

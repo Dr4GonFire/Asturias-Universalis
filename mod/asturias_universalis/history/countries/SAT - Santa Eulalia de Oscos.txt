@@ -1,8 +1,8 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = oscense_de_santa_eulalia
+primary_culture = santalleno
 religion = catholic
-technology_group = western
+technology_group = eastern
 capital = 62 #Santa Eulalia de Oscos
 fixed_capital = 62 #Santa Eulalia de Oscos
 
@@ -13,7 +13,7 @@ fixed_capital = 62 #Santa Eulalia de Oscos
 		adm = 2
 		dip = 5
 		mil = 3
-		culture = oscense_de_santa_eulalia
+		culture = santalleno
 		religion = catholic
 	}
 }

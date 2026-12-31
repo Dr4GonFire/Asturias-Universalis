@@ -3,7 +3,7 @@
 owner = VIY
 controller = VIY
 add_core = VIY
-culture = villayones
+culture = villayonense
 religion = catholic
 hre = no
 base_tax = 3
@@ -12,7 +12,4 @@ base_manpower = 1
 trade_goods = gochu
 capital = "Villayón"
 is_city = yes
-discovered_by = western
 discovered_by = eastern
-discovered_by = muslim
-discovered_by = ottoman

@@ -201,7 +201,7 @@ for i in range(1, 79):
     adm, dip, mil = 2 + h % 4, 2 + (h // 4) % 4, 2 + (h // 16) % 4
     if i == 44: adm, dip, mil = 2, 2, 5                   # keep the stats the user chose for Oviedo
     fem = "\t\tfemale = yes\n" if first.split()[0] in CD.FEMALE else ""
-    txt = (f"government = monarchy\nadd_government_reform = feudalism_reform\nprimary_culture = {cult[i]}\nreligion = catholic\ntechnology_group = western\n"
+    txt = (f"government = monarchy\nadd_government_reform = feudalism_reform\nprimary_culture = {cult[i]}\nreligion = catholic\ntechnology_group = {'eastern' if names[i] in CD.EONAVIAN else 'western'}\n"
            f"capital = {i} #{names[i]}\nfixed_capital = {i} #{names[i]}\n")
     if tags[i] in RIVAL: txt += f"historical_rival = {RIVAL[tags[i]]}\n"
     txt += (f"\n1444.11.11 = {{\n\tmonarch = {{\n\t\tname = \"{first}\"\n\t\tdynasty = \"{last}\"\n\t\tadm = {adm}\n\t\tdip = {dip}\n\t\tmil = {mil}\n"
@@ -216,22 +216,27 @@ for i in range(1, 79):
     w(f"history/provinces/{i} - {names[i]}.txt",
       f"#{i} - {names[i]}\n\nowner = {tags[i]}\ncontroller = {tags[i]}\nadd_core = {tags[i]}\nculture = {cult[i]}\nreligion = catholic\nhre = no\n"
       f"base_tax = {tx}\nbase_production = {pr}\nbase_manpower = {mp}\ntrade_goods = livestock\ncapital = \"{names[i]}\"\nis_city = yes\n"
-      f"discovered_by = western\ndiscovered_by = eastern\ndiscovered_by = muslim\ndiscovered_by = ottoman\n", "latin-1")
+      ("discovered_by = eastern\n" if names[i] in CD.EONAVIAN else "discovered_by = western\ndiscovered_by = muslim\ndiscovered_by = ottoman\n"), "latin-1")
 
 w(f"history/provinces/{COV} - Covadonga.txt",
   f"#{COV} - Covadonga\n\nowner = PAP\ncontroller = PAP\nadd_core = PAP\nculture = {cult[12]}\nreligion = catholic\nhre = no\n"
   f"base_tax = 6\nbase_production = 4\nbase_manpower = 4\ntrade_goods = livestock\ncapital = \"Covadonga\"\nis_city = yes\n"
-  f"discovered_by = western\ndiscovered_by = eastern\ndiscovered_by = muslim\ndiscovered_by = ottoman\n", "latin-1")
+  f"discovered_by = western\ndiscovered_by = muslim\ndiscovered_by = ottoman\n", "latin-1")
 
-# ---- cultures: one Asturian group, one culture per concejo
+# ---- cultures: Asturian and Eonavian groups, one culture per demonym
 male = "Alfonso Fernando Sancho Ramiro Juan Felipe Carlos Enrique Pedro Alonso Álvaro Bernardo Diego Domingo Esteban García Gonzalo Lope Miguel Nuño Rodrigo Tomás Pelayo Favila Silo Mauregato Bermudo Ordoño Froila"
 female = "Isabel Juana María Urraca Jimena Leonor Sancha Teresa Mencía Elvira Munia Gaudiosa"
 dyn = '"de Valdés" "de Miranda" "de Quirós" "de Navia" "de Bernaldo" "de Llano" "de Argüelles" "de Cienfuegos" "de Carreño" "de Solís" "de Valdés-Salas" "de Tineo" "de Lena" "de Estrada"'
-cl = "asturian = {\n\tgraphical_culture = westerngfx\n\n\tmale_names = { " + male + " }\n\tfemale_names = { " + female + " }\n\tdynasty_names = { " + dyn + " }\n\n"
-for i in range(1, 79):
-    cl += f"\t{cult[i]} = {{\n\t\tprimary = {tags[i]}\n\t\tcountry = {{ }}\n\t\tprovince = {{ }}\n\t}}\n"
-cl += "}\n"
-w("common/cultures/00_cultures.txt", cl, "latin-1")
+cl = ""
+prim = {}                                               # concejos sharing a demonym share one culture
+for i in range(1, 79): prim.setdefault(cult[i], i)
+prim["cangues"] = next(i for i in names if names[i] == "Cangas del Narcea")
+for group, eo in (("asturian", False), ("eonavian", True)):
+    cl += group + " = {\n\tgraphical_culture = westerngfx\n\n\tmale_names = { " + male + " }\n\tfemale_names = { " + female + " }\n\tdynasty_names = { " + dyn + " }\n\n"
+    for key, i in sorted(prim.items(), key=lambda kv: kv[1]):
+        if (names[i] in CD.EONAVIAN) == eo: cl += f"\t{key} = {{\n\t\tprimary = {tags[i]}\n\t\tcountry = {{ }}\n\t\tprovince = {{ }}\n\t}}\n"
+    cl += "}\n\n"
+w("common/cultures/00_cultures.txt", cl.rstrip("\n") + "\n", "latin-1")
 
 # ---- trade nodes: one per comarca, everything flows into the Musel (Gijon) end node
 adj = {}
@@ -281,7 +286,8 @@ loc += [f' PROV{COV}:0 "Covadonga"', f' covadonga_area:0 "Covadonga"']
 for i in SEA: loc.append(f' PROV{i}:0 "Cantabrian Sea {i - 78}"')
 loc += [' PROV84:0 "Galicia"', ' PROV85:0 "Cantabria"', ' PROV86:0 "Castilla y León"']
 loc += [' neighbour_wasteland_area:0 "Neighbouring Lands"', ' cantabrian_sea_area:0 "Cantabrian Sea"', ' asturias_region:0 "Asturias"', ' cantabrian_sea_region:0 "Cantabrian Sea"', ' asturias_superregion:0 "Asturias"',
-        ' asturian:0 "Asturian"', ' cuencas_mineras_node:0 "Cuencas Mineras"', ' centro_node:0 "Centro"', ' oriente_node:0 "Oriente"', ' occidente_node:0 "Occidente"', ' musel_node:0 "Musel"', ' ASTURIAS_2026_NAME:0 "Asturias (2026 data)"', ' ASTURIAS_2026_DESC:0 "Provisional 1444.11.11 start date with 2026 data: the 78 concejos of Asturias."', ' PAP:0 "Holy See"', ' PAP_ADJ:0 "Papal"', ' REB:0 "Rebels"', ' PIR:0 "Pirates"', ' NAT:0 "Natives"', ' REB_ADJ:0 "Rebel"', ' PIR_ADJ:0 "Pirate"', ' NAT_ADJ:0 "Native"']
+        ' asturian:0 "Asturian"', ' eonavian:0 "Eonavian"', ' cuencas_mineras_node:0 "Cuencas Mineras"', ' centro_node:0 "Centro"', ' oriente_node:0 "Oriente"', ' occidente_node:0 "Occidente"', ' musel_node:0 "Musel"', ' ASTURIAS_2026_NAME:0 "Asturias (2026 data)"', ' ASTURIAS_2026_DESC:0 "Provisional 1444.11.11 start date with 2026 data: the 78 concejos of Asturias."', ' PAP:0 "Holy See"', ' PAP_ADJ:0 "Papal"', ' REB:0 "Rebels"', ' PIR:0 "Pirates"', ' NAT:0 "Natives"', ' REB_ADJ:0 "Rebel"', ' PIR_ADJ:0 "Pirate"', ' NAT_ADJ:0 "Native"']
+loc = list(dict.fromkeys(loc))                          # shared cultures are listed once
 (MOD / "localisation/replace").mkdir(parents=True, exist_ok=True)
 (MOD / "localisation/replace/asturias_universalis_l_english.yml").write_text("\n".join(loc) + "\n", encoding="utf-8", newline="\n")
 print("tags", len(tags), "| provinces history", N, "| first tags:", [tags[i] for i in range(1, 9)])

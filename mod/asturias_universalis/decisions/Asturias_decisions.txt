@@ -9,7 +9,10 @@ country_decisions = {
 				ai = no
 			}
 			
-			culture_group = asturian
+			OR = {
+				culture_group = asturian
+				culture_group = eonavian
+			}
 		}
 		provinces_to_highlight = {
 			OR = {

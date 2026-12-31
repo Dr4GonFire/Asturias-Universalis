@@ -3,7 +3,7 @@
 owner = PEA
 controller = PEA
 add_core = PEA
-culture = penamellerano_bajo
+culture = penamellero
 religion = catholic
 hre = no
 base_tax = 2
@@ -13,6 +13,5 @@ trade_goods = cheese
 capital = "Peñamellera Baja"
 is_city = yes
 discovered_by = western
-discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman

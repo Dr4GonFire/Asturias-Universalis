@@ -3,7 +3,7 @@
 owner = PAR
 controller = PAR
 add_core = PAR
-culture = parresano
+culture = parragueso
 religion = catholic
 hre = no
 base_tax = 4
@@ -13,6 +13,5 @@ trade_goods = vaques
 capital = "Parres"
 is_city = yes
 discovered_by = western
-discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman

@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = penamellerano_alto
+primary_culture = penamellero
 religion = catholic
 technology_group = western
 capital = 46 #Peñamellera Alta
@@ -13,7 +13,7 @@ fixed_capital = 46 #Peñamellera Alta
 		adm = 3
 		dip = 4
 		mil = 5
-		culture = penamellerano_alto
+		culture = penamellero
 		religion = catholic
 	}
 }

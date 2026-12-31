@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = cangues_de_onis
+primary_culture = cangues
 religion = catholic
 technology_group = western
 capital = 12 #Cangas de Onís
@@ -13,7 +13,7 @@ fixed_capital = 12 #Cangas de Onís
 		adm = 3
 		dip = 2
 		mil = 2
-		culture = cangues_de_onis
+		culture = cangues
 		religion = catholic
 	}
 }

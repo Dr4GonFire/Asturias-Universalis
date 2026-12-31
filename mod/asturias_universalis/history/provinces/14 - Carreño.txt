@@ -3,7 +3,7 @@
 owner = CAE
 controller = CAE
 add_core = CAE
-culture = carrenense
+culture = carrenero
 religion = catholic
 hre = no
 base_tax = 7
@@ -13,6 +13,5 @@ trade_goods = fish
 capital = "Carreño"
 is_city = yes
 discovered_by = western
-discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman

@@ -3,7 +3,7 @@
 owner = PES
 controller = PES
 add_core = PES
-culture = pesozano
+culture = pesocense
 religion = catholic
 hre = no
 base_tax = 1
@@ -12,7 +12,4 @@ base_manpower = 1
 trade_goods = wine
 capital = "Pesoz"
 is_city = yes
-discovered_by = western
 discovered_by = eastern
-discovered_by = muslim
-discovered_by = ottoman

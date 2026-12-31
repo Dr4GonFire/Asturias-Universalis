@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = ribadedevano
+primary_culture = riodevano
 religion = catholic
 technology_group = western
 capital = 55 #Ribadedeva
@@ -13,7 +13,7 @@ fixed_capital = 55 #Ribadedeva
 		adm = 3
 		dip = 3
 		mil = 4
-		culture = ribadedevano
+		culture = riodevano
 		religion = catholic
 	}
 }

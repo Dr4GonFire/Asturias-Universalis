@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = parresano
+primary_culture = parragueso
 religion = catholic
 technology_group = western
 capital = 45 #Parres
@@ -13,7 +13,7 @@ fixed_capital = 45 #Parres
 		adm = 4
 		dip = 4
 		mil = 2
-		culture = parresano
+		culture = parragueso
 		religion = catholic
 	}
 }

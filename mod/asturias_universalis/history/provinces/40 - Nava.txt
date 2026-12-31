@@ -3,7 +3,7 @@
 owner = NAV
 controller = NAV
 add_core = NAV
-culture = navense
+culture = naveto
 religion = catholic
 hre = no
 base_tax = 4
@@ -13,6 +13,5 @@ trade_goods = sidra
 capital = "Nava"
 is_city = yes
 discovered_by = western
-discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman

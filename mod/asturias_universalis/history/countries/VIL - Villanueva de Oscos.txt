@@ -1,8 +1,8 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = oscense_de_villanueva
+primary_culture = villanoves
 religion = catholic
-technology_group = western
+technology_group = eastern
 capital = 75 #Villanueva de Oscos
 fixed_capital = 75 #Villanueva de Oscos
 
@@ -13,7 +13,7 @@ fixed_capital = 75 #Villanueva de Oscos
 		adm = 5
 		dip = 4
 		mil = 5
-		culture = oscense_de_villanueva
+		culture = villanoves
 		religion = catholic
 	}
 }

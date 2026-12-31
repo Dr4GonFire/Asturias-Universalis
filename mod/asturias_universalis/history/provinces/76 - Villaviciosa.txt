@@ -3,7 +3,7 @@
 owner = VIA
 controller = VIA
 add_core = VIA
-culture = maliayo
+culture = villaviciosano
 religion = catholic
 hre = no
 base_tax = 7
@@ -13,6 +13,5 @@ trade_goods = sidra
 capital = "Villaviciosa"
 is_city = yes
 discovered_by = western
-discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman

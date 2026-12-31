@@ -12,5 +12,5 @@ base_manpower = 2
 trade_goods = gochu
 capital = "Pola de Allande"
 is_city = yes
-discovered_by = western
+discovered_by = eastern
 

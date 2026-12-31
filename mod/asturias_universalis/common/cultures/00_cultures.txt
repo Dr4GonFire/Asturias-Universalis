@@ -5,17 +5,12 @@ asturian = {
 	female_names = { Isabel Juana María Urraca Jimena Leonor Sancha Teresa Mencía Elvira Munia Gaudiosa }
 	dynasty_names = { "de Valdés" "de Miranda" "de Quirós" "de Navia" "de Bernaldo" "de Llano" "de Argüelles" "de Cienfuegos" "de Carreño" "de Solís" "de Valdés-Salas" "de Tineo" "de Lena" "de Estrada" }
 
-	allandes = {
-		primary = ALL
-		country = { }
-		province = { }
-	}
 	allerano = {
 		primary = ALE
 		country = { }
 		province = { }
 	}
-	amievano = {
+	amievense = {
 		primary = AMI
 		country = { }
 		province = { }
@@ -30,13 +25,8 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	bimenense = {
+	yerbato = {
 		primary = BIM
-		country = { }
-		province = { }
-	}
-	boales = {
-		primary = BOA
 		country = { }
 		province = { }
 	}
@@ -50,27 +40,22 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	candamin = {
+	candamino = {
 		primary = CDM
 		country = { }
 		province = { }
 	}
-	cangues_del_narcea = {
+	cangues = {
 		primary = CAG
 		country = { }
 		province = { }
 	}
-	cangues_de_onis = {
-		primary = CAA
-		country = { }
-		province = { }
-	}
-	caraviego = {
+	caraviense = {
 		primary = CAV
 		country = { }
 		province = { }
 	}
-	carrenense = {
+	carrenero = {
 		primary = CAE
 		country = { }
 		province = { }
@@ -85,17 +70,7 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	castropolense = {
-		primary = CAO
-		country = { }
-		province = { }
-	}
-	coanes = {
-		primary = COA
-		country = { }
-		province = { }
-	}
-	colunguense = {
+	colungues = {
 		primary = COL
 		country = { }
 		province = { }
@@ -115,11 +90,6 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	francotano = {
-		primary = ELF
-		country = { }
-		province = { }
-	}
 	gijones = {
 		primary = GIJ
 		country = { }
@@ -135,22 +105,7 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	grandales = {
-		primary = GRN
-		country = { }
-		province = { }
-	}
-	ibiense = {
-		primary = IBI
-		country = { }
-		province = { }
-	}
-	illanes = {
-		primary = ILL
-		country = { }
-		province = { }
-	}
-	illense = {
+	illano = {
 		primary = ILA
 		country = { }
 		province = { }
@@ -180,7 +135,7 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	llanisco = {
+	porruano = {
 		primary = LLN
 		country = { }
 		province = { }
@@ -200,13 +155,8 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	navense = {
+	naveto = {
 		primary = NAV
-		country = { }
-		province = { }
-	}
-	naviego = {
-		primary = NAI
 		country = { }
 		province = { }
 	}
@@ -225,23 +175,13 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	parresano = {
+	parragueso = {
 		primary = PAR
 		country = { }
 		province = { }
 	}
-	penamellerano_alto = {
+	penamellero = {
 		primary = PEN
-		country = { }
-		province = { }
-	}
-	penamellerano_bajo = {
-		primary = PEA
-		country = { }
-		province = { }
-	}
-	pesozano = {
-		primary = PES
 		country = { }
 		province = { }
 	}
@@ -255,12 +195,12 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	pravianes = {
+	praviano = {
 		primary = PRA
 		country = { }
 		province = { }
 	}
-	proaces = {
+	proacense = {
 		primary = PRO
 		country = { }
 		province = { }
@@ -275,7 +215,7 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	ribadedevano = {
+	riodevano = {
 		primary = RIB
 		country = { }
 		province = { }
@@ -305,27 +245,12 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	oscense_de_san_martin = {
-		primary = SAM
-		country = { }
-		province = { }
-	}
-	oscense_de_santa_eulalia = {
-		primary = SAT
-		country = { }
-		province = { }
-	}
-	abrense = {
-		primary = SAI
-		country = { }
-		province = { }
-	}
-	adrianense = {
+	santadrin = {
 		primary = SAO
 		country = { }
 		province = { }
 	}
-	sariegano = {
+	saregano = {
 		primary = SAR
 		country = { }
 		province = { }
@@ -335,7 +260,7 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	sobrescobiense = {
+	coyano = {
 		primary = SOB
 		country = { }
 		province = { }
@@ -345,18 +270,8 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	sotobarquense = {
+	sotriano = {
 		primary = SOT
-		country = { }
-		province = { }
-	}
-	tapiego = {
-		primary = TAP
-		country = { }
-		province = { }
-	}
-	taramundes = {
-		primary = TAR
 		country = { }
 		province = { }
 	}
@@ -370,28 +285,112 @@ asturian = {
 		country = { }
 		province = { }
 	}
-	vegadense = {
-		primary = VEG
-		country = { }
-		province = { }
-	}
-	oscense_de_villanueva = {
-		primary = VIL
-		country = { }
-		province = { }
-	}
-	maliayo = {
+	villaviciosano = {
 		primary = VIA
-		country = { }
-		province = { }
-	}
-	villayones = {
-		primary = VIY
 		country = { }
 		province = { }
 	}
 	tamezano = {
 		primary = YER
+		country = { }
+		province = { }
+	}
+}
+
+eonavian = {
+	graphical_culture = westerngfx
+
+	male_names = { Alfonso Fernando Sancho Ramiro Juan Felipe Carlos Enrique Pedro Alonso Álvaro Bernardo Diego Domingo Esteban García Gonzalo Lope Miguel Nuño Rodrigo Tomás Pelayo Favila Silo Mauregato Bermudo Ordoño Froila }
+	female_names = { Isabel Juana María Urraca Jimena Leonor Sancha Teresa Mencía Elvira Munia Gaudiosa }
+	dynasty_names = { "de Valdés" "de Miranda" "de Quirós" "de Navia" "de Bernaldo" "de Llano" "de Argüelles" "de Cienfuegos" "de Carreño" "de Solís" "de Valdés-Salas" "de Tineo" "de Lena" "de Estrada" }
+
+	allandes = {
+		primary = ALL
+		country = { }
+		province = { }
+	}
+	boales = {
+		primary = BOA
+		country = { }
+		province = { }
+	}
+	castropolense = {
+		primary = CAO
+		country = { }
+		province = { }
+	}
+	coanes = {
+		primary = COA
+		country = { }
+		province = { }
+	}
+	franquino = {
+		primary = ELF
+		country = { }
+		province = { }
+	}
+	grandales = {
+		primary = GRN
+		country = { }
+		province = { }
+	}
+	ibiense = {
+		primary = IBI
+		country = { }
+		province = { }
+	}
+	illanes = {
+		primary = ILL
+		country = { }
+		province = { }
+	}
+	naviego = {
+		primary = NAI
+		country = { }
+		province = { }
+	}
+	pesocense = {
+		primary = PES
+		country = { }
+		province = { }
+	}
+	sanmartiego = {
+		primary = SAM
+		country = { }
+		province = { }
+	}
+	santalleno = {
+		primary = SAT
+		country = { }
+		province = { }
+	}
+	santirsiago = {
+		primary = SAI
+		country = { }
+		province = { }
+	}
+	tapiego = {
+		primary = TAP
+		country = { }
+		province = { }
+	}
+	taramundes = {
+		primary = TAR
+		country = { }
+		province = { }
+	}
+	vegadense = {
+		primary = VEG
+		country = { }
+		province = { }
+	}
+	villanoves = {
+		primary = VIL
+		country = { }
+		province = { }
+	}
+	villayonense = {
+		primary = VIY
 		country = { }
 		province = { }
 	}

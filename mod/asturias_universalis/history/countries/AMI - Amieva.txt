@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = amievano
+primary_culture = amievense
 religion = catholic
 technology_group = western
 capital = 3 #Amieva
@@ -13,7 +13,7 @@ fixed_capital = 3 #Amieva
 		adm = 4
 		dip = 2
 		mil = 3
-		culture = amievano
+		culture = amievense
 		religion = catholic
 	}
 }

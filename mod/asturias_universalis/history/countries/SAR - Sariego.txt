@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = sariegano
+primary_culture = saregano
 religion = catholic
 technology_group = western
 capital = 65 #Sariego
@@ -13,7 +13,7 @@ fixed_capital = 65 #Sariego
 		adm = 2
 		dip = 5
 		mil = 5
-		culture = sariegano
+		culture = saregano
 		religion = catholic
 	}
 }

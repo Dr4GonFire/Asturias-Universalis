@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = llanisco
+primary_culture = porruano
 religion = catholic
 technology_group = western
 capital = 36 #Llanes
@@ -13,7 +13,7 @@ fixed_capital = 36 #Llanes
 		adm = 5
 		dip = 2
 		mil = 3
-		culture = llanisco
+		culture = porruano
 		religion = catholic
 	}
 }

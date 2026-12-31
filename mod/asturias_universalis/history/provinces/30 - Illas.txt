@@ -3,7 +3,7 @@
 owner = ILA
 controller = ILA
 add_core = ILA
-culture = illense
+culture = illano
 religion = catholic
 hre = no
 base_tax = 3
@@ -13,6 +13,5 @@ trade_goods = cheese
 capital = "Illas"
 is_city = yes
 discovered_by = western
-discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman

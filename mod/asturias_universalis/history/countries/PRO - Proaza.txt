@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = proaces
+primary_culture = proacense
 religion = catholic
 technology_group = western
 capital = 52 #Proaza
@@ -13,7 +13,7 @@ fixed_capital = 52 #Proaza
 		adm = 2
 		dip = 4
 		mil = 2
-		culture = proaces
+		culture = proacense
 		religion = catholic
 	}
 }

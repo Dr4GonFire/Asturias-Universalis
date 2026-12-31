@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = pravianes
+primary_culture = praviano
 religion = catholic
 technology_group = western
 capital = 51 #Pravia
@@ -13,7 +13,7 @@ fixed_capital = 51 #Pravia
 		adm = 2
 		dip = 3
 		mil = 5
-		culture = pravianes
+		culture = praviano
 		religion = catholic
 	}
 }

@@ -1,25 +1,30 @@
 """Hand-curated per-concejo data: demonyms (culture names), 2026 mayors, comarca grouping (trade nodes), name helpers."""
 import re, unicodedata
 
-# demonym used as culture name (display) -- from memory/common usage; several are best guesses, see ROADMAP/notes
+# demonym used as culture name (display) -- Wikilengua, Topónimos de España/Asturias
 DEMONYM = {
- "Allande": "Allandés", "Aller": "Allerano", "Amieva": "Amievano", "Avilés": "Avilesino", "Belmonte de Miranda": "Belmontino",
- "Bimenes": "Bimenense", "Boal": "Boalés", "Cabrales": "Cabraliego", "Cabranes": "Cabranés", "Candamo": "Candamín",
- "Cangas del Narcea": "Cangués del Narcea", "Cangas de Onís": "Cangués de Onís", "Caravia": "Caraviego", "Carreño": "Carreñense",
- "Caso": "Casín", "Castrillón": "Castrillonense", "Castropol": "Castropolense", "Coaña": "Coañés", "Colunga": "Colunguense",
- "Corvera de Asturias": "Corverano", "Cudillero": "Cudillerense", "Degaña": "Degañés", "El Franco": "Francotano", "Gijón": "Gijonés",
+ "Allande": "Allandés", "Aller": "Allerano", "Amieva": "Amievense", "Avilés": "Avilesino", "Belmonte de Miranda": "Belmontino",
+ "Bimenes": "Yerbato", "Boal": "Boalés", "Cabrales": "Cabraliego", "Cabranes": "Cabranés", "Candamo": "Candamino",
+ "Cangas del Narcea": "Cangués", "Cangas de Onís": "Cangués", "Caravia": "Caraviense", "Carreño": "Carreñero",
+ "Caso": "Casín", "Castrillón": "Castrillonense", "Castropol": "Castropolense", "Coaña": "Coañés", "Colunga": "Colungués",
+ "Corvera de Asturias": "Corverano", "Cudillero": "Cudillerense", "Degaña": "Degañés", "El Franco": "Franquino", "Gijón": "Gijonés",
  "Gozón": "Gozoniego", "Grado": "Gradense", "Grandas de Salime": "Grandalés", "Ibias": "Ibiense", "Illano": "Illanés",
- "Illas": "Illense", "Langreo": "Langreano", "Laviana": "Lavianés", "Lena": "Lenense", "Valdés": "Valdesano", "Llanera": "Llanerense",
- "Llanes": "Llanisco", "Mieres": "Mierense", "Morcín": "Morciniego", "Muros de Nalón": "Murense", "Nava": "Navense",
- "Navia": "Naviego", "Noreña": "Noreñense", "Onís": "Onisense", "Oviedo": "Ovetense", "Parres": "Parresano",
- "Peñamellera Alta": "Peñamellerano Alto", "Peñamellera Baja": "Peñamellerano Bajo", "Pesoz": "Pesozano", "Piloña": "Piloñés",
- "Ponga": "Pongueto", "Pravia": "Pravianés", "Proaza": "Proacés", "Quirós": "Quirosano", "Las Regueras": "Reguerano",
- "Ribadedeva": "Ribadedevano", "Ribadesella": "Riosellano", "Ribera de Arriba": "Riberano", "Riosa": "Riosano", "Salas": "Salense",
- "San Martín del Rey Aurelio": "Maureliano", "San Martín de Oscos": "Oscense de San Martín", "Santa Eulalia de Oscos": "Oscense de Santa Eulalia",
- "San Tirso de Abres": "Abrense", "Santo Adriano": "Adrianense", "Sariego": "Sariegano", "Siero": "Sierense", "Sobrescobio": "Sobrescobiense",
- "Somiedo": "Somedano", "Soto del Barco": "Sotobarquense", "Tapia de Casariego": "Tapiego", "Taramundi": "Taramundés", "Teverga": "Tevergano",
- "Tineo": "Tinetense", "Vegadeo": "Vegadense", "Villanueva de Oscos": "Oscense de Villanueva", "Villaviciosa": "Maliayo",
- "Villayón": "Villayonés", "Yernes y Tameza": "Tamezano",
+ "Illas": "Illano", "Langreo": "Langreano", "Laviana": "Lavianés", "Lena": "Lenense", "Valdés": "Valdesano", "Llanera": "Llanerense",
+ "Llanes": "Porruano", "Mieres": "Mierense", "Morcín": "Morciniego", "Muros de Nalón": "Murense", "Nava": "Naveto",
+ "Navia": "Naviego", "Noreña": "Noreñense", "Onís": "Onisense", "Oviedo": "Ovetense", "Parres": "Parragueso",
+ "Peñamellera Alta": "Peñamellero", "Peñamellera Baja": "Peñamellero", "Pesoz": "Pesocense", "Piloña": "Piloñés",
+ "Ponga": "Pongueto", "Pravia": "Praviano", "Proaza": "Proacense", "Quirós": "Quirosano", "Las Regueras": "Reguerano",
+ "Ribadedeva": "Riodevano", "Ribadesella": "Riosellano", "Ribera de Arriba": "Riberano", "Riosa": "Riosano", "Salas": "Salense",
+ "San Martín del Rey Aurelio": "Aureliano", "San Martín de Oscos": "Sanmartiego", "Santa Eulalia de Oscos": "Santalleno",
+ "San Tirso de Abres": "Santirsiago", "Santo Adriano": "Santadrín", "Sariego": "Saregano", "Siero": "Sierense", "Sobrescobio": "Coyano",
+ "Somiedo": "Somedano", "Soto del Barco": "Sotriano", "Tapia de Casariego": "Tapiego", "Taramundi": "Taramundés", "Teverga": "Tevergano",
+ "Tineo": "Tinetense", "Vegadeo": "Vegadense", "Villanueva de Oscos": "Villanovés", "Villaviciosa": "Villaviciosano",
+ "Villayón": "Villayonense", "Yernes y Tameza": "Tamezano",
+}
+
+# Eonavian culture group: eastern tech group, seen only by eastern
+EONAVIAN = {
+ "Allande", "Boal", "Castropol", "Coaña", "El Franco", "Grandas de Salime", "Ibias", "Illano", "Navia", "Pesoz", "San Martín de Oscos", "San Tirso de Abres", "Santa Eulalia de Oscos", "Tapia de Casariego", "Taramundi", "Vegadeo", "Villanueva de Oscos", "Villayón",
 }
 
 # mayors in office (elected 28 May 2023). Source: COPE municipal map June 2023 + spot checks (Llanes, Ibias, Lena, Ribadesella)

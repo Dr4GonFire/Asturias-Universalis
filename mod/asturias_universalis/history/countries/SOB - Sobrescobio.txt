@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = sobrescobiense
+primary_culture = coyano
 religion = catholic
 technology_group = western
 capital = 67 #Sobrescobio
@@ -13,7 +13,7 @@ fixed_capital = 67 #Sobrescobio
 		adm = 2
 		dip = 4
 		mil = 2
-		culture = sobrescobiense
+		culture = coyano
 		religion = catholic
 	}
 }

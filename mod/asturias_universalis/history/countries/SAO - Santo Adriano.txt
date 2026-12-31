@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = adrianense
+primary_culture = santadrin
 religion = catholic
 technology_group = western
 capital = 64 #Santo Adriano
@@ -13,7 +13,7 @@ fixed_capital = 64 #Santo Adriano
 		adm = 3
 		dip = 5
 		mil = 5
-		culture = adrianense
+		culture = santadrin
 		religion = catholic
 		female = yes
 	}

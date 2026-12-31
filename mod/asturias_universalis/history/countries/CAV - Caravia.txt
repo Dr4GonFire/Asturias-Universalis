@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = caraviego
+primary_culture = caraviense
 religion = catholic
 technology_group = western
 capital = 13 #Caravia
@@ -13,7 +13,7 @@ fixed_capital = 13 #Caravia
 		adm = 3
 		dip = 2
 		mil = 4
-		culture = caraviego
+		culture = caraviense
 		religion = catholic
 		female = yes
 	}

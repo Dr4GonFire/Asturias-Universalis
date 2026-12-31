@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = sotobarquense
+primary_culture = sotriano
 religion = catholic
 technology_group = western
 capital = 69 #Soto del Barco
@@ -13,7 +13,7 @@ fixed_capital = 69 #Soto del Barco
 		adm = 2
 		dip = 2
 		mil = 3
-		culture = sotobarquense
+		culture = sotriano
 		religion = catholic
 	}
 }

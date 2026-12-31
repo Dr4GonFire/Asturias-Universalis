@@ -3,7 +3,7 @@
 owner = COL
 controller = COL
 add_core = COL
-culture = colunguense
+culture = colungues
 religion = catholic
 hre = no
 base_tax = 3
@@ -13,6 +13,5 @@ trade_goods = fabes
 capital = "Colunga"
 is_city = yes
 discovered_by = western
-discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman

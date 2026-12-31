@@ -28,7 +28,7 @@ tags = dict(re.findall(r'^([A-Z]{3}) = "countries/([^"]+)"', rd(R / "common/coun
 chk(len(tags) == 83, f"{len(tags)} tags")
 hist = {f.name.split(" - ")[0]: f for f in (R / "history/countries").glob("*.txt")}
 cult_txt = rd(R / "common/cultures/00_cultures.txt"); cultures = set(re.findall(r"^\t(\w+) = \{\n\t\tprimary", cult_txt, re.M))
-chk(len(cultures) == 78, f"{len(cultures)} cultures")
+chk(len(cultures) == 76, f"{len(cultures)} cultures")
 loc = (R / "localisation/replace/asturias_universalis_l_english.yml").read_text(encoding="utf-8")
 keys = re.findall(r"^ ([A-Za-z0-9_.-]+):\d", loc, re.M); low = [k.lower() for k in keys]
 chk(len(low) == len(set(low)), "duplicate/case-colliding localisation keys: " + str({k for k in low if low.count(k) > 1}))
