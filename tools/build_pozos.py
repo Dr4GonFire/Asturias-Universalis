@@ -16,7 +16,6 @@ PROVINCE = {"Langreo": 31, "San Martín del Rey Aurelio": 60, "Laviana": 32, "Mi
             "Siero": 66, "Oviedo": 44, "Riosa": 58, "Teverga": 72, "Llanera": 35, "Gijón": 24,
             "Castrillón": 16, "Cabranes": 9}
 COST = 1000             # ducats to restore any pozo
-COAL = {31, 37, 60}     # provinces that produce coal get more goods, the others production efficiency
 NOTES = {  # CSV note -> (English, Spanish); internal "check this" remarks are left out
     "Closed 2012; also El Cabritu": ("Also known as El Cabritu. Closed in 2012.", "También llamado El Cabritu. Cerrado en 2012."),
     "One of two headframes left": ("One of its two headframes still stands.", "Conserva uno de sus dos castilletes."),
@@ -64,11 +63,9 @@ def slug(name):
     plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
     return "pozo_" + re.sub(r"[^a-z0-9]+", "_", plain).strip("_")
 
-def bonus(depth, province):
+def bonus(depth):
     tier = 2 if depth and int(depth) >= 500 else 1 if depth and int(depth) >= 300 else 0
-    if province in COAL:
-        return "trade_goods_size = %s" % ("0.2", "0.3", "0.4")[tier]
-    return "local_production_efficiency = %s" % ("0.05", "0.075", "0.1")[tier]
+    return "trade_goods_size = %s" % ("0.2", "0.3", "0.4")[tier]
 
 def build_text():
     rows = list(csv.DictReader((ROOT / "data/raw/pozos_asturias.csv").open(encoding="utf-8-sig")))
@@ -83,7 +80,7 @@ def build_text():
                    f"\tpotential = {{ province_id = {province} }}",
                    "\ttrigger = {", "\t\tcustom_trigger_tooltip = {", f"\t\t\ttooltip = {key}_restored_tt",
                    f"\t\t\thas_province_flag = {key}_restored", "\t\t}", "\t}",
-                   f"\t{bonus(r['Depth (m)'], province)}", f'\tpicture = "{PICTURE}"', "}", ""]
+                   f"\t{bonus(r['Depth (m)'])}", f'\tpicture = "{PICTURE}"', "}", ""]
         for i, (lang, levels, depth) in enumerate((("english", "levels", "deep"), ("spanish", "plantas", "de profundidad"))):
             facts = []
             if r["Depth (m)"]: facts.append(f"{r['Depth (m)']} m {depth}")

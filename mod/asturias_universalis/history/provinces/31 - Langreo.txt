@@ -9,7 +9,10 @@ hre = no
 base_tax = 11
 base_production = 11
 base_manpower = 11
-trade_goods = coal
+trade_goods = steel
+latent_trade_goods = {
+	coal
+}
 capital = "Langreo"
 is_city = yes
 discovered_by = western

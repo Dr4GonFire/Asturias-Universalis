@@ -9,7 +9,10 @@ hre = no
 base_tax = 7
 base_production = 7
 base_manpower = 7
-trade_goods = coal
+trade_goods = vaques
+latent_trade_goods = {
+	coal
+}
 capital = "San Martín del Rey Aurelio"
 is_city = yes
 discovered_by = western

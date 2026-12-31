@@ -17,16 +17,15 @@ GOODS = {
     "sidra": "Villaviciosa; Nava; Bimenes; Cabranes; Sariego; Piloña",
     "fish": "Ribadesella; Llanes; Gozón; Carreño; Cudillero; Valdés; Tapia de Casariego; "
             "Caravia; Ribadedeva; Castrillón; Muros del Nalón; Soto del Barco; Pravia; El Franco",
-    "coal": "San Martín del Rey Aurelio; Mieres; Langreo",
     "ternera": "Sobrescobio; Aller; Lena; Quirós; Teverga",
     "orizios": "Castropol",
     "manteca": "Navia",
-    "steel": "Avilés; Gijón",
+    "steel": "Avilés; Gijón; Langreo",
     "gold": "Belmonte de Miranda",
     "wine": "Cangas del Narcea; Ibias; Pesoz",
     "iron": "Taramundi; Santa Eulalia de Oscos; Villanueva de Oscos; San Martín de Oscos",
     # estimates
-    "vaques": "Somiedo; Salas; Parres; Proaza; Santo Adriano; Yernes y Tameza; Laviana",
+    "vaques": "Somiedo; Salas; Parres; Proaza; Santo Adriano; Yernes y Tameza; Laviana; San Martín del Rey Aurelio",
     "gochu": "Allande; Noreña; Siero; Villayón",
     "grain": "Grado; Llanera; Las Regueras; Candamo; Corvera de Asturias; Ribera de Arriba; "
              "Coaña; Grandas de Salime; Vegadeo",
@@ -34,6 +33,7 @@ GOODS = {
     "naval_supplies": "Degaña; San Tirso de Abres",
     "copper": "Riosa",
     "cloth": "Oviedo",
+    "glass": "Mieres",
 }
 
 # new goods: (base price, RGB colour, Spanish name, English name)

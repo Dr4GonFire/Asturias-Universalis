@@ -225,7 +225,7 @@ pozo_carrio = {	# Laviana (province 32)
 			has_province_flag = pozo_carrio_restored
 		}
 	}
-	local_production_efficiency = 0.1
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -405,7 +405,7 @@ pozo_santiago = {	# Aller (province 2)
 			has_province_flag = pozo_santiago_restored
 		}
 	}
-	local_production_efficiency = 0.1
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -417,7 +417,7 @@ pozo_san_antonio = {	# Aller (province 2)
 			has_province_flag = pozo_san_antonio_restored
 		}
 	}
-	local_production_efficiency = 0.1
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -429,7 +429,7 @@ pozo_san_jorge = {	# Aller (province 2)
 			has_province_flag = pozo_san_jorge_restored
 		}
 	}
-	local_production_efficiency = 0.05
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -441,7 +441,7 @@ pozo_san_fernando = {	# Aller (province 2)
 			has_province_flag = pozo_san_fernando_restored
 		}
 	}
-	local_production_efficiency = 0.05
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -453,7 +453,7 @@ pozo_pumarabule_1 = {	# Siero (province 66)
 			has_province_flag = pozo_pumarabule_1_restored
 		}
 	}
-	local_production_efficiency = 0.05
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -465,7 +465,7 @@ pozo_pumarabule_2 = {	# Siero (province 66)
 			has_province_flag = pozo_pumarabule_2_restored
 		}
 	}
-	local_production_efficiency = 0.1
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -477,7 +477,7 @@ pozo_mosquitera_i = {	# Siero (province 66)
 			has_province_flag = pozo_mosquitera_i_restored
 		}
 	}
-	local_production_efficiency = 0.1
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -489,7 +489,7 @@ pozo_lieres_1 = {	# Siero (province 66)
 			has_province_flag = pozo_lieres_1_restored
 		}
 	}
-	local_production_efficiency = 0.1
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -501,7 +501,7 @@ pozo_lieres_2 = {	# Siero (province 66)
 			has_province_flag = pozo_lieres_2_restored
 		}
 	}
-	local_production_efficiency = 0.1
+	trade_goods_size = 0.4
 	picture = "pozo_candin"
 }
 
@@ -513,7 +513,7 @@ pozo_aramil = {	# Siero (province 66)
 			has_province_flag = pozo_aramil_restored
 		}
 	}
-	local_production_efficiency = 0.05
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -525,7 +525,7 @@ pozo_olloniego = {	# Oviedo (province 44)
 			has_province_flag = pozo_olloniego_restored
 		}
 	}
-	local_production_efficiency = 0.075
+	trade_goods_size = 0.3
 	picture = "pozo_candin"
 }
 
@@ -537,7 +537,7 @@ pozo_san_julian_de_box = {	# Oviedo (province 44)
 			has_province_flag = pozo_san_julian_de_box_restored
 		}
 	}
-	local_production_efficiency = 0.05
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -549,7 +549,7 @@ pozo_monsacro = {	# Riosa (province 58)
 			has_province_flag = pozo_monsacro_restored
 		}
 	}
-	local_production_efficiency = 0.075
+	trade_goods_size = 0.3
 	picture = "pozo_candin"
 }
 
@@ -561,7 +561,7 @@ pozo_san_jeronimo = {	# Teverga (province 72)
 			has_province_flag = pozo_san_jeronimo_restored
 		}
 	}
-	local_production_efficiency = 0.05
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -573,7 +573,7 @@ pozo_santofirme = {	# Llanera (province 35)
 			has_province_flag = pozo_santofirme_restored
 		}
 	}
-	local_production_efficiency = 0.05
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -585,7 +585,7 @@ pozo_la_camocha_2 = {	# Gijón (province 24)
 			has_province_flag = pozo_la_camocha_2_restored
 		}
 	}
-	local_production_efficiency = 0.05
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -597,7 +597,7 @@ pozo_la_camocha_3 = {	# Gijón (province 24)
 			has_province_flag = pozo_la_camocha_3_restored
 		}
 	}
-	local_production_efficiency = 0.05
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -609,7 +609,7 @@ pozo_arnao = {	# Castrillón (province 16)
 			has_province_flag = pozo_arnao_restored
 		}
 	}
-	local_production_efficiency = 0.05
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
 
@@ -621,6 +621,6 @@ pozo_vinon = {	# Cabranes (province 9)
 			has_province_flag = pozo_vinon_restored
 		}
 	}
-	local_production_efficiency = 0.05
+	trade_goods_size = 0.2
 	picture = "pozo_candin"
 }
