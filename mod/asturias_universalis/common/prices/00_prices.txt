@@ -147,9 +147,6 @@ unknown = {
 	base_price = 0
 }
 
-queso_casin = {
-	base_price = 3.5
-}
 chosco = {
 	base_price = 3.5
 }

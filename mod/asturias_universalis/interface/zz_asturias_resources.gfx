@@ -1,0 +1,23 @@
+# Vanilla sprites from provinceview.gfx, redefined with the extra trade good frames.
+# 32 vanilla + 11 Asturian = 43. The zz_ prefix makes this definition win over vanilla.
+spriteTypes = {
+	spriteType = {
+		name = "GFX_resource_icon"
+		texturefile = "gfx//interface//resources.dds"
+		noOfFrames = 43
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_resource_icon_small"
+		texturefile = "gfx//interface//resources_small.dds"
+		noOfFrames = 43
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_resource_icon_transparent"
+		texturefile = "gfx//interface//resources.dds"
+		noOfFrames = 43
+		loadType = "INGAME"
+		allwaystransparent = yes
+	}
+}
