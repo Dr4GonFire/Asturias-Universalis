@@ -1,0 +1,22 @@
+#944 - Collera
+
+owner = RIA
+controller = RIA
+add_core = RIA
+culture = riosellano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = fish
+capital = "Collera"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = R66
+	controller = R66
+	add_core = R66
+	remove_core = RIA
+}

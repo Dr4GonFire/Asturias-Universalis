@@ -1,0 +1,22 @@
+#623 - Vega
+
+owner = GIJ
+controller = GIJ
+add_core = GIJ
+culture = gijones
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Vega"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = J45
+	controller = J45
+	add_core = J45
+	remove_core = GIJ
+}

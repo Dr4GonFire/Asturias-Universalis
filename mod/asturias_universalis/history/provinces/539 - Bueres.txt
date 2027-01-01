@@ -1,0 +1,24 @@
+#539 - Bueres
+
+owner = CSO
+controller = CSO
+add_core = CSO
+culture = casin
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = cheese
+capital = "Bueres"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = H61
+	controller = H61
+	add_core = H61
+	remove_core = CSO
+}

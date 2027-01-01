@@ -1,0 +1,24 @@
+#957 - Santiago de la Barca
+
+owner = SAL
+controller = SAL
+add_core = SAL
+culture = salense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = vaques
+capital = "Santiago de la Barca"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = R79
+	controller = R79
+	add_core = R79
+	remove_core = SAL
+}

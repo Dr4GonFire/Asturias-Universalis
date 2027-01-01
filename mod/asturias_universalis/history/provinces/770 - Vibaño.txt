@@ -1,0 +1,24 @@
+#770 - Vibaño
+
+owner = LLN
+controller = LLN
+add_core = LLN
+culture = porruano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Vibaño"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = P92
+	controller = P92
+	add_core = P92
+	remove_core = LLN
+}

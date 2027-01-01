@@ -1,0 +1,22 @@
+#665 - Negueira
+
+owner = GRN
+controller = GRN
+add_core = GRN
+culture = grandales
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = grain
+capital = "Negueira"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = J87
+	controller = J87
+	add_core = J87
+	remove_core = GRN
+}

@@ -1,0 +1,22 @@
+#592 - Piñera
+
+owner = CUD
+controller = CUD
+add_core = CUD
+culture = cudillerense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = fish
+capital = "Piñera"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = J14
+	controller = J14
+	add_core = J14
+	remove_core = CUD
+}

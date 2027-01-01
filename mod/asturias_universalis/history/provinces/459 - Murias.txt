@@ -1,0 +1,24 @@
+#459 - Murias
+
+owner = CDM
+controller = CDM
+add_core = CDM
+culture = candamino
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = grain
+capital = "Murias"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = G81
+	controller = G81
+	add_core = G81
+	remove_core = CDM
+}

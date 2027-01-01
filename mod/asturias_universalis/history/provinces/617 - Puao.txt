@@ -1,0 +1,22 @@
+#617 - Puao
+
+owner = GIJ
+controller = GIJ
+add_core = GIJ
+culture = gijones
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Puao"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = J39
+	controller = J39
+	add_core = J39
+	remove_core = GIJ
+}

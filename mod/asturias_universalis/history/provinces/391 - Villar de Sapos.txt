@@ -1,0 +1,22 @@
+#391 - Villar de Sapos
+
+owner = ALL
+controller = ALL
+add_core = ALL
+culture = allandes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gochu
+capital = "Villar de Sapos"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = G13
+	controller = G13
+	add_core = G13
+	remove_core = ALL
+}

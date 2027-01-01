@@ -1,0 +1,22 @@
+#559 - Piñeira
+
+owner = CAO
+controller = CAO
+add_core = CAO
+culture = castropolense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = orizios
+capital = "Piñeira"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = H81
+	controller = H81
+	add_core = H81
+	remove_core = CAO
+}

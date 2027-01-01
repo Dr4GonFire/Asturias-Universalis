@@ -1,0 +1,23 @@
+#941 - Noriega
+
+owner = RIB
+controller = RIB
+add_core = RIB
+add_core = CAS
+culture = castillian
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Noriega"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = R63
+	controller = R63
+	add_core = R63
+	remove_core = RIB
+}

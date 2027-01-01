@@ -1,0 +1,22 @@
+#555 - Balmonte
+
+owner = CAO
+controller = CAO
+add_core = CAO
+culture = castropolense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Balmonte"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = H77
+	controller = H77
+	add_core = H77
+	remove_core = CAO
+}

@@ -1,0 +1,22 @@
+#671 - Os Coutos
+
+owner = IBI
+controller = IBI
+add_core = IBI
+culture = ibiense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = wine
+capital = "Os Coutos"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = J93
+	controller = J93
+	add_core = J93
+	remove_core = IBI
+}

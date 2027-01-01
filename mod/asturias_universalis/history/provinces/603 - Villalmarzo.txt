@@ -1,0 +1,22 @@
+#603 - Villalmarzo
+
+owner = ELF
+controller = ELF
+add_core = ELF
+culture = franquino
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Villalmarzo"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = J25
+	controller = J25
+	add_core = J25
+	remove_core = ELF
+}

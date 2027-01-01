@@ -1,0 +1,25 @@
+#394 - Beyo
+
+owner = ALE
+controller = ALE
+add_core = ALE
+culture = allerano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = ternera
+latent_trade_goods = {
+	coal
+}
+capital = "Beyo"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = G16
+	controller = G16
+	add_core = G16
+	remove_core = ALE
+}

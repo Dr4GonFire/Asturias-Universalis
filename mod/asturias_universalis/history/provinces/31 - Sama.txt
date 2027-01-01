@@ -1,0 +1,34 @@
+#31 - Sama
+
+owner = LAN
+controller = LAN
+add_core = LAN
+culture = langreano
+religion = catholic
+hre = no
+base_tax = 6
+base_production = 6
+base_manpower = 6
+trade_goods = steel
+latent_trade_goods = {
+	coal
+}
+capital = "Sama"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+center_of_trade = 1
+
+
+
+
+add_province_triggered_modifier = pozo_candin_i_santa_eulalia
+add_province_triggered_modifier = pozo_candin_ii_llascares
+add_province_triggered_modifier = pozo_fondon
+add_province_triggered_modifier = pozo_maria_luisa
+add_province_triggered_modifier = pozo_samuno
+add_province_triggered_modifier = pozo_san_luis
+add_province_triggered_modifier = pozo_modesta
+add_province_triggered_modifier = pozo_mosquitera_ii_terreron
+add_province_triggered_modifier = pozo_la_moral

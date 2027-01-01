@@ -1,0 +1,24 @@
+#1027 - Éndriga
+
+owner = SOM
+controller = SOM
+add_core = SOM
+culture = somedano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = vaques
+capital = "Éndriga"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = S49
+	controller = S49
+	add_core = S49
+	remove_core = SOM
+}

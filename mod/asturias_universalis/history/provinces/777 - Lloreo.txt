@@ -1,0 +1,25 @@
+#777 - Lloreo
+
+owner = MIE
+controller = MIE
+add_core = MIE
+culture = mierense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = glass
+latent_trade_goods = {
+	coal
+}
+capital = "Lloreo"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = P99
+	controller = P99
+	add_core = P99
+	remove_core = MIE
+}

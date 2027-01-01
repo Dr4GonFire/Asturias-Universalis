@@ -1,0 +1,24 @@
+#755 - Cue
+
+owner = LLN
+controller = LLN
+add_core = LLN
+culture = porruano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = fish
+capital = "Cue"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = P77
+	controller = P77
+	add_core = P77
+	remove_core = LLN
+}

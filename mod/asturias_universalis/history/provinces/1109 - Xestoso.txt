@@ -1,0 +1,22 @@
+#1109 - Xestoso
+
+owner = VIL
+controller = VIL
+add_core = VIL
+culture = villanoves
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = iron
+capital = "Xestoso"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = U31
+	controller = U31
+	add_core = U31
+	remove_core = VIL
+}

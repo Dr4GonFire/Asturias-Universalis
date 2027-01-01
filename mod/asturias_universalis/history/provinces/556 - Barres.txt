@@ -1,0 +1,22 @@
+#556 - Barres
+
+owner = CAO
+controller = CAO
+add_core = CAO
+culture = castropolense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = orizios
+capital = "Barres"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = H78
+	controller = H78
+	add_core = H78
+	remove_core = CAO
+}

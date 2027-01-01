@@ -1,0 +1,22 @@
+#622 - San Andrés de los Tacones
+
+owner = GIJ
+controller = GIJ
+add_core = GIJ
+culture = gijones
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "San Andrés de los Tacones"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = J44
+	controller = J44
+	add_core = J44
+	remove_core = GIJ
+}

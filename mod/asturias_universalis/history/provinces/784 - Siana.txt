@@ -1,0 +1,25 @@
+#784 - Siana
+
+owner = MIE
+controller = MIE
+add_core = MIE
+culture = mierense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = glass
+latent_trade_goods = {
+	coal
+}
+capital = "Siana"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = Q06
+	controller = Q06
+	add_core = Q06
+	remove_core = MIE
+}

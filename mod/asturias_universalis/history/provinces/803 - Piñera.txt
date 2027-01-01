@@ -1,0 +1,22 @@
+#803 - Piñera
+
+owner = NAI
+controller = NAI
+add_core = NAI
+culture = naviego
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = manteca
+capital = "Piñera"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = Q25
+	controller = Q25
+	add_core = Q25
+	remove_core = NAI
+}

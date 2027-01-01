@@ -1,0 +1,24 @@
+#997 - Santiago Arenas
+
+owner = SIE
+controller = SIE
+add_core = SIE
+culture = sierense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gochu
+capital = "Santiago Arenas"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = S19
+	controller = S19
+	add_core = S19
+	remove_core = SIE
+}

@@ -1,0 +1,20 @@
+bookmark = {
+	name = "ASTURIAS_PARROQUIES_NAME"
+	desc = "ASTURIAS_PARROQUIES_DESC"
+	date = 1445.1.1
+
+	center = 44
+
+	country = OVI
+	country = GIJ
+	country = AVI
+	country = LAN
+	country = MIE
+	country = CAG
+	country = TIN
+	country = LLN
+
+	easy_country = OVI
+	easy_country = GIJ
+	easy_country = LAN
+}

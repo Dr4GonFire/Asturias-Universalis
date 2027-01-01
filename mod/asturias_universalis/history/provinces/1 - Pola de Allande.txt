@@ -1,0 +1,16 @@
+#1 - Pola de Allande
+
+owner = ALL
+controller = ALL
+add_core = ALL
+culture = allandes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gochu
+capital = "Pola de Allande"
+is_city = yes
+discovered_by = eastern
+

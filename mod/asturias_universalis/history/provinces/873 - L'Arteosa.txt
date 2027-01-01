@@ -1,0 +1,24 @@
+#873 - L'Arteosa
+
+owner = PIL
+controller = PIL
+add_core = PIL
+culture = pilones
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = sidra
+capital = "L'Arteosa"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = Q95
+	controller = Q95
+	add_core = Q95
+	remove_core = PIL
+}

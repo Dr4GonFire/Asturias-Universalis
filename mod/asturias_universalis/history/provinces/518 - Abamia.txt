@@ -1,0 +1,24 @@
+#518 - Abamia
+
+owner = CAA
+controller = CAA
+add_core = CAA
+culture = cangues
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = cheese
+capital = "Abamia"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = H40
+	controller = H40
+	add_core = H40
+	remove_core = CAA
+}

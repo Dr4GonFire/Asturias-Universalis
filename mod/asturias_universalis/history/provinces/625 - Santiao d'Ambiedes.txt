@@ -1,0 +1,24 @@
+#625 - Santiao d'Ambiedes
+
+owner = GOZ
+controller = GOZ
+add_core = GOZ
+culture = gozoniego
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Santiao d'Ambiedes"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = J47
+	controller = J47
+	add_core = J47
+	remove_core = GOZ
+}

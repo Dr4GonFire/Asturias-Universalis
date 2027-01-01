@@ -1,0 +1,24 @@
+#1073 - Merías
+
+owner = TIN
+controller = TIN
+add_core = TIN
+culture = tinetense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = chosco
+capital = "Merías"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = S95
+	controller = S95
+	add_core = S95
+	remove_core = TIN
+}

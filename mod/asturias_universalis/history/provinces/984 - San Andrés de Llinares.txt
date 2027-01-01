@@ -1,0 +1,27 @@
+#984 - San Andrés de Llinares
+
+owner = SAN
+controller = SAN
+add_core = SAN
+culture = aureliano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = vaques
+latent_trade_goods = {
+	coal
+}
+capital = "San Andrés de Llinares"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = S06
+	controller = S06
+	add_core = S06
+	remove_core = SAN
+}

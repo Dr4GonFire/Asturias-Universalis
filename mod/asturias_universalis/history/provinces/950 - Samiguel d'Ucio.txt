@@ -1,0 +1,22 @@
+#950 - Samiguel d'Ucio
+
+owner = RIA
+controller = RIA
+add_core = RIA
+culture = riosellano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = fish
+capital = "Samiguel d'Ucio"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = R72
+	controller = R72
+	add_core = R72
+	remove_core = RIA
+}

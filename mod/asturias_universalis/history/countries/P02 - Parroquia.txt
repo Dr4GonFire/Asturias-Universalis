@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = illanes
+religion = catholic
+technology_group = eastern
+capital = 680
+fixed_capital = 680

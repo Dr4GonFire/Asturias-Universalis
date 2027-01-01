@@ -1,0 +1,24 @@
+#634 - Verdicio
+
+owner = GOZ
+controller = GOZ
+add_core = GOZ
+culture = gozoniego
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = fish
+capital = "Verdicio"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = J56
+	controller = J56
+	add_core = J56
+	remove_core = GOZ
+}

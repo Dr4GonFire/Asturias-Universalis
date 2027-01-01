@@ -1,0 +1,22 @@
+#509 - Robléu de Teinás
+
+owner = CAG
+controller = CAG
+add_core = CAG
+culture = cangueso
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = wine
+capital = "Robléu de Teinás"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = H31
+	controller = H31
+	add_core = H31
+	remove_core = CAG
+}

@@ -1,0 +1,22 @@
+#601 - San Xuan de Prendonés
+
+owner = ELF
+controller = ELF
+add_core = ELF
+culture = franquino
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "San Xuan de Prendonés"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = J23
+	controller = J23
+	add_core = J23
+	remove_core = ELF
+}

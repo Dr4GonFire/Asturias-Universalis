@@ -1,0 +1,22 @@
+#802 - Anleo
+
+owner = NAI
+controller = NAI
+add_core = NAI
+culture = naviego
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = manteca
+capital = "Anleo"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = Q24
+	controller = Q24
+	add_core = Q24
+	remove_core = NAI
+}

@@ -1,0 +1,22 @@
+#477 - Cibea
+
+owner = CAG
+controller = CAG
+add_core = CAG
+culture = cangueso
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = wine
+capital = "Cibea"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = G99
+	controller = G99
+	add_core = G99
+	remove_core = CAG
+}

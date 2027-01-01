@@ -1,0 +1,22 @@
+#1105 - Paramios
+
+owner = VEG
+controller = VEG
+add_core = VEG
+culture = vegadense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = grain
+capital = "Paramios"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = U27
+	controller = U27
+	add_core = U27
+	remove_core = VEG
+}

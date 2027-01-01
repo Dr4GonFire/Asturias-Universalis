@@ -1,0 +1,22 @@
+#607 - Caldones
+
+owner = GIJ
+controller = GIJ
+add_core = GIJ
+culture = gijones
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Caldones"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = J29
+	controller = J29
+	add_core = J29
+	remove_core = GIJ
+}

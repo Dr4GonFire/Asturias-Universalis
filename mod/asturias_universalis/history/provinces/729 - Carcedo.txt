@@ -1,0 +1,22 @@
+#729 - Carcedo
+
+owner = VAL
+controller = VAL
+add_core = VAL
+culture = valdesano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Carcedo"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = P51
+	controller = P51
+	add_core = P51
+	remove_core = VAL
+}

@@ -1,0 +1,15 @@
+#48 - Pezós
+
+owner = PES
+controller = PES
+add_core = PES
+culture = pesocense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = wine
+capital = "Pezós"
+is_city = yes
+discovered_by = eastern

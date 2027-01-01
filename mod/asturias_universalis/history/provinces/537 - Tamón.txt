@@ -1,0 +1,24 @@
+#537 - Tamón
+
+owner = CAE
+controller = CAE
+add_core = CAE
+culture = carrenero
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Tamón"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = H59
+	controller = H59
+	add_core = H59
+	remove_core = CAE
+}

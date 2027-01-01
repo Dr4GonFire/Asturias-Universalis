@@ -112,7 +112,7 @@ prerromanico = {
 	}
 }
 santa_cristina_de_lena = {
-	start = 33
+	start = 707
 	date = 1444.01.01
 	time = { months = 0 }
 	build_cost = 0
@@ -170,7 +170,7 @@ santa_cristina_de_lena = {
 	}
 }
 santianes_de_pravia = {
-	start = 51
+	start = 913
 	date = 1444.01.01
 	time = { months = 0 }
 	build_cost = 0
@@ -228,7 +228,7 @@ santianes_de_pravia = {
 	}
 }
 valdedios = {
-	start = 76
+	start = 1138
 	date = 1444.01.01
 	time = { months = 0 }
 	build_cost = 0

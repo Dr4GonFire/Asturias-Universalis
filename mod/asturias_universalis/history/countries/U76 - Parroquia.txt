@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = villayonense
+religion = catholic
+technology_group = eastern
+capital = 1154
+fixed_capital = 1154

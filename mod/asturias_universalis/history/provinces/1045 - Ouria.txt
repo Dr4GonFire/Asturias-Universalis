@@ -1,0 +1,22 @@
+#1045 - Ouria
+
+owner = TAR
+controller = TAR
+add_core = TAR
+culture = taramundes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = iron
+capital = "Ouria"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = S67
+	controller = S67
+	add_core = S67
+	remove_core = TAR
+}

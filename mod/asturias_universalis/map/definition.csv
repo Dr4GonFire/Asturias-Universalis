@@ -1,82 +1,82 @@
 province;red;green;blue;x;x
-1;67;131;193;Allande;x
-2;134;6;130;Aller;x
-3;201;137;67;Amieva;x
-4;12;12;4;Avilï¿½s;x
-5;79;143;197;Belmonte de Miranda;x
-6;146;18;134;Bimenes;x
+1;67;131;193;Pola de Allande;x
+2;134;6;130;Cabañaquinta;x
+3;201;137;67;Mian;x
+4;12;12;4;Avilés;x
+5;79;143;197;Belmonte;x
+6;146;18;134;Santuyano;x
 7;213;149;71;Boal;x
-8;24;24;8;Cabrales;x
-9;91;155;201;Cabranes;x
-10;158;30;138;Candamo;x
+8;24;24;8;Carreña;x
+9;91;155;201;Santolaya;x
+10;158;30;138;Grullos;x
 11;225;161;75;Cangas del Narcea;x
-12;36;36;12;Cangas de Onï¿½s;x
-13;103;167;205;Caravia;x
-14;170;42;142;Carreï¿½o;x
-15;237;173;79;Caso;x
-16;48;48;16;Castrillï¿½n;x
+12;36;36;12;Cangas de Onís;x
+13;103;167;205;Caravia la Alta;x
+14;170;42;142;Candás;x
+15;237;173;79;El Campu;x
+16;48;48;16;Laspra;x
 17;115;179;209;Castropol;x
-18;182;54;146;Coaï¿½a;x
+18;182;54;146;Coaña;x
 19;249;185;83;Colunga;x
-20;60;60;20;Corvera de Asturias;x
+20;60;60;20;Cancienes;x
 21;127;191;213;Cudillero;x
-22;194;66;150;Degaï¿½a;x
-23;5;197;87;El Franco;x
-24;72;72;24;Gijï¿½n;x
-25;139;203;217;Gozï¿½n;x
-26;206;78;154;Grado;x
+22;194;66;150;Degaña;x
+23;5;197;87;A Caridá;x
+24;72;72;24;Gijón;x
+25;139;203;217;Lluanco;x
+26;206;78;154;Grau;x
 27;17;209;91;Grandas de Salime;x
-28;84;84;28;Ibias;x
+28;84;84;28;San Antolín de Ibias;x
 29;151;215;221;Illano;x
 30;218;90;158;Illas;x
-31;29;221;95;Langreo;x
-32;96;96;32;Laviana;x
-33;163;227;225;Lena;x
-34;230;102;162;Valdï¿½s;x
-35;41;233;99;Llanera;x
+31;29;221;95;Sama;x
+32;96;96;32;La Pola Llaviana;x
+33;163;227;225;La Pola;x
+34;230;102;162;Luarca;x
+35;41;233;99;Posada;x
 36;108;108;36;Llanes;x
 37;175;239;229;Mieres;x
-38;242;114;166;Morcï¿½n;x
-39;53;245;103;Muros de Nalï¿½n;x
+38;242;114;166;San Esteban;x
+39;53;245;103;Muros de Nalón;x
 40;120;120;40;Nava;x
 41;187;251;233;Navia;x
-42;254;126;170;Noreï¿½a;x
-43;65;1;107;Onï¿½s;x
+42;254;126;170;Noreña;x
+43;65;1;107;Santa Eulalia;x
 44;132;132;44;Oviedo;x
-45;199;7;237;Parres;x
-46;10;138;174;Peï¿½amellera Alta;x
-47;77;13;111;Peï¿½amellera Baja;x
-48;144;144;48;Pesoz;x
-49;211;19;241;Piloï¿½a;x
-50;22;150;178;Ponga;x
+45;199;7;237;Arriondas;x
+46;10;138;174;Alles;x
+47;77;13;111;Panes;x
+48;144;144;48;Pezós;x
+49;211;19;241;Infiesto;x
+50;22;150;178;San Juan de Beleño;x
 51;89;25;115;Pravia;x
 52;156;156;52;Proaza;x
-53;223;31;245;Quirï¿½s;x
-54;34;162;182;Las Regueras;x
-55;101;37;119;Ribadedeva;x
+53;223;31;245;Bárzana;x
+54;34;162;182;Santuyanu;x
+55;101;37;119;Colombres;x
 56;168;168;56;Ribadesella;x
-57;235;43;249;Ribera de Arriba;x
+57;235;43;249;Soto Ribera;x
 58;46;174;186;Riosa;x
 59;113;49;123;Salas;x
-60;180;180;60;San Martï¿½n del Rey Aurelio;x
-61;247;55;253;San Martï¿½n de Oscos;x
+60;180;180;60;Samartín;x
+61;247;55;253;Oscos;x
 62;58;186;190;Santa Eulalia de Oscos;x
-63;125;61;127;San Tirso de Abres;x
-64;192;192;64;Santo Adriano;x
-65;3;67;1;Sariego;x
-66;70;198;194;Siero;x
-67;137;73;131;Sobrescobio;x
-68;204;204;68;Somiedo;x
-69;15;79;5;Soto del Barco;x
+63;125;61;127;San Tiso;x
+64;192;192;64;Villanueva;x
+65;3;67;1;Santiago;x
+66;70;198;194;La Pola Siero;x
+67;137;73;131;Oviñana;x
+68;204;204;68;Pola de Somiedo;x
+69;15;79;5;Sotu;x
 70;82;210;198;Tapia de Casariego;x
 71;149;85;135;Taramundi;x
-72;216;216;72;Teverga;x
-73;27;91;9;Tineo;x
-74;94;222;202;Vegadeo;x
-75;161;97;139;Villanueva de Oscos;x
+72;216;216;72;La Plaza;x
+73;27;91;9;Tinéu;x
+74;94;222;202;A Veiga;x
+75;161;97;139;Vilanova;x
 76;228;228;76;Villaviciosa;x
-77;39;103;13;Villayï¿½n;x
-78;106;234;206;Yernes y Tameza;x
+77;39;103;13;Villayón;x
+78;106;234;206;Tameza;x
 79;173;109;143;Cantabrian Sea 1;x
 80;240;240;80;Cantabrian Sea 2;x
 81;51;115;17;Cantabrian Sea 3;x
@@ -376,3 +376,781 @@ province;red;green;blue;x;x
 375;37;229;28;Cantabrian Sea 375;x
 376;104;104;221;Cantabrian Sea 376;x
 377;171;235;158;Azabache Bay;x
+378;8;229;214;Berducedo;x
+379;100;111;156;Besullo;x
+380;196;197;1;Bustantigo;x
+381;179;115;69;Celón;x
+382;185;206;59;Lago;x
+383;152;242;27;Linares;x
+384;231;82;8;Lomes;x
+385;6;7;167;Parajas;x
+386;139;3;241;San Emiliano;x
+387;226;98;176;Santa Coloma;x
+388;56;249;109;San Martín del Valledor;x
+389;186;8;136;San Salvador del Valledor;x
+390;57;196;113;Villagrufe;x
+391;241;127;142;Villar de Sapos;x
+392;60;89;60;Villavaser;x
+393;174;57;195;Villaverde;x
+394;118;244;75;Beyo;x
+395;238;6;107;Bo;x
+396;215;235;143;Caborana;x
+397;237;165;26;Casomera;x
+398;48;162;186;Conforcos;x
+399;221;76;31;Cuergo;x
+400;191;86;230;L.lamas;x
+401;185;250;183;Morea;x
+402;129;240;248;Murias;x
+403;109;130;213;Nembra;x
+404;234;172;49;Pel.luno;x
+405;78;73;151;El Pino;x
+406;250;226;128;Piñeres;x
+407;217;241;130;Santibanes de la Fuente;x
+408;101;151;219;Serrapio;x
+409;9;123;63;Soto;x
+410;191;205;104;Vega;x
+411;107;171;45;Amieva;x
+412;94;141;226;Samartín;x
+413;180;199;173;San Román;x
+414;189;96;23;Sebarga;x
+415;113;170;131;La Madalena de Corros;x
+416;28;200;42;San Cristóbal Entreviñas;x
+417;134;216;101;San Xuan de Nieva;x
+418;95;126;188;Miranda;x
+419;8;121;12;Valliniello;x
+420;79;181;218;Augüera;x
+421;252;158;152;Almurfe;x
+422;149;101;166;Bixega;x
+423;44;44;129;Castañéu;x
+424;59;252;4;Cuevas;x
+425;198;52;139;Las Estacas;x
+426;236;221;141;Lleiguarda;x
+427;60;104;132;L.lamosu;x
+428;89;244;217;Montoubu;x
+429;148;91;118;Quintana;x
+430;233;69;169;San Bartolomé;x
+431;141;156;246;Samartín de Llodón;x
+432;187;2;99;Samartín d'Ondes;x
+433;201;220;211;Vigaña;x
+434;245;227;241;Santu Medero;x
+435;190;132;208;Suares;x
+436;34;133;200;Castrillón;x
+437;144;53;110;Doiras;x
+438;244;15;124;Lebredo;x
+439;223;94;146;La Ronda;x
+440;142;52;241;Rozadas;x
+441;130;106;125;Serandinas;x
+442;209;92;107;Las Arenas;x
+443;89;1;138;Berodia;x
+444;139;160;202;Bulnes;x
+445;157;85;118;Poo;x
+446;154;8;206;Prado;x
+447;59;163;46;Puertas;x
+448;141;150;47;Sotres;x
+449;221;24;205;Tielve;x
+450;142;205;218;Fresnéu;x
+451;210;239;66;Graméu;x
+452;9;216;242;Pandenes;x
+453;173;19;22;Torazu;x
+454;223;5;116;Viñón;x
+455;4;194;194;Aces;x
+456;72;64;69;Cueru;x
+457;29;205;160;Fenoeda;x
+458;48;89;75;Llameiru;x
+459;18;43;41;Murias;x
+460;66;136;244;Praúa;x
+461;44;169;70;San Román;x
+462;166;183;76;San Tisu;x
+463;117;180;83;El Valle;x
+464;128;122;30;Ventosa;x
+465;7;80;99;Adralés;x
+466;88;108;204;Auguera;x
+467;49;67;28;Ambres;x
+468;65;231;187;San Xulianu;x
+469;131;251;54;San Pedru d'Arbas;x
+470;248;156;111;Bergame;x
+471;210;250;6;Berguñu;x
+472;58;5;102;Bisuyu;x
+473;38;10;185;Bimeda;x
+474;246;42;115;Carbachu;x
+475;181;130;174;Carceda;x
+476;110;140;214;Castanéu;x
+477;57;251;250;Cibea;x
+478;162;205;178;Cibuyu;x
+479;133;116;58;San Pedru Culiema;x
+480;135;167;8;Courias;x
+481;102;173;148;Abanceña;x
+482;206;83;169;Santolaya;x
+483;162;110;16;San Cristóbal;x
+484;189;77;33;Fontes de Corveiru;x
+485;248;55;225;Xedré;x
+486;13;79;19;Xinestosu;x
+487;220;20;80;Xichón;x
+488;235;241;77;Xarceléi;x
+489;191;41;107;Larna;x
+490;145;65;34;L.larón;x
+491;3;144;225;Brañas;x
+492;218;10;152;L.lumés;x
+493;210;56;247;L.linares;x
+494;231;146;118;Maganes;x
+495;44;212;223;Mieldes;x
+496;223;250;200;Monesteriu d'Ermu;x
+497;181;160;131;Las Montañas;x
+498;10;97;52;Naviegu;x
+499;89;26;53;Noceda;x
+500;147;173;230;Oubachu;x
+501;111;152;50;Santa Marina;x
+502;127;27;241;Ounón;x
+503;171;100;76;Piñera;x
+504;130;128;5;Santianes;x
+505;84;157;224;Pousada de Rengos;x
+506;103;231;73;La Riela;x
+507;5;41;52;Samartín de Sierra;x
+508;220;84;208;Santiáu de Sierra;x
+509;253;145;201;Robléu de Teinás;x
+510;35;87;110;Tubongu;x
+511;55;69;173;Trones;x
+512;25;215;98;Veiga de Rengos;x
+513;239;141;89;Veigal.lagar;x
+514;235;226;215;Vil.lacibrán;x
+515;176;137;125;Vil.lalái;x
+516;197;253;137;Vil.larmental;x
+517;61;17;186;Vil.latexil;x
+518;11;22;35;Abamia;x
+519;44;43;234;Mestas de Con;x
+520;138;55;69;Samartín de Grazanes;x
+521;195;86;154;Llabra;x
+522;130;216;66;Margolles;x
+523;95;87;88;La Riera;x
+524;30;75;61;Triongu;x
+525;223;242;155;Villanueva;x
+526;200;245;184;Zardón;x
+527;228;126;35;Caravia la Baja;x
+528;149;142;198;Albandi;x
+529;27;83;11;Ambás;x
+530;105;19;98;Carrió;x
+531;222;254;202;Quimarán;x
+532;38;213;33;Llorgozana;x
+533;88;30;158;Perlora;x
+534;151;201;238;Prevera;x
+535;97;20;147;El Pieloro;x
+536;141;58;145;Priendes;x
+537;21;244;69;Tamón;x
+538;94;229;76;El Valle;x
+539;145;137;237;Bueres;x
+540;30;118;230;Caliao;x
+541;71;28;202;Coballes;x
+542;12;212;76;La Felguerina;x
+543;4;158;172;Orllé;x
+544;4;24;106;Sobrecastiellu;x
+545;30;212;227;Tañes;x
+546;203;11;49;Tarna;x
+547;62;202;253;El Tozu;x
+548;151;108;42;Bayas;x
+549;30;116;43;Santa María del Mar;x
+550;175;62;41;Santiago del Monte;x
+551;191;217;27;Naveces;x
+552;112;234;247;Pillarno;x
+553;97;207;249;Quiloño;x
+554;139;233;210;Salinas;x
+555;76;141;65;Balmonte;x
+556;183;123;81;Barres;x
+557;26;54;167;As Figueiras;x
+558;82;11;7;San Xuan;x
+559;3;202;252;Piñeira;x
+560;237;76;186;Presno;x
+561;153;82;116;Siares;x
+562;101;81;103;Tol;x
+563;17;17;234;Cartavio;x
+564;82;249;154;Folgueras;x
+565;249;117;29;Mohías;x
+566;65;56;201;Trelles;x
+567;159;200;251;Villacondide;x
+568;229;139;223;Lebredo;x
+569;177;121;170;Carrandi;x
+570;92;67;47;Gobiendes;x
+571;139;54;79;La Isla;x
+572;51;64;93;Llastres;x
+573;21;210;72;Lliberdón;x
+574;23;252;193;Llue;x
+575;115;24;167;La Llera;x
+576;148;165;87;Pernús;x
+577;241;59;100;Pivierda;x
+578;248;79;11;La Riera;x
+579;84;48;82;Sales;x
+580;203;217;149;San Xuan de la Duz;x
+581;229;236;78;Los Campos;x
+582;63;86;26;Molleda;x
+583;140;157;149;Solís;x
+584;207;153;24;Trasona;x
+585;63;57;6;Villa;x
+586;207;63;103;Las Vegas;x
+587;19;69;142;Ballota;x
+588;223;19;187;Faedo;x
+589;20;6;163;San Martín de Luiña;x
+590;3;75;193;Novellana;x
+591;203;92;127;Oviñana;x
+592;121;221;220;Piñera;x
+593;40;26;129;San Juan de Piñera;x
+594;200;204;84;Soto de Luiña;x
+595;20;131;244;Zarréu;x
+596;171;45;46;Trabáu;x
+597;199;39;253;Arancedo;x
+598;37;211;222;A Braña;x
+599;82;79;28;Llebredo;x
+600;182;132;214;Miudes;x
+601;236;155;76;San Xuan de Prendonés;x
+602;33;229;53;Valdepares;x
+603;37;140;234;Villalmarzo;x
+604;185;9;200;Valdornón;x
+605;81;211;232;Castiello Bernueces;x
+606;160;206;173;Cabueñes;x
+607;233;142;216;Caldones;x
+608;242;192;253;L'Abadía Cenero;x
+609;177;53;46;Deva;x
+610;77;111;138;Fano;x
+611;41;13;183;Fresno;x
+612;221;171;64;Granda;x
+613;65;200;17;Samartín de Güerces;x
+614;175;247;115;Llavandera;x
+615;207;111;141;Leorio;x
+616;65;139;113;La Pedrera;x
+617;218;138;117;Puao;x
+618;3;102;215;Porceyo;x
+619;87;44;67;Ruedes;x
+620;125;7;204;Santurio;x
+621;166;239;107;Serín;x
+622;250;147;5;San Andrés de los Tacones;x
+623;16;178;91;Vega;x
+624;149;36;152;Veriña;x
+625;33;36;67;Santiao d'Ambiedes;x
+626;252;213;71;Bañugues;x
+627;102;145;103;Bocines;x
+628;45;157;23;Cardo;x
+629;60;125;2;Eres;x
+630;46;136;82;Llaviana;x
+631;129;229;167;Mazaneda;x
+632;236;113;239;Santolaya;x
+633;176;164;188;Samartín de Podes;x
+634;58;62;81;Verdicio;x
+635;127;176;123;Viodo;x
+636;245;58;183;Vioño;x
+637;106;87;144;Ambás;x
+638;157;233;187;Báscones;x
+639;235;168;71;Vayu;x
+640;249;166;57;Berció;x
+641;13;236;19;Cabruñana;x
+642;196;131;166;Castañéu;x
+643;225;95;41;Cuaya;x
+644;131;197;203;El Freisnu;x
+645;227;53;80;Santa María Grau;x
+646;77;178;77;Samartín;x
+647;218;142;96;La Mata;x
+648;43;180;180;San Adrianu;x
+649;189;119;153;Peñaflor;x
+650;22;220;32;Pereda;x
+651;230;156;246;Rañeces;x
+652;132;147;97;Restiellu;x
+653;46;40;65;Rodiles;x
+654;110;56;242;Rubianu;x
+655;146;185;194;Sama;x
+656;201;14;127;Santianes de Molenes;x
+657;175;101;184;Sorribas;x
+658;164;90;99;Tolinas;x
+659;132;217;43;Vigaña;x
+660;140;187;11;Villamarín;x
+661;135;252;24;Santa María Villandás;x
+662;207;66;161;San Xuan;x
+663;26;69;189;Las Villas;x
+664;234;22;246;A Mesa;x
+665;250;36;249;Negueira;x
+666;199;158;216;Penafonte;x
+667;248;169;176;Trabada;x
+668;180;21;114;Villarpedre;x
+669;218;237;62;Vitos;x
+670;249;218;98;Cecos;x
+671;241;206;232;Os Coutos;x
+672;111;102;43;Marentes;x
+673;233;84;113;Pelliceira;x
+674;33;160;233;San Clemente;x
+675;125;246;55;Sena;x
+676;31;111;154;Seroiro;x
+677;137;105;233;Sisterna;x
+678;31;170;76;Taladrid;x
+679;72;64;97;Tormaleo;x
+680;192;144;2;Bullaso;x
+681;246;49;136;Herías;x
+682;113;149;6;Ronda;x
+683;8;161;250;Gío;x
+684;156;63;214;La Peral;x
+685;67;53;45;Villa;x
+686;73;38;139;Barros;x
+687;52;70;80;Ciañu;x
+688;150;194;65;La Felguera;x
+689;214;175;115;Lada;x
+690;203;221;208;Riañu;x
+691;219;250;44;Tuilla;x
+692;140;92;126;La Venta;x
+693;108;220;32;Carrio;x
+694;197;54;147;El Condao;x
+695;226;99;53;Entrialgo;x
+696;73;208;28;Llorío;x
+697;232;207;7;Tiraña;x
+698;31;146;192;Tolivia;x
+699;4;140;76;Villoria;x
+700;248;173;195;Cabezón;x
+701;186;250;167;Campumanes;x
+702;35;20;129;Carabanzo;x
+703;96;147;207;Casorvía;x
+704;80;112;129;Castiel.lo;x
+705;174;92;195;Columbiel.lo;x
+706;136;83;1;Congostinas;x
+707;32;114;184;Felgueras;x
+708;116;90;79;Erías;x
+709;139;103;87;Xomezana;x
+710;201;188;175;Chanos de Somerón;x
+711;147;127;29;Muñón Cimiru;x
+712;166;235;97;Payares;x
+713;98;53;143;Parana;x
+714;1;72;163;Piñera;x
+715;154;185;226;Las Puentes;x
+716;190;213;187;Samiguel del Río;x
+717;131;51;253;Sotiel.lo;x
+718;237;119;154;Teyeo;x
+719;214;133;105;Tuíza;x
+720;240;191;183;Vil.layana;x
+721;253;253;79;Zurea;x
+722;180;44;116;Muñón Fondiru;x
+723;159;172;136;Alienes;x
+724;51;93;135;Arcallana;x
+725;1;174;100;Ayones;x
+726;149;110;249;Barcia;x
+727;104;87;221;Cadavedo;x
+728;160;150;250;Canero;x
+729;188;180;230;Carcedo;x
+730;248;192;18;Castañeo;x
+731;127;253;191;La Montaña;x
+732;64;164;248;Muñás;x
+733;167;75;162;Otur;x
+734;6;105;185;Paredes;x
+735;162;40;163;Santiago;x
+736;200;240;102;Trevías;x
+737;201;70;217;Ables;x
+738;46;197;19;Arlós;x
+739;209;199;155;Bonielles;x
+740;3;90;234;Cayés;x
+741;68;205;182;Ferroñes;x
+742;106;224;176;Llugo;x
+743;140;78;39;Pruvia;x
+744;119;214;67;San Cucao;x
+745;125;44;120;Santa Cruz;x
+746;131;12;70;Villardebeyo;x
+747;131;26;191;Ardisana;x
+748;152;109;18;Barro;x
+749;91;18;169;La Borbolla;x
+750;114;6;43;Caldueño;x
+751;130;182;243;Los Callejos;x
+752;42;177;24;Carranzo;x
+753;103;163;177;Los Carriles;x
+754;71;155;78;Celorio;x
+755;54;136;54;Cue;x
+756;61;227;86;Hontoria;x
+757;69;18;20;Malatería;x
+758;179;213;234;Meré;x
+759;134;169;95;Naves;x
+760;120;131;143;Nueva;x
+761;189;13;44;Parres;x
+762;77;168;189;Pendueles;x
+763;183;209;143;Poo;x
+764;70;92;157;Porrúa;x
+765;190;60;101;Posada;x
+766;144;103;45;Pría;x
+767;124;203;67;Rales;x
+768;222;157;85;San Roque del Acebal;x
+769;184;57;67;Tresgrandas;x
+770;247;157;181;Vibaño;x
+771;63;217;170;Vidiago;x
+772;8;219;231;Andrín;x
+773;223;160;104;Purón;x
+774;82;238;111;Baíña;x
+775;239;195;64;Figareo;x
+776;202;69;49;Gal.legos;x
+777;19;161;188;Lloreo;x
+778;43;223;250;Mieres (extrarradio);x
+779;149;114;149;La Peña;x
+780;234;239;187;La Rebollá;x
+781;38;156;243;Santa Cruz;x
+782;68;118;135;Santa Rosa;x
+783;42;36;200;Santuyano;x
+784;36;229;184;Siana;x
+785;113;93;80;Turón;x
+786;193;103;62;Uxo;x
+787;30;184;53;Urbiés;x
+788;184;175;79;Cuna;x
+789;18;28;59;Argame;x
+790;102;83;127;La Foz;x
+791;238;26;245;Peñerúes;x
+792;48;12;15;La Piñera;x
+793;208;153;6;San Sebastián;x
+794;228;193;56;Santolaya;x
+795;175;9;127;San Esteban;x
+796;181;136;209;Ceceda;x
+797;186;247;228;Cuenya;x
+798;157;114;88;Priandi;x
+799;170;215;71;El Remediu;x
+800;31;157;178;Tresali;x
+801;45;25;57;Andés;x
+802;103;60;127;Anleo;x
+803;116;97;193;Piñera;x
+804;44;250;60;Polavieja;x
+805;61;210;73;Puerto de Vega;x
+806;119;141;149;Villanueva;x
+807;100;55;116;Villapedre;x
+808;184;67;85;Celles;x
+809;128;152;29;Santa Marina;x
+810;233;55;21;Güensucesu;x
+811;12;4;205;San Antoniu;x
+812;2;220;123;Tudela Agüeria;x
+813;82;228;99;Bendones;x
+814;218;149;74;Veguín;x
+815;236;51;103;Brañes;x
+816;41;226;212;Caces;x
+817;195;166;39;San Esteban;x
+818;204;234;8;Godos;x
+819;4;100;38;Llatores;x
+820;225;171;139;Samiguel;x
+821;15;145;98;Llimanes;x
+822;66;34;21;Lloriana;x
+823;119;167;216;La Manxoya;x
+824;78;232;4;Santolaya;x
+825;10;138;16;Naranco;x
+826;135;216;34;Naves;x
+827;11;239;71;San Pedru Nora;x
+828;200;31;111;Olloniego;x
+829;24;49;8;Pando;x
+830;128;164;34;Perera;x
+831;191;72;176;Santa Mariña de Piedramuelle;x
+832;210;217;50;Pintoria;x
+833;170;115;100;Les Caldes;x
+834;85;162;69;Puerto;x
+835;249;67;165;San Claudio;x
+836;163;63;63;Santianes;x
+837;16;151;240;Sograndio;x
+838;202;152;45;Trubia;x
+839;90;110;155;Udrión;x
+840;179;144;164;Villaperi;x
+841;134;249;16;Castiellu;x
+842;232;91;141;Cayarga;x
+843;106;138;52;Cofiñu;x
+844;183;226;138;Santitomás;x
+845;109;236;170;Fíos;x
+846;18;183;69;La Güera Deu;x
+847;191;157;185;Llerandi;x
+848;249;193;19;Margolles;x
+849;65;46;250;Los Montes;x
+850;25;39;16;Nevares;x
+851;236;53;219;Pendás;x
+852;110;219;12;Parres;x
+853;14;164;24;Sorribes;x
+854;234;209;132;Viabañu;x
+855;121;129;95;Villanueva;x
+856;26;253;81;Bode;x
+857;11;33;137;Cáraves;x
+858;9;114;171;Llonín;x
+859;33;230;102;Mier;x
+860;196;182;231;Oceño;x
+861;226;115;7;Rozagás;x
+862;189;135;70;Ruenes;x
+863;24;65;205;Trescares;x
+864;84;22;78;Abándames;x
+865;9;221;99;Alevia;x
+866;15;188;67;Buelles;x
+867;81;189;34;Cuñaba;x
+868;67;204;98;Merodio;x
+869;207;30;220;Tobes;x
+870;174;78;25;Siejo;x
+871;109;216;63;Narganes;x
+872;129;143;53;Anayo;x
+873;85;237;87;L'Arteosa;x
+874;131;201;101;Belonciu;x
+875;245;230;150;Borines;x
+876;124;27;34;Cerecea;x
+877;168;209;115;Coya;x
+878;135;253;144;Espinaréu;x
+879;185;217;214;Lludeña;x
+880;149;180;134;La Marea;x
+881;138;8;230;Santana de Maza;x
+882;251;213;254;Miyares;x
+883;75;191;41;Los Montes;x
+884;52;95;100;Pintueles;x
+885;134;84;25;Ques;x
+886;105;89;33;San Xuan de Berbío;x
+887;148;17;12;San Román;x
+888;77;209;205;Sellón;x
+889;167;137;81;Sebares;x
+890;107;77;82;Sorribes;x
+891;91;70;84;El Tozu;x
+892;192;192;134;Valle;x
+893;129;3;135;Villamayor;x
+894;32;39;82;Vallobal;x
+895;235;187;84;Abiegos;x
+896;201;84;147;Carangas;x
+897;18;116;251;Casielles;x
+898;72;123;117;Cazo;x
+899;234;94;238;San Ignacio;x
+900;190;249;98;Sobrefoz;x
+901;209;228;237;Taranes;x
+902;21;237;149;Viego;x
+903;206;15;35;Arango;x
+904;13;135;126;Cordovero;x
+905;148;219;65;Corias;x
+906;201;63;180;Escoredo;x
+907;147;192;87;Folgueras;x
+908;93;254;242;Inclán;x
+909;205;165;95;Somado;x
+910;104;79;119;Pronga;x
+911;154;251;88;Quinzanas;x
+912;137;130;43;Sandamías;x
+913;8;38;65;Santianes;x
+914;176;57;145;Selgas;x
+915;35;233;29;Villafría;x
+916;48;197;106;Villavaler;x
+917;241;187;159;Banduxu;x
+918;13;208;26;Caranga;x
+919;251;140;175;Llinares;x
+920;69;183;28;Proacina;x
+921;53;67;18;Sograndiu;x
+922;162;147;135;Trespena;x
+923;165;21;219;Samartín;x
+924;19;204;218;Las Agüeras;x
+925;56;165;215;Arroxo;x
+926;45;131;221;Bermiego;x
+927;111;6;152;Casares;x
+928;95;231;217;Cinfuegos;x
+929;125;182;207;L.lindes;x
+930;73;57;229;Chanuces;x
+931;52;154;127;Muriel.los;x
+932;222;231;229;Nimbra;x
+933;61;109;116;Pedroveya;x
+934;173;94;140;Ricao;x
+935;234;242;49;Salceo;x
+936;205;124;186;Biedes;x
+937;19;209;216;Sotu;x
+938;250;66;105;Tresmonte;x
+939;52;3;192;Valdunu;x
+940;137;198;98;L'Escampleru;x
+941;132;225;125;Noriega;x
+942;20;104;158;San Juan;x
+943;226;131;204;Berbes;x
+944;149;150;109;Collera;x
+945;11;91;218;Xuncu;x
+946;253;118;2;San Esteban;x
+947;49;246;77;Llinares;x
+948;179;177;165;Moru;x
+949;2;139;31;Santianes del Agua;x
+950;211;78;132;Samiguel d'Ucio;x
+951;228;192;81;Ferreros;x
+952;249;199;140;Palombar;x
+953;166;147;142;Perera;x
+954;73;135;106;Teyego;x
+955;139;241;210;Alava;x
+956;238;245;133;Ardesaldo;x
+957;105;155;162;Santiago de la Barca;x
+958;149;79;116;Bodenaya;x
+959;78;34;130;Camuño;x
+960;114;151;36;Cermoño;x
+961;141;198;251;Cornellana;x
+962;250;42;65;San Antolín de las Dorigas;x
+963;163;3;109;San Esteban de las Dorigas;x
+964;189;170;145;San Justo de las Dorigas;x
+965;10;95;108;Santa Eulalia de las Dorigas;x
+966;103;73;240;La Espina;x
+967;169;230;193;Godán;x
+968;172;5;231;Idarga;x
+969;24;237;24;Láneo;x
+970;217;2;99;Lavio;x
+971;69;119;70;Linares;x
+972;204;201;96;Mallecina;x
+973;163;192;219;Malleza;x
+974;124;197;87;Millara;x
+975;100;117;206;Priero;x
+976;30;124;91;San Vicente;x
+977;38;107;38;Santullano;x
+978;5;45;209;Soto de los Infantes;x
+979;67;95;220;Viescas;x
+980;33;151;202;Villamar;x
+981;74;244;106;Villazón;x
+982;67;241;132;Blimea;x
+983;74;190;108;Cocañín;x
+984;177;71;111;San Andrés de Llinares;x
+985;86;199;234;Santa Bárbara;x
+986;125;56;184;Illano;x
+987;213;126;244;Labiarón;x
+988;249;103;184;Pesoz;x
+989;109;24;17;Castañeo'l Monte;x
+990;34;53;248;Llavares;x
+991;39;59;187;Tuñón;x
+992;7;27;65;Narzana;x
+993;40;123;199;San Román;x
+994;244;26;103;Anes;x
+995;167;186;48;Aramil;x
+996;214;1;23;El Cuto;x
+997;110;157;245;Santiago Arenas;x
+998;14;141;56;Argüelles;x
+999;137;109;89;Samiguel;x
+1000;13;243;167;Bobes;x
+1001;249;238;27;La Carrera;x
+1002;189;142;174;Celles;x
+1003;108;214;172;La Collá;x
+1004;190;31;68;Collao;x
+1005;176;72;46;Santa Marina;x
+1006;123;207;204;Feleches;x
+1007;181;220;13;Granda;x
+1008;202;55;174;Hevia;x
+1009;165;23;222;Lieres;x
+1010;100;32;172;Llimanes;x
+1011;115;76;175;Lugones;x
+1012;131;128;232;Marcenao;x
+1013;101;30;156;Muñó;x
+1014;219;123;28;La Paranza;x
+1015;39;99;158;Tiñana;x
+1016;232;180;52;Valdesoto;x
+1017;43;134;66;Samartino;x
+1018;107;191;228;Viella;x
+1019;240;254;138;Santolaya de Vixil;x
+1020;74;223;127;Santa Marta Carbayín;x
+1021;163;230;208;Trespando;x
+1022;140;234;55;Llaíñes;x
+1023;202;195;160;Soto;x
+1024;87;221;125;Aguino;x
+1025;27;3;194;Clavillas;x
+1026;254;187;169;El Coto;x
+1027;89;238;227;Éndriga;x
+1028;248;182;69;Gua;x
+1029;15;139;161;Las Morteras;x
+1030;113;77;195;Pigüeces;x
+1031;232;216;26;Pigüeña;x
+1032;59;131;71;El Puerto;x
+1033;70;181;64;La Riera;x
+1034;106;38;34;Valle de Lago;x
+1035;66;50;105;Veigas;x
+1036;144;162;154;Villar de Vildas;x
+1037;232;246;15;Corés;x
+1038;137;214;156;La Corrada;x
+1039;131;39;243;Ranón;x
+1040;106;70;72;Riberas;x
+1041;123;179;79;Campos y Salave;x
+1042;69;126;55;La Roda;x
+1043;128;95;154;Serantes;x
+1044;121;62;87;Bres;x
+1045;46;156;195;Ouria;x
+1046;47;190;226;As Veigas;x
+1047;149;178;116;Alesga;x
+1048;137;39;15;Barrio;x
+1049;130;84;136;Carrea;x
+1050;177;35;166;La Focella;x
+1051;195;208;254;Páramo;x
+1052;229;55;81;Riello;x
+1053;160;127;123;Santianes;x
+1054;85;31;33;Taja;x
+1055;228;36;179;Torce;x
+1056;66;58;23;Urria;x
+1057;163;138;213;Villamayor;x
+1058;180;13;145;Villanueva;x
+1059;45;176;30;Arganza;x
+1060;58;145;52;Campucaldera;x
+1061;129;146;169;Soutu;x
+1062;227;79;109;Bárzana;x
+1063;84;2;199;Bourres;x
+1064;6;211;79;Brañal.longa;x
+1065;211;158;57;Bustiel.lu;x
+1066;22;191;58;Caeras;x
+1067;72;175;161;Santiáu;x
+1068;253;221;88;Cezures;x
+1069;69;154;185;Col.lada;x
+1070;133;98;6;Fastias;x
+1071;32;85;89;Francos;x
+1072;36;30;65;Xinestaza;x
+1073;231;198;37;Merías;x
+1074;175;147;11;Santolaya de Miñu;x
+1075;89;20;24;Muñalén;x
+1076;186;27;77;Naraval;x
+1077;82;64;69;Navelgas;x
+1078;136;13;93;Nieres;x
+1079;8;21;36;Oubona;x
+1080;237;103;96;El Pedregal;x
+1081;240;185;164;La Preda;x
+1082;177;62;25;Santuyanu;x
+1083;174;85;71;Porciles;x
+1084;3;132;228;El Pozón;x
+1085;83;246;243;San Esteban de Rel.lamiegu;x
+1086;29;91;237;Rel.lanos;x
+1087;206;203;165;El Rodical;x
+1088;186;216;33;San Fagondu;x
+1089;156;238;223;San Fliz;x
+1090;70;104;24;San Frichosu;x
+1091;174;148;159;Samartín de Semproniana;x
+1092;186;136;122;Sangoñéu;x
+1093;145;108;138;Santolaya;x
+1094;240;101;78;Santianes;x
+1095;230;57;162;Sobráu;x
+1096;78;141;35;Sorriba;x
+1097;14;154;131;Tabláu;x
+1098;29;45;62;Troncéu;x
+1099;56;230;112;Tuña;x
+1100;71;140;6;Vil.latresmil;x
+1101;65;138;70;Zardaín;x
+1102;242;136;68;Abres;x
+1103;122;33;104;Guiar;x
+1104;182;27;191;Meredo;x
+1105;96;18;168;Paramios;x
+1106;251;140;93;Piantón;x
+1107;140;143;217;Martul;x
+1108;206;186;130;San Cristobo;x
+1109;176;149;8;Xestoso;x
+1110;159;79;115;Amandi;x
+1111;175;34;40;San Pedru Ambás;x
+1112;20;234;149;Argüeru;x
+1113;37;174;226;Arroes;x
+1114;212;56;124;Bedriñana;x
+1115;216;206;218;Breceña;x
+1116;197;86;94;El Bustiu;x
+1117;228;75;41;Camoca;x
+1118;40;218;204;Candanal;x
+1119;98;214;113;Carda;x
+1120;104;31;251;Careñes;x
+1121;154;38;70;Castiellu;x
+1122;76;171;176;Cazanes;x
+1123;205;164;155;Celada;x
+1124;244;3;138;Coru;x
+1125;244;3;236;Fuentes;x
+1126;209;165;34;Grases;x
+1127;98;192;144;Llugás;x
+1128;242;226;26;La Llera;x
+1129;118;8;200;La Madalena;x
+1130;111;154;174;Samartín del Mar;x
+1131;109;71;239;Miravalles;x
+1132;95;105;104;Niévares;x
+1133;156;119;14;Oles;x
+1134;26;121;200;Santa Eugenia;x
+1135;10;166;181;Pion;x
+1136;179;1;208;Arnín;x
+1137;11;213;29;Priesca;x
+1138;151;36;136;Pueyes;x
+1139;131;196;92;Quintes;x
+1140;142;70;201;Quintueles;x
+1141;252;146;233;Rales;x
+1142;248;168;92;Rozaes;x
+1143;206;122;210;San Justo;x
+1144;179;63;238;Seloriu;x
+1145;207;160;62;Tazones;x
+1146;28;144;244;Tornón;x
+1147;92;224;41;Valdebárcena;x
+1148;30;199;11;Samartín de Vallés;x
+1149;235;181;81;Villaverde;x
+1150;109;226;187;Arbón;x
+1151;89;65;169;Oneta;x
+1152;161;230;198;Parlero;x
+1153;235;15;158;Ponticiella;x
+1154;112;107;97;La Busmente - Herías - Muria;x
+1155;92;76;194;Yernes;x

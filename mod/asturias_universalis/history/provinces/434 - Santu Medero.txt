@@ -1,0 +1,22 @@
+#434 - Santu Medero
+
+owner = BIM
+controller = BIM
+add_core = BIM
+culture = yerbato
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = sidra
+capital = "Santu Medero"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = G56
+	controller = G56
+	add_core = G56
+	remove_core = BIM
+}

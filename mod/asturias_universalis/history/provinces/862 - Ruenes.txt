@@ -1,0 +1,25 @@
+#862 - Ruenes
+
+owner = PEN
+controller = PEN
+add_core = PEN
+add_core = CAS
+culture = castillian
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = cheese
+capital = "Ruenes"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = Q84
+	controller = Q84
+	add_core = Q84
+	remove_core = PEN
+}

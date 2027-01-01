@@ -1,0 +1,25 @@
+#781 - Santa Cruz
+
+owner = MIE
+controller = MIE
+add_core = MIE
+culture = mierense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = glass
+latent_trade_goods = {
+	coal
+}
+capital = "Santa Cruz"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = Q03
+	controller = Q03
+	add_core = Q03
+	remove_core = MIE
+}

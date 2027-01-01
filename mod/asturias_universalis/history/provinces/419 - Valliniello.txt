@@ -1,0 +1,22 @@
+#419 - Valliniello
+
+owner = AVI
+controller = AVI
+add_core = AVI
+culture = avilesino
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 4
+base_manpower = 4
+trade_goods = livestock
+capital = "Valliniello"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = G41
+	controller = G41
+	add_core = G41
+	remove_core = AVI
+}

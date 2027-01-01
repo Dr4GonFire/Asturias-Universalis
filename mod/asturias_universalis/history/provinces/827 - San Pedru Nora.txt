@@ -1,0 +1,22 @@
+#827 - San Pedru Nora
+
+owner = OVI
+controller = OVI
+add_core = OVI
+culture = ovetense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = cloth
+capital = "San Pedru Nora"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = Q49
+	controller = Q49
+	add_core = Q49
+	remove_core = OVI
+}

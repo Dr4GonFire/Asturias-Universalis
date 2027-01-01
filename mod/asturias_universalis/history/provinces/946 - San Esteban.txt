@@ -1,0 +1,22 @@
+#946 - San Esteban
+
+owner = RIA
+controller = RIA
+add_core = RIA
+culture = riosellano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = fish
+capital = "San Esteban"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = R68
+	controller = R68
+	add_core = R68
+	remove_core = RIA
+}

@@ -1,0 +1,24 @@
+#595 - Zarréu
+
+owner = DEG
+controller = DEG
+add_core = DEG
+culture = deganes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = naval_supplies
+capital = "Zarréu"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = J17
+	controller = J17
+	add_core = J17
+	remove_core = DEG
+}

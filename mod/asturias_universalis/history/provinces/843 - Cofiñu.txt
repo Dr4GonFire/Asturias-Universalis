@@ -1,0 +1,24 @@
+#843 - Cofiñu
+
+owner = PAR
+controller = PAR
+add_core = PAR
+culture = parragueso
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = vaques
+capital = "Cofiñu"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = Q65
+	controller = Q65
+	add_core = Q65
+	remove_core = PAR
+}

@@ -1,0 +1,24 @@
+#937 - Sotu
+
+owner = LAS
+controller = LAS
+add_core = LAS
+culture = reguerano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = grain
+capital = "Sotu"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = R59
+	controller = R59
+	add_core = R59
+	remove_core = LAS
+}

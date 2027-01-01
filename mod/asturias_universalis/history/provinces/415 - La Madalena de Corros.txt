@@ -1,0 +1,22 @@
+#415 - La Madalena de Corros
+
+owner = AVI
+controller = AVI
+add_core = AVI
+culture = avilesino
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "La Madalena de Corros"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = G37
+	controller = G37
+	add_core = G37
+	remove_core = AVI
+}

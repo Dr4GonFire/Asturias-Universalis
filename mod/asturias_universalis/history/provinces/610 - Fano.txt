@@ -1,0 +1,22 @@
+#610 - Fano
+
+owner = GIJ
+controller = GIJ
+add_core = GIJ
+culture = gijones
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Fano"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = J32
+	controller = J32
+	add_core = J32
+	remove_core = GIJ
+}

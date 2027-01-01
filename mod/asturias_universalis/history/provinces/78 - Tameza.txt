@@ -1,0 +1,17 @@
+#78 - Tameza
+
+owner = YER
+controller = YER
+add_core = YER
+culture = tamezano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = vaques
+capital = "Tameza"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman

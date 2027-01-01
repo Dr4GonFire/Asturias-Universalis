@@ -1,0 +1,22 @@
+#562 - Tol
+
+owner = CAO
+controller = CAO
+add_core = CAO
+culture = castropolense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Tol"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = H84
+	controller = H84
+	add_core = H84
+	remove_core = CAO
+}

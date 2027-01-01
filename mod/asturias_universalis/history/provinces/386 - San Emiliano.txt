@@ -1,0 +1,22 @@
+#386 - San Emiliano
+
+owner = ALL
+controller = ALL
+add_core = ALL
+culture = allandes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gochu
+capital = "San Emiliano"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = G08
+	controller = G08
+	add_core = G08
+	remove_core = ALL
+}

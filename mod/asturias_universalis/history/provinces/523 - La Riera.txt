@@ -1,0 +1,24 @@
+#523 - La Riera
+
+owner = CAA
+controller = CAA
+add_core = CAA
+culture = cangues
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = cheese
+capital = "La Riera"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = H45
+	controller = H45
+	add_core = H45
+	remove_core = CAA
+}

@@ -1,0 +1,24 @@
+#526 - Zardón
+
+owner = CAA
+controller = CAA
+add_core = CAA
+culture = cangues
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = cheese
+capital = "Zardón"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = H48
+	controller = H48
+	add_core = H48
+	remove_core = CAA
+}

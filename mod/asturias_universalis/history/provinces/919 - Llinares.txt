@@ -1,0 +1,24 @@
+#919 - Llinares
+
+owner = PRO
+controller = PRO
+add_core = PRO
+culture = proacense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = vaques
+capital = "Llinares"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = R41
+	controller = R41
+	add_core = R41
+	remove_core = PRO
+}

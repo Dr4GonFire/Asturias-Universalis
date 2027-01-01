@@ -1,0 +1,24 @@
+#749 - La Borbolla
+
+owner = LLN
+controller = LLN
+add_core = LLN
+culture = porruano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "La Borbolla"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = P71
+	controller = P71
+	add_core = P71
+	remove_core = LLN
+}

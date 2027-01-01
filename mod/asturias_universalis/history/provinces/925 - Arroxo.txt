@@ -1,0 +1,24 @@
+#925 - Arroxo
+
+owner = QUI
+controller = QUI
+add_core = QUI
+culture = quirosano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = ternera
+capital = "Arroxo"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = R47
+	controller = R47
+	add_core = R47
+	remove_core = QUI
+}

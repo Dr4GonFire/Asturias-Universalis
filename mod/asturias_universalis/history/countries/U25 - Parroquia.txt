@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = vegadense
+religion = catholic
+technology_group = eastern
+capital = 1103
+fixed_capital = 1103

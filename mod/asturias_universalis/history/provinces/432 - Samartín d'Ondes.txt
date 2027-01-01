@@ -1,0 +1,22 @@
+#432 - Samartín d'Ondes
+
+owner = BEL
+controller = BEL
+add_core = BEL
+culture = belmontino
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gold
+capital = "Samartín d'Ondes"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = G54
+	controller = G54
+	add_core = G54
+	remove_core = BEL
+}

@@ -1,0 +1,22 @@
+#680 - Bullaso
+
+owner = ILL
+controller = ILL
+add_core = ILL
+culture = illanes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = miel
+capital = "Bullaso"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = P02
+	controller = P02
+	add_core = P02
+	remove_core = ILL
+}

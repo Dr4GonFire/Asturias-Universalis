@@ -1,0 +1,16 @@
+#5 - Belmonte
+
+owner = BEL
+controller = BEL
+add_core = BEL
+culture = belmontino
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gold
+capital = "Belmonte"
+is_city = yes
+discovered_by = western
+

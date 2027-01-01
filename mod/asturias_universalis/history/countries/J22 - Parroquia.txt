@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = franquino
+religion = catholic
+technology_group = eastern
+capital = 600
+fixed_capital = 600

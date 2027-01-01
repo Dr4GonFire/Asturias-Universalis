@@ -1,0 +1,24 @@
+#892 - Valle
+
+owner = PIL
+controller = PIL
+add_core = PIL
+culture = pilones
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = sidra
+capital = "Valle"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = R14
+	controller = R14
+	add_core = R14
+	remove_core = PIL
+}

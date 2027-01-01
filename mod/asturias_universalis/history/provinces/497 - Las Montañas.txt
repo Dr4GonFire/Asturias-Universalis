@@ -1,0 +1,22 @@
+#497 - Las Montañas
+
+owner = CAG
+controller = CAG
+add_core = CAG
+culture = cangueso
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = wine
+capital = "Las Montañas"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = H19
+	controller = H19
+	add_core = H19
+	remove_core = CAG
+}

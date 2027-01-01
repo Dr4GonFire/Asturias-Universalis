@@ -1,0 +1,22 @@
+#414 - Sebarga
+
+owner = AMI
+controller = AMI
+add_core = AMI
+culture = amievense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = cheese
+capital = "Sebarga"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = G36
+	controller = G36
+	add_core = G36
+	remove_core = AMI
+}

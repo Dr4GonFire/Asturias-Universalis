@@ -5,6 +5,6 @@
 - **D3 Development scale:** population-derived formula vs hand-tuned.
 - **D4 Neighbours:** decided - wasteland.
 - **D5 Names:** Spanish, Asturian (official bilingual toponyms), or both.
-- **D6 Province unit:** decided - 78 concejos.
+- **D6 Province unit:** decided - one province per parroquia (857), grouped by concejo. Built by tools/split_parroquias.py; the older build_*.py generators assume 78 provinces and must not be rerun.
 - **D7 Comarcas:** which division, and names.
 - **D8 Name/licence.**

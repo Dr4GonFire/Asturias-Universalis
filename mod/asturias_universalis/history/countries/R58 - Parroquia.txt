@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = reguerano
+religion = catholic
+technology_group = western
+capital = 936
+fixed_capital = 936

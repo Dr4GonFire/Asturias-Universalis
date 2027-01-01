@@ -1,0 +1,22 @@
+#411 - Amieva
+
+owner = AMI
+controller = AMI
+add_core = AMI
+culture = amievense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = cheese
+capital = "Amieva"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = G33
+	controller = G33
+	add_core = G33
+	remove_core = AMI
+}

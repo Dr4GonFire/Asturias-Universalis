@@ -1,0 +1,24 @@
+#586 - Las Vegas
+
+owner = COR
+controller = COR
+add_core = COR
+culture = corverano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Las Vegas"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = J08
+	controller = J08
+	add_core = J08
+	remove_core = COR
+}

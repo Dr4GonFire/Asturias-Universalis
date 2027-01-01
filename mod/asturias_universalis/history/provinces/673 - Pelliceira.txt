@@ -1,0 +1,22 @@
+#673 - Pelliceira
+
+owner = IBI
+controller = IBI
+add_core = IBI
+culture = ibiense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = wine
+capital = "Pelliceira"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = J95
+	controller = J95
+	add_core = J95
+	remove_core = IBI
+}

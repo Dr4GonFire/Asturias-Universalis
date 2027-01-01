@@ -1,0 +1,22 @@
+#736 - Trevías
+
+owner = VAL
+controller = VAL
+add_core = VAL
+culture = valdesano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Trevías"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = P58
+	controller = P58
+	add_core = P58
+	remove_core = VAL
+}

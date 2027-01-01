@@ -1,0 +1,25 @@
+#780 - La Rebollá
+
+owner = MIE
+controller = MIE
+add_core = MIE
+culture = mierense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = glass
+latent_trade_goods = {
+	coal
+}
+capital = "La Rebollá"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = Q02
+	controller = Q02
+	add_core = Q02
+	remove_core = MIE
+}

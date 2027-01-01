@@ -1,0 +1,22 @@
+#837 - Sograndio
+
+owner = OVI
+controller = OVI
+add_core = OVI
+culture = ovetense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = cloth
+capital = "Sograndio"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = Q59
+	controller = Q59
+	add_core = Q59
+	remove_core = OVI
+}

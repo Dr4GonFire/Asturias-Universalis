@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = deganes
+religion = catholic
+technology_group = western
+capital = 596
+fixed_capital = 596

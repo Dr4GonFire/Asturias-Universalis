@@ -1,0 +1,24 @@
+#890 - Sorribes
+
+owner = PIL
+controller = PIL
+add_core = PIL
+culture = pilones
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = sidra
+capital = "Sorribes"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = R12
+	controller = R12
+	add_core = R12
+	remove_core = PIL
+}

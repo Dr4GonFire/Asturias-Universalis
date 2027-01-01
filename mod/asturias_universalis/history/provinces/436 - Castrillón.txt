@@ -1,0 +1,22 @@
+#436 - Castrillón
+
+owner = BOA
+controller = BOA
+add_core = BOA
+culture = boales
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = miel
+capital = "Castrillón"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = G58
+	controller = G58
+	add_core = G58
+	remove_core = BOA
+}

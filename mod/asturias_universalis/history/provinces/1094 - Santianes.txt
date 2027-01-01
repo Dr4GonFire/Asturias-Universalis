@@ -1,0 +1,24 @@
+#1094 - Santianes
+
+owner = TIN
+controller = TIN
+add_core = TIN
+culture = tinetense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = chosco
+capital = "Santianes"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = U16
+	controller = U16
+	add_core = U16
+	remove_core = TIN
+}

@@ -1,0 +1,22 @@
+#484 - Fontes de Corveiru
+
+owner = CAG
+controller = CAG
+add_core = CAG
+culture = cangueso
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = wine
+capital = "Fontes de Corveiru"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = H06
+	controller = H06
+	add_core = H06
+	remove_core = CAG
+}

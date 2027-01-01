@@ -1,0 +1,24 @@
+#551 - Naveces
+
+owner = CAT
+controller = CAT
+add_core = CAT
+culture = castrillonense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = fish
+capital = "Naveces"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = H73
+	controller = H73
+	add_core = H73
+	remove_core = CAT
+}

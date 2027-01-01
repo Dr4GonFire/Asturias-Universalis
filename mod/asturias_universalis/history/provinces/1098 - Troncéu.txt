@@ -1,0 +1,24 @@
+#1098 - Troncéu
+
+owner = TIN
+controller = TIN
+add_core = TIN
+culture = tinetense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = chosco
+capital = "Troncéu"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = U20
+	controller = U20
+	add_core = U20
+	remove_core = TIN
+}

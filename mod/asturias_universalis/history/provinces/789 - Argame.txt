@@ -1,0 +1,24 @@
+#789 - Argame
+
+owner = MOR
+controller = MOR
+add_core = MOR
+culture = morciniego
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = cheese
+capital = "Argame"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = Q11
+	controller = Q11
+	add_core = Q11
+	remove_core = MOR
+}

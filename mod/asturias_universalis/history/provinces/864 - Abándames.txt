@@ -1,0 +1,25 @@
+#864 - Abándames
+
+owner = PEA
+controller = PEA
+add_core = PEA
+add_core = CAS
+culture = castillian
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = cheese
+capital = "Abándames"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = Q86
+	controller = Q86
+	add_core = Q86
+	remove_core = PEA
+}

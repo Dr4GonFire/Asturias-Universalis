@@ -1,0 +1,24 @@
+#458 - Llameiru
+
+owner = CDM
+controller = CDM
+add_core = CDM
+culture = candamino
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = grain
+capital = "Llameiru"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = G80
+	controller = G80
+	add_core = G80
+	remove_core = CDM
+}

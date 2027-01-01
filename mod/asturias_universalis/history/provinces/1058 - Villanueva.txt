@@ -1,0 +1,24 @@
+#1058 - Villanueva
+
+owner = TEV
+controller = TEV
+add_core = TEV
+culture = tevergano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = ternera
+capital = "Villanueva"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = S80
+	controller = S80
+	add_core = S80
+	remove_core = TEV
+}

@@ -1,0 +1,22 @@
+#822 - Lloriana
+
+owner = OVI
+controller = OVI
+add_core = OVI
+culture = ovetense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = cloth
+capital = "Lloriana"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = Q44
+	controller = Q44
+	add_core = Q44
+	remove_core = OVI
+}

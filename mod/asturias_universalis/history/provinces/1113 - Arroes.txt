@@ -1,0 +1,24 @@
+#1113 - Arroes
+
+owner = VIA
+controller = VIA
+add_core = VIA
+culture = maliayo
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = sidra
+capital = "Arroes"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = U35
+	controller = U35
+	add_core = U35
+	remove_core = VIA
+}

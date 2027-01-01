@@ -1,0 +1,24 @@
+#452 - Pandenes
+
+owner = CAR
+controller = CAR
+add_core = CAR
+culture = cabranes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = sidra
+capital = "Pandenes"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = G74
+	controller = G74
+	add_core = G74
+	remove_core = CAR
+}

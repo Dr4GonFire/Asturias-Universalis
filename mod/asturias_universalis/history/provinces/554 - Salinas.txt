@@ -1,0 +1,24 @@
+#554 - Salinas
+
+owner = CAT
+controller = CAT
+add_core = CAT
+culture = castrillonense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = fish
+capital = "Salinas"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = H76
+	controller = H76
+	add_core = H76
+	remove_core = CAT
+}

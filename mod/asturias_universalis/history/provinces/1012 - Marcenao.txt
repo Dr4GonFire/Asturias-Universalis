@@ -1,0 +1,24 @@
+#1012 - Marcenao
+
+owner = SIE
+controller = SIE
+add_core = SIE
+culture = sierense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gochu
+capital = "Marcenao"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = S34
+	controller = S34
+	add_core = S34
+	remove_core = SIE
+}

@@ -1,0 +1,22 @@
+#505 - Pousada de Rengos
+
+owner = CAG
+controller = CAG
+add_core = CAG
+culture = cangueso
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = wine
+capital = "Pousada de Rengos"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = H27
+	controller = H27
+	add_core = H27
+	remove_core = CAG
+}

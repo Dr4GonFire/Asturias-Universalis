@@ -1,0 +1,22 @@
+#1106 - Piantón
+
+owner = VEG
+controller = VEG
+add_core = VEG
+culture = vegadense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = grain
+capital = "Piantón"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = U28
+	controller = U28
+	add_core = U28
+	remove_core = VEG
+}

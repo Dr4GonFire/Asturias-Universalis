@@ -1,0 +1,22 @@
+#615 - Leorio
+
+owner = GIJ
+controller = GIJ
+add_core = GIJ
+culture = gijones
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Leorio"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = J37
+	controller = J37
+	add_core = J37
+	remove_core = GIJ
+}

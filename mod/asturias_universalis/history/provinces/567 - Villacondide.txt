@@ -1,0 +1,22 @@
+#567 - Villacondide
+
+owner = COA
+controller = COA
+add_core = COA
+culture = coanes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = grain
+capital = "Villacondide"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = H89
+	controller = H89
+	add_core = H89
+	remove_core = COA
+}

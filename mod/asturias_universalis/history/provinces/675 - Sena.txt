@@ -1,0 +1,22 @@
+#675 - Sena
+
+owner = IBI
+controller = IBI
+add_core = IBI
+culture = ibiense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = wine
+capital = "Sena"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = J97
+	controller = J97
+	add_core = J97
+	remove_core = IBI
+}

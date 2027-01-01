@@ -1,0 +1,23 @@
+#942 - San Juan
+
+owner = RIB
+controller = RIB
+add_core = RIB
+add_core = CAS
+culture = castillian
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = fish
+capital = "San Juan"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = R64
+	controller = R64
+	add_core = R64
+	remove_core = RIB
+}

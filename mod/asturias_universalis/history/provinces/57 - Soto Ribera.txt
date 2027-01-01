@@ -1,0 +1,17 @@
+#57 - Soto Ribera
+
+owner = RIE
+controller = RIE
+add_core = RIE
+culture = riberano
+religion = catholic
+hre = no
+base_tax = 2
+base_production = 1
+base_manpower = 1
+trade_goods = grain
+capital = "Soto Ribera"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman

@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = allandes
+religion = catholic
+technology_group = eastern
+capital = 383
+fixed_capital = 383

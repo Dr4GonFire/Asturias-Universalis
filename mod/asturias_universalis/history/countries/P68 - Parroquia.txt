@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = llanerense
+religion = catholic
+technology_group = western
+capital = 746
+fixed_capital = 746

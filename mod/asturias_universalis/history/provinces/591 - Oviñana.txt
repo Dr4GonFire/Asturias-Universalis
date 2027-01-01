@@ -1,0 +1,22 @@
+#591 - Oviñana
+
+owner = CUD
+controller = CUD
+add_core = CUD
+culture = cudillerense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = fish
+capital = "Oviñana"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = J13
+	controller = J13
+	add_core = J13
+	remove_core = CUD
+}

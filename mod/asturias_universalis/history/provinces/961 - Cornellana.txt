@@ -1,0 +1,24 @@
+#961 - Cornellana
+
+owner = SAL
+controller = SAL
+add_core = SAL
+culture = salense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = vaques
+capital = "Cornellana"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = R83
+	controller = R83
+	add_core = R83
+	remove_core = SAL
+}

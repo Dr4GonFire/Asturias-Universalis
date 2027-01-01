@@ -1,0 +1,22 @@
+#1108 - San Cristobo
+
+owner = VIL
+controller = VIL
+add_core = VIL
+culture = villanoves
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = iron
+capital = "San Cristobo"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = U30
+	controller = U30
+	add_core = U30
+	remove_core = VIL
+}

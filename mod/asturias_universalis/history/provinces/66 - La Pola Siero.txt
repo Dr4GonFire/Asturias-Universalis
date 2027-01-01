@@ -1,0 +1,24 @@
+#66 - La Pola Siero
+
+owner = SIE
+controller = SIE
+add_core = SIE
+culture = sierense
+religion = catholic
+hre = no
+base_tax = 7
+base_production = 7
+base_manpower = 7
+trade_goods = gochu
+capital = "La Pola Siero"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+add_province_triggered_modifier = pozo_pumarabule_1
+add_province_triggered_modifier = pozo_pumarabule_2
+add_province_triggered_modifier = pozo_mosquitera_i
+add_province_triggered_modifier = pozo_lieres_1
+add_province_triggered_modifier = pozo_lieres_2
+add_province_triggered_modifier = pozo_aramil

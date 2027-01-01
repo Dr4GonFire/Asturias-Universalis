@@ -1,0 +1,22 @@
+#382 - Lago
+
+owner = ALL
+controller = ALL
+add_core = ALL
+culture = allandes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gochu
+capital = "Lago"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = G04
+	controller = G04
+	add_core = G04
+	remove_core = ALL
+}

@@ -1,0 +1,22 @@
+#565 - Mohías
+
+owner = COA
+controller = COA
+add_core = COA
+culture = coanes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = grain
+capital = "Mohías"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = H87
+	controller = H87
+	add_core = H87
+	remove_core = COA
+}

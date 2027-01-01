@@ -1,0 +1,24 @@
+#1005 - Santa Marina
+
+owner = SIE
+controller = SIE
+add_core = SIE
+culture = sierense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gochu
+capital = "Santa Marina"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = S27
+	controller = S27
+	add_core = S27
+	remove_core = SIE
+}

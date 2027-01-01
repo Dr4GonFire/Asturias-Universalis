@@ -1,0 +1,24 @@
+#704 - Castiel.lo
+
+owner = LEN
+controller = LEN
+add_core = LEN
+culture = lenense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = ternera
+capital = "Castiel.lo"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = P26
+	controller = P26
+	add_core = P26
+	remove_core = LEN
+}

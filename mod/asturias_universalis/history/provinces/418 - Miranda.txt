@@ -1,0 +1,22 @@
+#418 - Miranda
+
+owner = AVI
+controller = AVI
+add_core = AVI
+culture = avilesino
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Miranda"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = G40
+	controller = G40
+	add_core = G40
+	remove_core = AVI
+}

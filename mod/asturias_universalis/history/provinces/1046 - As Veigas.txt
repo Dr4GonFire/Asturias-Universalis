@@ -1,0 +1,22 @@
+#1046 - As Veigas
+
+owner = TAR
+controller = TAR
+add_core = TAR
+culture = taramundes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = iron
+capital = "As Veigas"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = S68
+	controller = S68
+	add_core = S68
+	remove_core = TAR
+}

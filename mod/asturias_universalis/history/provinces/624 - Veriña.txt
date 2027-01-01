@@ -1,0 +1,22 @@
+#624 - Veriña
+
+owner = GIJ
+controller = GIJ
+add_core = GIJ
+culture = gijones
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = steel
+capital = "Veriña"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = J46
+	controller = J46
+	add_core = J46
+	remove_core = GIJ
+}

@@ -1,0 +1,25 @@
+#786 - Uxo
+
+owner = MIE
+controller = MIE
+add_core = MIE
+culture = mierense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = glass
+latent_trade_goods = {
+	coal
+}
+capital = "Uxo"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = Q08
+	controller = Q08
+	add_core = Q08
+	remove_core = MIE
+}

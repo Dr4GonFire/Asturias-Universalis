@@ -1,0 +1,22 @@
+#599 - Llebredo
+
+owner = ELF
+controller = ELF
+add_core = ELF
+culture = franquino
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Llebredo"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = J21
+	controller = J21
+	add_core = J21
+	remove_core = ELF
+}

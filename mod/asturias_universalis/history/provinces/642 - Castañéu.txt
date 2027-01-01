@@ -1,0 +1,24 @@
+#642 - Castañéu
+
+owner = GRA
+controller = GRA
+add_core = GRA
+culture = gradense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = grain
+capital = "Castañéu"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = J64
+	controller = J64
+	add_core = J64
+	remove_core = GRA
+}

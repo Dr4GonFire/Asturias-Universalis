@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = lenense
+religion = catholic
+technology_group = western
+capital = 711
+fixed_capital = 711

@@ -1,0 +1,24 @@
+#1029 - Las Morteras
+
+owner = SOM
+controller = SOM
+add_core = SOM
+culture = somedano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = vaques
+capital = "Las Morteras"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = S51
+	controller = S51
+	add_core = S51
+	remove_core = SOM
+}

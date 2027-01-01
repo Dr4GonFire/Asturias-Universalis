@@ -1,0 +1,22 @@
+#807 - Villapedre
+
+owner = NAI
+controller = NAI
+add_core = NAI
+culture = naviego
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = manteca
+capital = "Villapedre"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = Q29
+	controller = Q29
+	add_core = Q29
+	remove_core = NAI
+}

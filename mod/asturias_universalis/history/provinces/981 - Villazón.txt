@@ -1,0 +1,24 @@
+#981 - Villazón
+
+owner = SAL
+controller = SAL
+add_core = SAL
+culture = salense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = vaques
+capital = "Villazón"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = S03
+	controller = S03
+	add_core = S03
+	remove_core = SAL
+}

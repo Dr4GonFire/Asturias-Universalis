@@ -1,0 +1,22 @@
+#387 - Santa Coloma
+
+owner = ALL
+controller = ALL
+add_core = ALL
+culture = allandes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gochu
+capital = "Santa Coloma"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = G09
+	controller = G09
+	add_core = G09
+	remove_core = ALL
+}

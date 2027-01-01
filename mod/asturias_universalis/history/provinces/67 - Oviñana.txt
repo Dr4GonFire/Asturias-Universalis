@@ -1,0 +1,17 @@
+#67 - Oviñana
+
+owner = SOB
+controller = SOB
+add_core = SOB
+culture = coyano
+religion = catholic
+hre = no
+base_tax = 2
+base_production = 1
+base_manpower = 1
+trade_goods = ternera
+capital = "Oviñana"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman

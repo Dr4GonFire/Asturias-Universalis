@@ -1,0 +1,22 @@
+#679 - Tormaleo
+
+owner = IBI
+controller = IBI
+add_core = IBI
+culture = ibiense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = wine
+capital = "Tormaleo"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = P01
+	controller = P01
+	add_core = P01
+	remove_core = IBI
+}

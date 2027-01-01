@@ -1,0 +1,22 @@
+#390 - Villagrufe
+
+owner = ALL
+controller = ALL
+add_core = ALL
+culture = allandes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gochu
+capital = "Villagrufe"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = G12
+	controller = G12
+	add_core = G12
+	remove_core = ALL
+}

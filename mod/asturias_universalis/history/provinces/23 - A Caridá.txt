@@ -1,0 +1,15 @@
+#23 - A Caridá
+
+owner = ELF
+controller = ELF
+add_core = ELF
+culture = franquino
+religion = catholic
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+trade_goods = fish
+capital = "A Caridá"
+is_city = yes
+discovered_by = eastern

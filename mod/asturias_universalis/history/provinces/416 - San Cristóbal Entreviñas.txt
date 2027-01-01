@@ -1,0 +1,22 @@
+#416 - San Cristóbal Entreviñas
+
+owner = AVI
+controller = AVI
+add_core = AVI
+culture = avilesino
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "San Cristóbal Entreviñas"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = G38
+	controller = G38
+	add_core = G38
+	remove_core = AVI
+}

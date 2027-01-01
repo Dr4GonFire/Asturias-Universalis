@@ -1,0 +1,22 @@
+#474 - Carbachu
+
+owner = CAG
+controller = CAG
+add_core = CAG
+culture = cangueso
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = wine
+capital = "Carbachu"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = G96
+	controller = G96
+	add_core = G96
+	remove_core = CAG
+}

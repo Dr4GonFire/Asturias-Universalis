@@ -1,0 +1,22 @@
+#8 - Carreña
+
+owner = CAB
+controller = CAB
+add_core = CAB
+culture = cabraliego
+religion = catholic
+hre = no
+base_tax = 2
+base_production = 1
+base_manpower = 1
+trade_goods = cheese
+capital = "Carreña"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+add_permanent_province_modifier = {
+	name = queso_cabrales
+	duration = -1
+}

@@ -1,0 +1,22 @@
+#801 - Andés
+
+owner = NAI
+controller = NAI
+add_core = NAI
+culture = naviego
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = manteca
+capital = "Andés"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = Q23
+	controller = Q23
+	add_core = Q23
+	remove_core = NAI
+}

@@ -1,0 +1,24 @@
+#990 - Llavares
+
+owner = SAO
+controller = SAO
+add_core = SAO
+culture = santadrin
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = vaques
+capital = "Llavares"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = S12
+	controller = S12
+	add_core = S12
+	remove_core = SAO
+}

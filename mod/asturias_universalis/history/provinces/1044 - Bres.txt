@@ -1,0 +1,22 @@
+#1044 - Bres
+
+owner = TAR
+controller = TAR
+add_core = TAR
+culture = taramundes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = iron
+capital = "Bres"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = S66
+	controller = S66
+	add_core = S66
+	remove_core = TAR
+}

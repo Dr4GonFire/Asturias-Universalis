@@ -1,0 +1,22 @@
+#949 - Santianes del Agua
+
+owner = RIA
+controller = RIA
+add_core = RIA
+culture = riosellano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Santianes del Agua"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = R71
+	controller = R71
+	add_core = R71
+	remove_core = RIA
+}

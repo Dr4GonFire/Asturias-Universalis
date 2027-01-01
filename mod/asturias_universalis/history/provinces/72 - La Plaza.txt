@@ -1,0 +1,19 @@
+#72 - La Plaza
+
+owner = TEV
+controller = TEV
+add_core = TEV
+culture = tevergano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = ternera
+capital = "La Plaza"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+add_province_triggered_modifier = pozo_san_jeronimo

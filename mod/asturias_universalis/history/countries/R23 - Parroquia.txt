@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = pongueto
+religion = catholic
+technology_group = western
+capital = 901
+fixed_capital = 901

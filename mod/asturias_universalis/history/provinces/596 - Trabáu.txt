@@ -1,0 +1,24 @@
+#596 - Trabáu
+
+owner = DEG
+controller = DEG
+add_core = DEG
+culture = deganes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = naval_supplies
+capital = "Trabáu"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = J18
+	controller = J18
+	add_core = J18
+	remove_core = DEG
+}

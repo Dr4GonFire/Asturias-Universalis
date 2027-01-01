@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = riodevano
+religion = catholic
+technology_group = western
+capital = 942
+fixed_capital = 942

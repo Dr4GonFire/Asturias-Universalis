@@ -1,0 +1,17 @@
+#20 - Cancienes
+
+owner = COR
+controller = COR
+add_core = COR
+culture = corverano
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 4
+trade_goods = steel
+capital = "Cancienes"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman

@@ -1,0 +1,22 @@
+#420 - Augüera
+
+owner = BEL
+controller = BEL
+add_core = BEL
+culture = belmontino
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gold
+capital = "Augüera"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = G42
+	controller = G42
+	add_core = G42
+	remove_core = BEL
+}

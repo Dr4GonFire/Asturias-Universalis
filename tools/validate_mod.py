@@ -15,7 +15,7 @@ for l in rd(M / "definition.csv").splitlines()[1:]:
     p = l.split(";")
     if len(p) > 3: d[int(p[0])] = tuple(map(int, p[1:4]))
 chk(cols == set(d.values()) and len(set(d.values())) == len(d), "province colours != definition.csv")
-SEAS = [int(v) for v in re.search(r"sea_starts = \{([^}]*)\}", (M / "default.map").read_text(encoding="latin-1"))[1].split()]; LAND = list(range(1, 79)) + [87]
+SEAS = [int(v) for v in re.search(r"sea_starts = \{([^}]*)\}", (M / "default.map").read_text(encoding="latin-1"))[1].split()]; LAND = list(range(1, 79)) + [87] + list(range(378, 1156))
 LAST = max(int(l.split(";")[0]) for l in rd(M / "definition.csv").splitlines()[1:] if ";" in l)
 RANGES = [88] + list(range(98, 119))               # mountain wastelands
 LAKES = [119, 120, 121]                           # reservoirs of the Navia
@@ -24,8 +24,8 @@ chk(sorted(d) == list(range(1, LAST + 1)), "definition ids have gaps")
 dm = rd(M / "default.map"); chk(int(re.search(r"max_provinces\s*=\s*(\d+)", dm).group(1)) > LAST, "max_provinces too low")
 pos = set(map(int, re.findall(r"^(\d+)=\{", rd(M / "positions.txt"), re.M))); chk(pos == set(range(1, LAST + 1)), "positions.txt ids")
 # tags / countries / history
-tags = dict(re.findall(r'^([A-Z]{3}) = "countries/([^"]+)"', rd(R / "common/country_tags/00_countries.txt"), re.M))
-chk(len(tags) == 85, f"{len(tags)} tags")
+tags = dict(re.findall(r'^([A-Z][A-Z0-9]{2}) = "countries/([^"]+)"', rd(R / "common/country_tags/00_countries.txt"), re.M))
+chk(len(tags) == 863, f"{len(tags)} tags")
 hist = {f.name.split(" - ")[0]: f for f in (R / "history/countries").glob("*.txt")}
 cult_txt = rd(R / "common/cultures/00_cultures.txt"); cultures = set(re.findall(r"^\t(\w+) = \{\n\t\tprimary", cult_txt, re.M))
 chk(len(cultures) == 78, f"{len(cultures)} cultures")
@@ -35,6 +35,12 @@ chk(len(low) == len(set(low)), "duplicate/case-colliding localisation keys: " + 
 for t, f in tags.items():
     chk((R / "common/countries" / f).exists(), f"missing common/countries/{f}")
     chk(t in hist, f"missing history for {t}")
+    chk((R / f"gfx/flags/{t}.tga").exists() or t in ("REB", "PIR", "NAT", "PAP", "ASU"), f"missing flag {t}")
+    if f.startswith("Parroquia_"):                   # owns its parroquia from the 1445 bookmark
+        cap = int(re.search(r"^capital = (\d+)", rd(hist[t]), re.M).group(1))
+        (ph,) = (R / "history/provinces").glob(f"{cap} - *.txt")
+        chk(re.search(rf"^1445\.1\.1 = \{{\n\towner = {t}$", rd(ph), re.M), f"{t} never owns {cap}")
+        continue
     if t in ("REB", "PIR", "NAT", "ASU", "CAS", "EON"): continue   # formables and releasables own nothing at the start
     if t in hist:
         h = rd(hist[t]); cap = int(re.search(r"^capital = (\d+)", h, re.M).group(1))
@@ -42,13 +48,14 @@ for t, f in tags.items():
         ph = [x for x in (R / "history/provinces").glob(f"{cap} - *.txt")]; chk(len(ph) == 1, f"{t}: capital {cap} history")
         if ph: chk(re.search(rf"^owner = {t}$", rd(ph[0]), re.M), f"{t} does not own capital {cap}")
         for k in re.findall(r"culture = (\w+)", h): chk(k in cultures, f"{t}: monarch culture {k}")
-chk(len(list((R / "common/countries").glob("*.txt"))) == 85, "common/countries count")
+chk(len(list((R / "common/countries").glob("*.txt"))) == 863, "common/countries count")
 for f in (R / "history/provinces").glob("*.txt"):
     t = rd(f)
     for k in re.findall(r"^culture = (\w+)", t, re.M): chk(k in cultures, f"{f.name}: culture {k}")
     for k in re.findall(r"^owner = (\w+)", t, re.M): chk(k in tags, f"{f.name}: owner {k}")
 # areas / regions / trade
 areas = re.findall(r"^(\w+) = \{\n\s*([\d ]+)\n\}", rd(M / "area.txt"), re.M); allp = sorted(int(x) for a in areas for x in a[1].split())
+assert len(LAND) == 857
 chk(allp == list(range(1, LAST + 1)), "areas do not cover every province exactly once")
 tn = rd(R / "common/tradenodes/00_tradenodes.txt"); mem = sorted(int(x) for b in re.findall(r"members=\{([\d\s]+)\}", tn) for x in b.split())
 chk(mem == LAND, "trade node members")        # sea zones belong to no node

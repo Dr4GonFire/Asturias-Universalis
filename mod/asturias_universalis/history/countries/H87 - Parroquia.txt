@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = coanes
+religion = catholic
+technology_group = eastern
+capital = 565
+fixed_capital = 565

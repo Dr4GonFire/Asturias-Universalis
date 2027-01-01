@@ -1,0 +1,15 @@
+#63 - San Tiso
+
+owner = SAI
+controller = SAI
+add_core = SAI
+culture = santirsiago
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = naval_supplies
+capital = "San Tiso"
+is_city = yes
+discovered_by = eastern

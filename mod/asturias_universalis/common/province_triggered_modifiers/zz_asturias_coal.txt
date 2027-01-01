@@ -1,16 +1,16 @@
 felguera_1 = {
-	potential = { province_id = 31 }
+	potential = { province_id = 688 }
 	trigger = { NOT = { is_year = 1600 } }
 	trade_goods_size = -0.5
 	local_production_efficiency = -0.5
 }
 felguera_2 = {
-	potential = { province_id = 31 }
+	potential = { province_id = 688 }
 	trigger = { is_year = 1600 NOT = { is_year = 1700 } }
 	trade_goods_size = 0.25
 }
 felguera_3 = {
-	potential = { province_id = 31 }
+	potential = { province_id = 688 }
 	trigger = { is_year = 1700 }
 	trade_goods_size = 1.5
 	local_production_efficiency = 0.3

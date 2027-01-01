@@ -1,0 +1,17 @@
+#38 - San Esteban
+
+owner = MOR
+controller = MOR
+add_core = MOR
+culture = morciniego
+religion = catholic
+hre = no
+base_tax = 2
+base_production = 1
+base_manpower = 1
+trade_goods = cheese
+capital = "San Esteban"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman

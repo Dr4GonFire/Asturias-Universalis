@@ -1,0 +1,24 @@
+#1020 - Santa Marta Carbayín
+
+owner = SIE
+controller = SIE
+add_core = SIE
+culture = sierense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gochu
+capital = "Santa Marta Carbayín"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = S42
+	controller = S42
+	add_core = S42
+	remove_core = SIE
+}

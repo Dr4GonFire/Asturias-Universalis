@@ -5,191 +5,191 @@ cantabrian_sea_area = {
 }
 
 allande_area = {
-	1
+	1 378 379 380 381 382 383 384 385 386 387 388 389 390 391 392 393
 }
 
 aller_area = {
-	2
+	2 394 395 396 397 398 399 400 401 402 403 404 405 406 407 408 409 410
 }
 
 amieva_area = {
-	3
+	3 411 412 413 414
 }
 
 aviles_area = {
-	4
+	4 415 416 417 418 419
 }
 
 belmonte_de_miranda_area = {
-	5
+	5 420 421 422 423 424 425 426 427 428 429 430 431 432 433
 }
 
 bimenes_area = {
-	6
+	6 434 435
 }
 
 boal_area = {
-	7
+	7 436 437 438 439 440 441
 }
 
 cabrales_area = {
-	8
+	8 442 443 444 445 446 447 448 449
 }
 
 cabranes_area = {
-	9
+	9 450 451 452 453 454
 }
 
 candamo_area = {
-	10
+	10 455 456 457 458 459 460 461 462 463 464
 }
 
 cangas_del_narcea_area = {
-	11
+	11 465 466 467 468 469 470 471 472 473 474 475 476 477 478 479 480 481 482 483 484 485 486 487 488 489 490 491 492 493 494 495 496 497 498 499 500 501 502 503 504 505 506 507 508 509 510 511 512 513 514 515 516 517
 }
 
 cangas_de_onis_area = {
-	12
+	12 518 519 520 521 522 523 524 525 526
 }
 
 caravia_area = {
-	13
+	13 527
 }
 
 carreno_area = {
-	14
+	14 528 529 530 531 532 533 534 535 536 537 538
 }
 
 caso_area = {
-	15
+	15 539 540 541 542 543 544 545 546 547
 }
 
 castrillon_area = {
-	16
+	16 548 549 550 551 552 553 554
 }
 
 castropol_area = {
-	17
+	17 555 556 557 558 559 560 561 562
 }
 
 coana_area = {
-	18
+	18 563 564 565 566 567 568
 }
 
 colunga_area = {
-	19
+	19 569 570 571 572 573 574 575 576 577 578 579 580
 }
 
 corvera_de_asturias_area = {
-	20
+	20 581 582 583 584 585 586
 }
 
 cudillero_area = {
-	21
+	21 587 588 589 590 591 592 593 594
 }
 
 degana_area = {
-	22
+	22 595 596
 }
 
 el_franco_area = {
-	23
+	23 597 598 599 600 601 602 603
 }
 
 gijon_area = {
-	24
+	24 604 605 606 607 608 609 610 611 612 613 614 615 616 617 618 619 620 621 622 623 624
 }
 
 gozon_area = {
-	25
+	25 625 626 627 628 629 630 631 632 633 634 635 636
 }
 
 grado_area = {
-	26
+	26 637 638 639 640 641 642 643 644 645 646 647 648 649 650 651 652 653 654 655 656 657 658 659 660 661 662 663
 }
 
 grandas_de_salime_area = {
-	27
+	27 664 665 666 667 668 669
 }
 
 ibias_area = {
-	28
+	28 670 671 672 673 674 675 676 677 678 679
 }
 
 illano_area = {
-	29
+	29 680 681 682 683
 }
 
 illas_area = {
-	30
+	30 684 685
 }
 
 langreo_area = {
-	31
+	31 686 687 688 689 690 691 692
 }
 
 laviana_area = {
-	32
+	32 693 694 695 696 697 698 699
 }
 
 lena_area = {
-	33
+	33 700 701 702 703 704 705 706 707 708 709 710 711 712 713 714 715 716 717 718 719 720 721 722
 }
 
 valdes_area = {
-	34
+	34 723 724 725 726 727 728 729 730 731 732 733 734 735 736
 }
 
 llanera_area = {
-	35
+	35 737 738 739 740 741 742 743 744 745 746
 }
 
 llanes_area = {
-	36
+	36 747 748 749 750 751 752 753 754 755 756 757 758 759 760 761 762 763 764 765 766 767 768 769 770 771 772 773
 }
 
 mieres_area = {
-	37
+	37 774 775 776 777 778 779 780 781 782 783 784 785 786 787 788
 }
 
 morcin_area = {
-	38
+	38 789 790 791 792 793 794
 }
 
 muros_de_nalon_area = {
-	39
+	39 795
 }
 
 nava_area = {
-	40
+	40 796 797 798 799 800
 }
 
 navia_area = {
-	41
+	41 801 802 803 804 805 806 807
 }
 
 norena_area = {
-	42
+	42 808 809
 }
 
 onis_area = {
-	43
+	43 810 811
 }
 
 oviedo_area = {
-	44
+	44 812 813 814 815 816 817 818 819 820 821 822 823 824 825 826 827 828 829 830 831 832 833 834 835 836 837 838 839 840
 }
 
 parres_area = {
-	45
+	45 841 842 843 844 845 846 847 848 849 850 851 852 853 854 855 856
 }
 
 penamellera_alta_area = {
-	46
+	46 857 858 859 860 861 862 863
 }
 
 penamellera_baja_area = {
-	47
+	47 864 865 866 867 868 869 870 871
 }
 
 pesoz_area = {
@@ -197,39 +197,39 @@ pesoz_area = {
 }
 
 pilona_area = {
-	49
+	49 872 873 874 875 876 877 878 879 880 881 882 883 884 885 886 887 888 889 890 891 892 893 894
 }
 
 ponga_area = {
-	50
+	50 895 896 897 898 899 900 901 902
 }
 
 pravia_area = {
-	51
+	51 903 904 905 906 907 908 909 910 911 912 913 914 915 916
 }
 
 proaza_area = {
-	52
+	52 917 918 919 920 921 922 923
 }
 
 quiros_area = {
-	53
+	53 924 925 926 927 928 929 930 931 932 933 934 935
 }
 
 las_regueras_area = {
-	54
+	54 936 937 938 939 940
 }
 
 ribadedeva_area = {
-	55
+	55 941 942
 }
 
 ribadesella_area = {
-	56
+	56 943 944 945 946 947 948 949 950
 }
 
 ribera_de_arriba_area = {
-	57
+	57 951 952 953 954
 }
 
 riosa_area = {
@@ -237,15 +237,15 @@ riosa_area = {
 }
 
 salas_area = {
-	59
+	59 955 956 957 958 959 960 961 962 963 964 965 966 967 968 969 970 971 972 973 974 975 976 977 978 979 980 981
 }
 
 san_martin_del_rey_aurelio_area = {
-	60
+	60 982 983 984 985
 }
 
 san_martin_de_oscos_area = {
-	61
+	61 986 987 988
 }
 
 santa_eulalia_de_oscos_area = {
@@ -257,63 +257,63 @@ san_tirso_de_abres_area = {
 }
 
 santo_adriano_area = {
-	64
+	64 989 990 991
 }
 
 sariego_area = {
-	65
+	65 992 993
 }
 
 siero_area = {
-	66
+	66 994 995 996 997 998 999 1000 1001 1002 1003 1004 1005 1006 1007 1008 1009 1010 1011 1012 1013 1014 1015 1016 1017 1018 1019 1020 1021
 }
 
 sobrescobio_area = {
-	67
+	67 1022 1023
 }
 
 somiedo_area = {
-	68
+	68 1024 1025 1026 1027 1028 1029 1030 1031 1032 1033 1034 1035 1036 1037
 }
 
 soto_del_barco_area = {
-	69
+	69 1038 1039 1040
 }
 
 tapia_de_casariego_area = {
-	70
+	70 1041 1042 1043
 }
 
 taramundi_area = {
-	71
+	71 1044 1045 1046
 }
 
 teverga_area = {
-	72
+	72 1047 1048 1049 1050 1051 1052 1053 1054 1055 1056 1057 1058
 }
 
 tineo_area = {
-	73
+	73 1059 1060 1061 1062 1063 1064 1065 1066 1067 1068 1069 1070 1071 1072 1073 1074 1075 1076 1077 1078 1079 1080 1081 1082 1083 1084 1085 1086 1087 1088 1089 1090 1091 1092 1093 1094 1095 1096 1097 1098 1099 1100 1101
 }
 
 vegadeo_area = {
-	74
+	74 1102 1103 1104 1105 1106
 }
 
 villanueva_de_oscos_area = {
-	75
+	75 1107 1108 1109
 }
 
 villaviciosa_area = {
-	76
+	76 1110 1111 1112 1113 1114 1115 1116 1117 1118 1119 1120 1121 1122 1123 1124 1125 1126 1127 1128 1129 1130 1131 1132 1133 1134 1135 1136 1137 1138 1139 1140 1141 1142 1143 1144 1145 1146 1147 1148 1149
 }
 
 villayon_area = {
-	77
+	77 1150 1151 1152 1153 1154
 }
 
 yernes_y_tameza_area = {
-	78
+	78 1155
 }
 
 covadonga_area = {
@@ -336,868 +336,868 @@ embalses_del_navia_area = {
 }
 
 # --- vanilla stubs (tools/add_vanilla_stubs.py) ---
-adamawa_plateau_area = { }
-aegean_archipelago_area = { }
-ahmedabad_area = { }
-ahmednagar_area = { }
-ajuuran_area = { }
-al_jazira_area = { }
-al_wahat_area = { }
-alabama_area = { }
-alaska_area = { }
-albania_area = { }
-alentejo_area = { }
-aleppo_area = { }
-alfold_area = { }
-algiers_area = { }
-alsace_area = { }
-altai_sayan_area = { }
-amapa_area = { }
-amazon_area = { }
-amdo_area = { }
-american_georgia_area = { }
-andaman_sea_area = { }
-andhra_area = { }
-angkor_area = { }
-angola_namibia_area = { }
-anhui_area = { }
-ankara_area = { }
-antisuyu_area = { }
-apacheria_area = { }
-appalachia_area = { }
-apulia_area = { }
-aqmola_area = { }
-arabian_sea_area = { }
-aragon_area = { }
-arakan_area = { }
-argentine_sea_area = { }
-arizona_area = { }
-arkhangelsk_area = { }
-armenia_area = { }
-arys_area = { }
-asir_area = { }
-assam_area = { }
-assiniboia_area = { }
-astrakhan_area = { }
-asturias_area = { }
-atacora_oueme_area = { }
-athabasca_area = { }
-aussa_area = { }
-austria_proper_area = { }
-aydin_area = { }
-azbin_area = { }
-azerbaijan_area = { }
-azov_area = { }
-badlands_area = { }
-baghelkhand_area = { }
-baghena_area = { }
-bahama_channel_area = { }
-bahari_area = { }
-bahia_area = { }
-bahia_blanca_area = { }
-bahrain_area = { }
-baisi_rajya_area = { }
-baja_california_area = { }
-balchasj_area = { }
-baleares_area = { }
-balkh_area = { }
-baltic_area = { }
-banda_arafura_seas_area = { }
-banda_oriental_area = { }
-banjar_area = { }
-banten_area = { }
-barbary_coast_area = { }
-bashkiria_area = { }
-basra_area = { }
-batak_area = { }
-bay_of_bengal_area = { }
-bay_of_biscay_area = { }
-beieras_area = { }
-beloozero_area = { }
-beni_area = { }
-benin_area = { }
-berar_area = { }
-berring_sea_area = { }
-betsimasaraka_area = { }
-bhutan_area = { }
-bihar_area = { }
-birjand_area = { }
-black_sea_area = { }
-bogota_area = { }
-bohemia_area = { }
-bornu_area = { }
-bosnia_area = { }
-bothnia_area = { }
-bourgogne_area = { }
-brabant_area = { }
-braunschweig_area = { }
-brittany_area = { }
-brunei_area = { }
-buenos_aires_area = { }
-buha_area = { }
-bulgaria_area = { }
-bundelkhand_area = { }
-bunyoro_area = { }
-buryatia_area = { }
-butua_area = { }
-buzinza_area = { }
-cajamarca_area = { }
-calabria_area = { }
-california_area = { }
-cambodia_area = { }
-campeche_area = { }
-cap_verde_area = { }
-cape_of_good_hope_area = { }
-cape_of_storms_area = { }
-caribbean_sea_area = { }
-carinthia_area = { }
-carolinas_area = { }
-castille_area = { }
-catalonia_area = { }
-ceara_area = { }
-celebes_sea_area = { }
-celtic_sea_area = { }
-central_burma_area = { }
-central_chile_area = { }
-central_ethiopia_area = { }
-central_heilongjiang_area = { }
-central_italy_area = { }
-central_java_area = { }
-central_jilin_area = { }
-central_llanos_area = { }
-central_mongolia_area = { }
-central_plains_area = { }
-central_poland_area = { }
-central_siberia_area = { }
-central_sumatra_area = { }
-central_swahili_coast_area = { }
-central_thai_area = { }
-central_valley_area = { }
-chaco_area = { }
-chahar_area = { }
-champa_area = { }
-champagne_area = { }
-champasak_area = { }
-chernigov_area = { }
-chesapeake_area = { }
-chiapas_area = { }
-chihuahua_area = { }
-chilean_sea_area = { }
-chimor_area = { }
-chindwin_area = { }
-choctaw_area = { }
-chokwe_area = { }
-chuanbei_area = { }
-chuannan_area = { }
-chubu_area = { }
-cicigar_area = { }
-circassia_area = { }
-coast_of_brazil_sea_area = { }
-coast_of_guyana_area = { }
-coastal_prarie_area = { }
-colombian_amazonas_area = { }
-colorado_plateau_area = { }
-columbia_river_area = { }
-connacht_area = { }
-connecticut_valley_area = { }
-coquivacoa_area = { }
-coral_sea_area = { }
-cordillera_occidental_area = { }
-corsica_sardinia_area = { }
-costa_rica_area = { }
-cote_nord_area = { }
-crimea_area = { }
-croatia_area = { }
-cuba_area = { }
-cukurova_area = { }
-curonia_area = { }
-cuyo_area = { }
-cyrenaica_area = { }
-dagestan_area = { }
-dakota_area = { }
-damot_area = { }
-darfur_central_sahara_area = { }
-delaware_valley_area = { }
-delta_area = { }
-dendi_area = { }
-denmark_area = { }
-denmark_strait_area = { }
-desh_area = { }
-dhofar_area = { }
-diamantina_area = { }
-djerba_area = { }
-dominica_area = { }
-dongola_area = { }
-dulkadir_area = { }
-durango_area = { }
-east_adriatic_coast_area = { }
-east_alaska_area = { }
-east_anglia_area = { }
-east_azbin_area = { }
-east_bavaria_area = { }
-east_bengal_area = { }
-east_china_sea_area = { }
-east_cuba_area = { }
-east_dniepr_area = { }
-east_heilongjiang_area = { }
-east_java_area = { }
-east_midlands_area = { }
-east_pacific_ocean_area = { }
-east_prussia_area = { }
-east_yucatan_area = { }
-eastern_australia_area = { }
-eastern_chubu_area = { }
-eastern_indian_ocean_area = { }
-eastern_kanto_area = { }
-eastern_korea_area = { }
-eastern_maine_area = { }
-eastern_mediterrenean_area = { }
-eastern_mexico_area = { }
-eastern_polynesia_area = { }
-emilia_romagna_area = { }
-english_channel_area = { }
-erzgebirge_area = { }
-erzurum_area = { }
-estonia_ingria_area = { }
-extremadura_area = { }
-farsistan_area = { }
-ferghana_area = { }
-fezzan_area = { }
-fiji_area = { }
-finland_area = { }
-flanders_area = { }
-florida_area = { }
-franconia_area = { }
-frisia_area = { }
-fujian_area = { }
-furdan_area = { }
-futa_jallon_area = { }
-galich_area = { }
-galicia_area = { }
-gansu_area = { }
-garjat_area = { }
-gaur_area = { }
-germiyan_area = { }
-ghor_area = { }
-gird_area = { }
-goias_area = { }
-golconda_area = { }
-gondwana_area = { }
-gotaland_area = { }
-gran_chichimeca_area = { }
-grao_para_area = { }
-great_australian_bight_area = { }
-great_valley_area = { }
-great_woods_area = { }
-greater_antilles_area = { }
-greenland_area = { }
-guanajuato_area = { }
-guangdong_area = { }
-guangxi_area = { }
-guapore_area = { }
-guatemala_area = { }
-guatemala_lowlands_area = { }
-guerrero_area = { }
-guinea_coast_area = { }
-gulf_of_alaska_area = { }
-gulf_of_arabia_area = { }
-gulf_of_guinea_area = { }
-gulf_of_guinea_sea_area = { }
-gulf_of_mexico_area = { }
-gulf_of_panama_area = { }
-gulf_of_st_lawrence_area = { }
-gulf_stream_area = { }
-guyana_area = { }
-guyenne_area = { }
-hadiya_area = { }
-hadramut_area = { }
-hamgyeong_area = { }
-hausa_area = { }
-hautes_plaines_area = { }
-hebei_area = { }
-hecate_strait_area = { }
-heilongjiang_area = { }
-henan_area = { }
-herat_area = { }
-hesse_area = { }
-high_plains_area = { }
-highlands_area = { }
-himalayan_hills_area = { }
-hinter_pommern_area = { }
-hispaniola_area = { }
-hokkaido_area = { }
-hokuriku_area = { }
-holland_area = { }
-holstein_area = { }
-home_counties_area = { }
-honduras_area = { }
-huanuco_area = { }
-huasteca_area = { }
-hudavendigar_area = { }
-hudson_bay_area = { }
-hudson_bay_sea_area = { }
-hudson_valley_area = { }
-huguang_area = { }
-hunan_area = { }
-huronia_area = { }
-ifat_area = { }
-ilan_hala_area = { }
-ile_de_france_area = { }
-illawara_area = { }
-illinois_country_area = { }
-imereti_area = { }
-indian_ocean_islands_area = { }
-inner_austria_area = { }
-inner_mongolia_area = { }
-inner_ontario_area = { }
-interior_plateau_area = { }
-iowa_area = { }
-iquitos_area = { }
-iraq_arabi_area = { }
-iraq_e_ajam_area = { }
-irkutsk_area = { }
-iroquoisia_area = { }
-isfahan_area = { }
-ishim_area = { }
-jaipur_area = { }
-jalisco_area = { }
-jambi_area = { }
-james_bay_area = { }
-jangladesh_area = { }
-java_sea_area = { }
-jenne_area = { }
-jetysuu_area = { }
-jharkhand_area = { }
-jiangsu_area = { }
-jiangxi_area = { }
-jilin_area = { }
-johor_area = { }
-jolof_area = { }
-jubba_area = { }
-jujuy_area = { }
-jutland_area = { }
-kabulistan_area = { }
-kabylia_area = { }
-kachin_area = { }
-kalat_area = { }
-kalimantan_area = { }
-kama_area = { }
-kamchatka_area = { }
-kanara_area = { }
-kanem_area = { }
-kansas_area = { }
-kanto_area = { }
-kara_area = { }
-karaman_area = { }
-karelia_area = { }
-karenni_area = { }
-kartli_kakheti_area = { }
-kasai_area = { }
-kashgaria_area = { }
-kashmir_area = { }
-kastamonu_area = { }
-katanga_area = { }
-katehar_area = { }
-katsina_area = { }
-kattegat_area = { }
-kazakhstan_area = { }
-kazan_area = { }
-kentucky_area = { }
-kenya_area = { }
-kerman_area = { }
-kham_area = { }
-khandesh_area = { }
-khiva_area = { }
-khorat_area = { }
-khuzestan_area = { }
-kinai_area = { }
-kingdom_of_the_isles_area = { }
-kolyma_area = { }
-kong_area = { }
-kongo_area = { }
-kongu_area = { }
-konkan_area = { }
-kuntisuyu_area = { }
-kurdufan_area = { }
-kutai_area = { }
-kuyavia_area = { }
-kyushu_area = { }
-kyzylkum_area = { }
-labrador_area = { }
-lahore_area = { }
-lake_superior_area = { }
-languedoc_area = { }
-lanka_area = { }
-laponia_area = { }
-laurentian_area = { }
-lazio_area = { }
-leeward_islands_area = { }
-leinster_area = { }
-leon_area = { }
-lesser_sunda_islands_area = { }
-liaoning_area = { }
-liguria_area = { }
-limpopo_area = { }
-lithuania_area = { }
-livonia_area = { }
-llano_estacado_area = { }
-loire_area = { }
-lombardy_area = { }
-lorraine_area = { }
-lower_acadia_area = { }
-lower_andalucia_area = { }
-lower_bavaria_area = { }
-lower_burma_area = { }
-lower_canada_area = { }
-lower_doab_area = { }
-lower_don_area = { }
-lower_louisiana_area = { }
-lower_niger_area = { }
-lower_nubia_area = { }
-lower_plains_area = { }
-lower_rhineland_area = { }
-lower_saxony_area = { }
-lower_swabia_area = { }
-lower_volta_area = { }
-lower_yik_area = { }
-lower_zambezi_area = { }
-lowlands_area = { }
-luba_area = { }
-lucayan_area = { }
-luristan_area = { }
-lusatia_area = { }
-luzon_area = { }
-macaronesia_area = { }
-macedonia_area = { }
-madagascar_highlands_area = { }
-madura_area = { }
-mahra_area = { }
-maidan_area = { }
-maine_area = { }
-majarteen_area = { }
-makassar_area = { }
-makran_area = { }
-malabar_area = { }
-malacca_area = { }
-malaya_area = { }
-malopolska_area = { }
-malwa_area = { }
-manding_area = { }
-manitoba_area = { }
-maracaibo_area = { }
-maranhao_area = { }
-marrekesh_area = { }
-marwar_area = { }
-maryland_area = { }
-mascarenes_area = { }
-mascat_area = { }
-mashhad_area = { }
-massachusetts_bay_area = { }
-massif_central_area = { }
-massina_area = { }
-matamba_area = { }
-mato_grosso_area = { }
-mazovia_area = { }
-mecca_area = { }
-mecklenburg_area = { }
-medina_area = { }
-mekong_area = { }
-melanesia_area = { }
-merv_area = { }
-mewar_area = { }
-mexico_area = { }
-miami_river_area = { }
-michigan_area = { }
-michoacan_area = { }
-micronesia_area = { }
-minangkabau_area = { }
-minas_gerais_area = { }
-mindanao_area = { }
-minnessota_area = { }
-minsk_area = { }
-misiones_area = { }
-mississippi_area = { }
-mississippi_plain_area = { }
-mithila_area = { }
-mittelmark_area = { }
-mixteca_area = { }
-mogadishu_area = { }
-mogostan_area = { }
-moldavia_area = { }
-molluca_area = { }
-mombasa_area = { }
-moravia_area = { }
-morea_area = { }
-moscow_area = { }
-moxos_area = { }
-mozambique_area = { }
-multan_area = { }
-munster_area = { }
-murray_river_area = { }
-mysore_area = { }
-nafud_area = { }
-naga_hills_area = { }
-naples_area = { }
-nayarit_area = { }
-nehuenken_area = { }
-nepal_area = { }
-neumark_area = { }
-new_mexico_area = { }
-new_york_area = { }
-newfoundland_area = { }
-ngari_area = { }
-ngonde_area = { }
-nicaragua_area = { }
-niger_bend_area = { }
-ningguta_area = { }
-nogai_area = { }
-normandy_area = { }
-norrland_area = { }
-north_atlantic_area = { }
-north_bengal_area = { }
-north_brabant_area = { }
-north_carnatic_area = { }
-north_florida_area = { }
-north_henan_area = { }
-north_kurdistan_area = { }
-north_laos_area = { }
-north_malaya_area = { }
-north_pacific_area = { }
-north_pacific_coast_area = { }
-north_queensland_area = { }
-north_rhine_area = { }
-north_saharan_area = { }
-north_sea_area = { }
-north_sumatra_area = { }
-north_tenasserim_area = { }
-north_westphalia_area = { }
-northeast_mexico_area = { }
-northern_australia_area = { }
-northern_california_area = { }
-northern_chile_area = { }
-northern_greece_area = { }
-northern_morocco_area = { }
-northern_polynesia_area = { }
-northern_saxony_area = { }
-northern_sindh_area = { }
-northern_swahili_coast_area = { }
-northern_thai_area = { }
-norwegian_sea_area = { }
-notre_dame_mountains_area = { }
-novgorod_area = { }
-oaxaca_area = { }
-ob_area = { }
-ofaie_area = { }
-ogaden_area = { }
-ohio_country_area = { }
-oka_area = { }
-okhotsk_area = { }
-oman_area = { }
-ordos_area = { }
-oregon_area = { }
-orissa_area = { }
-orleans_area = { }
-ostra_svealand_area = { }
-ottawa_valley_area = { }
-oudh_area = { }
-ouled_nail_area = { }
-outer_mongolia_area = { }
-ozarks_area = { }
-palatinate_area = { }
-palawan_area = { }
-palestine_area = { }
-panama_area = { }
-papua_area = { }
-paraguay_area = { }
-patagonia_area = { }
-patan_area = { }
-pecos_area = { }
-perm_area = { }
-pernambuco_area = { }
-persian_gulf_area = { }
-philipine_sea_area = { }
-piaui_area = { }
-picardy_area = { }
-piedmont_area = { }
-piedmont_north_america_area = { }
-pilbara_area = { }
-pirate_coast_area = { }
-po_valley_area = { }
-podlasie_area = { }
-podolia_volhynia_area = { }
-poitou_area = { }
-polynesia_area = { }
-polynesian_triangle_area = { }
-pomor_area = { }
-pontal_area = { }
-popayan_area = { }
-potosi_area = { }
-prairies_area = { }
-pripyat_area = { }
-provence_area = { }
-pskov_area = { }
-puebla_area = { }
-purvanchal_area = { }
-pyongan_area = { }
-pyrenees_area = { }
-qasim_area = { }
-quelimane_area = { }
-quito_area = { }
-raichur_doab_area = { }
-rascia_area = { }
-rayalaseema_area = { }
-red_river_area = { }
-red_river_delta_area = { }
-red_ruthenia_area = { }
-red_sea_area = { }
-red_sea_coast_area = { }
-rio_de_janeiro_area = { }
-rio_grande_area = { }
-rio_grande_do_sol_area = { }
-romandie_area = { }
-rum_area = { }
-ruvuma_area = { }
-rwanda_area = { }
-ryazan_area = { }
-sabah_area = { }
-said_area = { }
-saigoku_area = { }
-sakalava_area = { }
-sakha_area = { }
-sakhalin_area = { }
-salish_sea_area = { }
-samara_area = { }
-samogitia_area = { }
-samtskhe_area = { }
-sandomierz_area = { }
-sanindo_area = { }
-sankuru_area = { }
-sao_francisco_area = { }
-sao_paolo_area = { }
-sao_tome_area = { }
-saratov_area = { }
-sargasso_sea_area = { }
-saskatchewan_area = { }
-saurashtra_area = { }
-savoy_dauphine_area = { }
-scottish_marches_area = { }
-sea_of_grau_area = { }
-sea_of_japan_area = { }
-sea_of_labrador_area = { }
-sea_of_okhotsk_area = { }
-sennar_area = { }
-serbia_area = { }
-shaanxi_area = { }
-shahrizor_area = { }
-shan_hill_area = { }
-shandong_area = { }
-shanshan_area = { }
-shanxi_area = { }
-shewa_area = { }
-shikoku_area = { }
-shire_area = { }
-shirvan_area = { }
-sichuan_area = { }
-sicily_area = { }
-silesia_area = { }
-silistria_area = { }
-sind_sagar_area = { }
-sindh_area = { }
-sirhind_area = { }
-sistan_area = { }
-skaneland_area = { }
-skeleton_coast_area = { }
-slavonia_area = { }
-sloboda_ukraine_area = { }
-slovakia_area = { }
-smolensk_area = { }
-snake_river_area = { }
-somaliland_area = { }
-sonora_area = { }
-south_african_plateau_area = { }
-south_anhui_area = { }
-south_appalachia_area = { }
-south_atlantic_area = { }
-south_atlantic_islands_area = { }
-south_carnatic_area = { }
-south_carolina_area = { }
-south_carolina_piedmont_area = { }
-south_china_sea_area = { }
-south_dakota_area = { }
-south_hebei_area = { }
-south_indian_ocean_area = { }
-south_iroquoisia_area = { }
-south_jiangsu_area = { }
-south_korea_area = { }
-south_lanka_area = { }
-south_pacific_area = { }
-south_queensland_area = { }
-south_saxony_area = { }
-south_sulawesi_area = { }
-south_sumatra_area = { }
-southern_australia_area = { }
-southern_chile_area = { }
-southern_ethiopia_area = { }
-southern_illinois_area = { }
-southern_luzon_area = { }
-southern_morocco_area = { }
-southern_pampas_area = { }
-southern_transylvania_area = { }
-spice_islands_area = { }
-st_john_valley_area = { }
-straits_of_georgia_area = { }
-subarctic_islands_area = { }
-sukhothai_area = { }
-sulawesi_area = { }
-surabaya_area = { }
-suriname_area = { }
-sus_area = { }
-susquehanna_area = { }
-suzdal_area = { }
-svealand_area = { }
-swahili_coast_sea_area = { }
-switzerland_area = { }
-syr_darya_area = { }
-syria_area = { }
-syrian_desert_area = { }
-tabarestan_area = { }
-tabriz_area = { }
-tabuk_area = { }
-tafilalt_area = { }
-taiwan_area = { }
-tambov_area = { }
-tanjore_area = { }
-tannu_uriankhai_area = { }
-tanzania_area = { }
-tapti_area = { }
-tarim_basin_area = { }
-tasman_sea_area = { }
-tasmania_area = { }
-tay_nguyen_area = { }
-te_ika_a_maui_hauauru_area = { }
-te_ika_a_maui_waho_area = { }
-te_waipounamu_area = { }
-tekrur_area = { }
-telingana_area = { }
-tenasserim_area = { }
-termez_area = { }
-texas_area = { }
-texas_plains_area = { }
-thohoku_area = { }
-thrace_area = { }
-thuringia_area = { }
-tierra_caliente_area = { }
-tigray_area = { }
-tihama_al_yemen_area = { }
-timor_area = { }
-tirol_area = { }
-toledo_area = { }
-top_end_area = { }
-trans_jordan_area = { }
-transcaspia_area = { }
-transdanubia_area = { }
-transoxiana_area = { }
-transvaal_area = { }
-transylvania_area = { }
-tripolitania_area = { }
-tripura_area = { }
-trois_rivieres_area = { }
-tsang_area = { }
-tucuman_area = { }
-tunguska_area = { }
-tunisia_area = { }
-turpan_kumul_area = { }
-tuscany_area = { }
-tver_area = { }
-ucayali_area = { }
-uganda_area = { }
-uliastai_area = { }
-ulster_area = { }
-upper_acadia_area = { }
-upper_american_georgia_area = { }
-upper_andalucia_area = { }
-upper_bavaria_area = { }
-upper_burma_area = { }
-upper_canada_area = { }
-upper_doab_area = { }
-upper_franconia_area = { }
-upper_guyana_area = { }
-upper_louisiana_area = { }
-upper_mahanadi_area = { }
-upper_missouri_area = { }
-upper_nubia_area = { }
-upper_ontario_area = { }
-upper_rhineland_area = { }
-upper_swabia_area = { }
-upper_volta_area = { }
-upper_yemen_area = { }
-upper_zambezi_area = { }
-ural_area = { }
-uticulo_makuana_area = { }
-utsang_area = { }
-valencia_area = { }
-vastra_gotaland_area = { }
-venetia_area = { }
-venezuela_area = { }
-vientiane_area = { }
-vietnam_area = { }
-visayas_area = { }
-vladimir_area = { }
-vogelkop_area = { }
-volga_area = { }
-volhynia_area = { }
-vologda_area = { }
-vorpommern_area = { }
-vostani_area = { }
-wales_area = { }
-wallachia_area = { }
-wallonia_area = { }
-weser_area = { }
-wessex_area = { }
-west_africa_coast_area = { }
-west_african_coast_sea_area = { }
-west_bengal_area = { }
-west_burgundy_area = { }
-west_dniepr_area = { }
-west_florida_area = { }
-west_gansu_area = { }
-west_guangdong_area = { }
-west_java_area = { }
-west_micronesia_area = { }
-west_midlands_area = { }
-west_mindanao_area = { }
-west_prussia_area = { }
-west_sao_paolo_area = { }
-western_australia_area = { }
-western_indian_ocean_area = { }
-western_kentucky_area = { }
-western_korea_area = { }
-western_mediterrenean_area = { }
-western_morocco_area = { }
-western_sahara_area = { }
-western_sicily_area = { }
-westphalia_area = { }
-westsylvania_area = { }
-white_ruthenia_area = { }
-white_sea_area = { }
-wielkopolska_area = { }
-windward_islands_area = { }
-wisconsin_area = { }
-xilin_gol_area = { }
-yakutia_area = { }
-yamamah_area = { }
-yaroslavl_area = { }
-yedisan_area = { }
-yemen_area = { }
-yorkshire_area = { }
-yrtesh_area = { }
-yucatan_area = { }
-yun_gui_area = { }
-yun_gui_borderland_area = { }
-zacatecas_area = { }
-zambia_area = { }
-zaporizhia_area = { }
-zazzau_area = { }
-zhejiang_area = { }
-zimbabwe_area = { }
-zungaria_area = { }
+adamawa_plateau_area = {}
+aegean_archipelago_area = {}
+ahmedabad_area = {}
+ahmednagar_area = {}
+ajuuran_area = {}
+al_jazira_area = {}
+al_wahat_area = {}
+alabama_area = {}
+alaska_area = {}
+albania_area = {}
+alentejo_area = {}
+aleppo_area = {}
+alfold_area = {}
+algiers_area = {}
+alsace_area = {}
+altai_sayan_area = {}
+amapa_area = {}
+amazon_area = {}
+amdo_area = {}
+american_georgia_area = {}
+andaman_sea_area = {}
+andhra_area = {}
+angkor_area = {}
+angola_namibia_area = {}
+anhui_area = {}
+ankara_area = {}
+antisuyu_area = {}
+apacheria_area = {}
+appalachia_area = {}
+apulia_area = {}
+aqmola_area = {}
+arabian_sea_area = {}
+aragon_area = {}
+arakan_area = {}
+argentine_sea_area = {}
+arizona_area = {}
+arkhangelsk_area = {}
+armenia_area = {}
+arys_area = {}
+asir_area = {}
+assam_area = {}
+assiniboia_area = {}
+astrakhan_area = {}
+asturias_area = {}
+atacora_oueme_area = {}
+athabasca_area = {}
+aussa_area = {}
+austria_proper_area = {}
+aydin_area = {}
+azbin_area = {}
+azerbaijan_area = {}
+azov_area = {}
+badlands_area = {}
+baghelkhand_area = {}
+baghena_area = {}
+bahama_channel_area = {}
+bahari_area = {}
+bahia_area = {}
+bahia_blanca_area = {}
+bahrain_area = {}
+baisi_rajya_area = {}
+baja_california_area = {}
+balchasj_area = {}
+baleares_area = {}
+balkh_area = {}
+baltic_area = {}
+banda_arafura_seas_area = {}
+banda_oriental_area = {}
+banjar_area = {}
+banten_area = {}
+barbary_coast_area = {}
+bashkiria_area = {}
+basra_area = {}
+batak_area = {}
+bay_of_bengal_area = {}
+bay_of_biscay_area = {}
+beieras_area = {}
+beloozero_area = {}
+beni_area = {}
+benin_area = {}
+berar_area = {}
+berring_sea_area = {}
+betsimasaraka_area = {}
+bhutan_area = {}
+bihar_area = {}
+birjand_area = {}
+black_sea_area = {}
+bogota_area = {}
+bohemia_area = {}
+bornu_area = {}
+bosnia_area = {}
+bothnia_area = {}
+bourgogne_area = {}
+brabant_area = {}
+braunschweig_area = {}
+brittany_area = {}
+brunei_area = {}
+buenos_aires_area = {}
+buha_area = {}
+bulgaria_area = {}
+bundelkhand_area = {}
+bunyoro_area = {}
+buryatia_area = {}
+butua_area = {}
+buzinza_area = {}
+cajamarca_area = {}
+calabria_area = {}
+california_area = {}
+cambodia_area = {}
+campeche_area = {}
+cap_verde_area = {}
+cape_of_good_hope_area = {}
+cape_of_storms_area = {}
+caribbean_sea_area = {}
+carinthia_area = {}
+carolinas_area = {}
+castille_area = {}
+catalonia_area = {}
+ceara_area = {}
+celebes_sea_area = {}
+celtic_sea_area = {}
+central_burma_area = {}
+central_chile_area = {}
+central_ethiopia_area = {}
+central_heilongjiang_area = {}
+central_italy_area = {}
+central_java_area = {}
+central_jilin_area = {}
+central_llanos_area = {}
+central_mongolia_area = {}
+central_plains_area = {}
+central_poland_area = {}
+central_siberia_area = {}
+central_sumatra_area = {}
+central_swahili_coast_area = {}
+central_thai_area = {}
+central_valley_area = {}
+chaco_area = {}
+chahar_area = {}
+champa_area = {}
+champagne_area = {}
+champasak_area = {}
+chernigov_area = {}
+chesapeake_area = {}
+chiapas_area = {}
+chihuahua_area = {}
+chilean_sea_area = {}
+chimor_area = {}
+chindwin_area = {}
+choctaw_area = {}
+chokwe_area = {}
+chuanbei_area = {}
+chuannan_area = {}
+chubu_area = {}
+cicigar_area = {}
+circassia_area = {}
+coast_of_brazil_sea_area = {}
+coast_of_guyana_area = {}
+coastal_prarie_area = {}
+colombian_amazonas_area = {}
+colorado_plateau_area = {}
+columbia_river_area = {}
+connacht_area = {}
+connecticut_valley_area = {}
+coquivacoa_area = {}
+coral_sea_area = {}
+cordillera_occidental_area = {}
+corsica_sardinia_area = {}
+costa_rica_area = {}
+cote_nord_area = {}
+crimea_area = {}
+croatia_area = {}
+cuba_area = {}
+cukurova_area = {}
+curonia_area = {}
+cuyo_area = {}
+cyrenaica_area = {}
+dagestan_area = {}
+dakota_area = {}
+damot_area = {}
+darfur_central_sahara_area = {}
+delaware_valley_area = {}
+delta_area = {}
+dendi_area = {}
+denmark_area = {}
+denmark_strait_area = {}
+desh_area = {}
+dhofar_area = {}
+diamantina_area = {}
+djerba_area = {}
+dominica_area = {}
+dongola_area = {}
+dulkadir_area = {}
+durango_area = {}
+east_adriatic_coast_area = {}
+east_alaska_area = {}
+east_anglia_area = {}
+east_azbin_area = {}
+east_bavaria_area = {}
+east_bengal_area = {}
+east_china_sea_area = {}
+east_cuba_area = {}
+east_dniepr_area = {}
+east_heilongjiang_area = {}
+east_java_area = {}
+east_midlands_area = {}
+east_pacific_ocean_area = {}
+east_prussia_area = {}
+east_yucatan_area = {}
+eastern_australia_area = {}
+eastern_chubu_area = {}
+eastern_indian_ocean_area = {}
+eastern_kanto_area = {}
+eastern_korea_area = {}
+eastern_maine_area = {}
+eastern_mediterrenean_area = {}
+eastern_mexico_area = {}
+eastern_polynesia_area = {}
+emilia_romagna_area = {}
+english_channel_area = {}
+erzgebirge_area = {}
+erzurum_area = {}
+estonia_ingria_area = {}
+extremadura_area = {}
+farsistan_area = {}
+ferghana_area = {}
+fezzan_area = {}
+fiji_area = {}
+finland_area = {}
+flanders_area = {}
+florida_area = {}
+franconia_area = {}
+frisia_area = {}
+fujian_area = {}
+furdan_area = {}
+futa_jallon_area = {}
+galich_area = {}
+galicia_area = {}
+gansu_area = {}
+garjat_area = {}
+gaur_area = {}
+germiyan_area = {}
+ghor_area = {}
+gird_area = {}
+goias_area = {}
+golconda_area = {}
+gondwana_area = {}
+gotaland_area = {}
+gran_chichimeca_area = {}
+grao_para_area = {}
+great_australian_bight_area = {}
+great_valley_area = {}
+great_woods_area = {}
+greater_antilles_area = {}
+greenland_area = {}
+guanajuato_area = {}
+guangdong_area = {}
+guangxi_area = {}
+guapore_area = {}
+guatemala_area = {}
+guatemala_lowlands_area = {}
+guerrero_area = {}
+guinea_coast_area = {}
+gulf_of_alaska_area = {}
+gulf_of_arabia_area = {}
+gulf_of_guinea_area = {}
+gulf_of_guinea_sea_area = {}
+gulf_of_mexico_area = {}
+gulf_of_panama_area = {}
+gulf_of_st_lawrence_area = {}
+gulf_stream_area = {}
+guyana_area = {}
+guyenne_area = {}
+hadiya_area = {}
+hadramut_area = {}
+hamgyeong_area = {}
+hausa_area = {}
+hautes_plaines_area = {}
+hebei_area = {}
+hecate_strait_area = {}
+heilongjiang_area = {}
+henan_area = {}
+herat_area = {}
+hesse_area = {}
+high_plains_area = {}
+highlands_area = {}
+himalayan_hills_area = {}
+hinter_pommern_area = {}
+hispaniola_area = {}
+hokkaido_area = {}
+hokuriku_area = {}
+holland_area = {}
+holstein_area = {}
+home_counties_area = {}
+honduras_area = {}
+huanuco_area = {}
+huasteca_area = {}
+hudavendigar_area = {}
+hudson_bay_area = {}
+hudson_bay_sea_area = {}
+hudson_valley_area = {}
+huguang_area = {}
+hunan_area = {}
+huronia_area = {}
+ifat_area = {}
+ilan_hala_area = {}
+ile_de_france_area = {}
+illawara_area = {}
+illinois_country_area = {}
+imereti_area = {}
+indian_ocean_islands_area = {}
+inner_austria_area = {}
+inner_mongolia_area = {}
+inner_ontario_area = {}
+interior_plateau_area = {}
+iowa_area = {}
+iquitos_area = {}
+iraq_arabi_area = {}
+iraq_e_ajam_area = {}
+irkutsk_area = {}
+iroquoisia_area = {}
+isfahan_area = {}
+ishim_area = {}
+jaipur_area = {}
+jalisco_area = {}
+jambi_area = {}
+james_bay_area = {}
+jangladesh_area = {}
+java_sea_area = {}
+jenne_area = {}
+jetysuu_area = {}
+jharkhand_area = {}
+jiangsu_area = {}
+jiangxi_area = {}
+jilin_area = {}
+johor_area = {}
+jolof_area = {}
+jubba_area = {}
+jujuy_area = {}
+jutland_area = {}
+kabulistan_area = {}
+kabylia_area = {}
+kachin_area = {}
+kalat_area = {}
+kalimantan_area = {}
+kama_area = {}
+kamchatka_area = {}
+kanara_area = {}
+kanem_area = {}
+kansas_area = {}
+kanto_area = {}
+kara_area = {}
+karaman_area = {}
+karelia_area = {}
+karenni_area = {}
+kartli_kakheti_area = {}
+kasai_area = {}
+kashgaria_area = {}
+kashmir_area = {}
+kastamonu_area = {}
+katanga_area = {}
+katehar_area = {}
+katsina_area = {}
+kattegat_area = {}
+kazakhstan_area = {}
+kazan_area = {}
+kentucky_area = {}
+kenya_area = {}
+kerman_area = {}
+kham_area = {}
+khandesh_area = {}
+khiva_area = {}
+khorat_area = {}
+khuzestan_area = {}
+kinai_area = {}
+kingdom_of_the_isles_area = {}
+kolyma_area = {}
+kong_area = {}
+kongo_area = {}
+kongu_area = {}
+konkan_area = {}
+kuntisuyu_area = {}
+kurdufan_area = {}
+kutai_area = {}
+kuyavia_area = {}
+kyushu_area = {}
+kyzylkum_area = {}
+labrador_area = {}
+lahore_area = {}
+lake_superior_area = {}
+languedoc_area = {}
+lanka_area = {}
+laponia_area = {}
+laurentian_area = {}
+lazio_area = {}
+leeward_islands_area = {}
+leinster_area = {}
+leon_area = {}
+lesser_sunda_islands_area = {}
+liaoning_area = {}
+liguria_area = {}
+limpopo_area = {}
+lithuania_area = {}
+livonia_area = {}
+llano_estacado_area = {}
+loire_area = {}
+lombardy_area = {}
+lorraine_area = {}
+lower_acadia_area = {}
+lower_andalucia_area = {}
+lower_bavaria_area = {}
+lower_burma_area = {}
+lower_canada_area = {}
+lower_doab_area = {}
+lower_don_area = {}
+lower_louisiana_area = {}
+lower_niger_area = {}
+lower_nubia_area = {}
+lower_plains_area = {}
+lower_rhineland_area = {}
+lower_saxony_area = {}
+lower_swabia_area = {}
+lower_volta_area = {}
+lower_yik_area = {}
+lower_zambezi_area = {}
+lowlands_area = {}
+luba_area = {}
+lucayan_area = {}
+luristan_area = {}
+lusatia_area = {}
+luzon_area = {}
+macaronesia_area = {}
+macedonia_area = {}
+madagascar_highlands_area = {}
+madura_area = {}
+mahra_area = {}
+maidan_area = {}
+maine_area = {}
+majarteen_area = {}
+makassar_area = {}
+makran_area = {}
+malabar_area = {}
+malacca_area = {}
+malaya_area = {}
+malopolska_area = {}
+malwa_area = {}
+manding_area = {}
+manitoba_area = {}
+maracaibo_area = {}
+maranhao_area = {}
+marrekesh_area = {}
+marwar_area = {}
+maryland_area = {}
+mascarenes_area = {}
+mascat_area = {}
+mashhad_area = {}
+massachusetts_bay_area = {}
+massif_central_area = {}
+massina_area = {}
+matamba_area = {}
+mato_grosso_area = {}
+mazovia_area = {}
+mecca_area = {}
+mecklenburg_area = {}
+medina_area = {}
+mekong_area = {}
+melanesia_area = {}
+merv_area = {}
+mewar_area = {}
+mexico_area = {}
+miami_river_area = {}
+michigan_area = {}
+michoacan_area = {}
+micronesia_area = {}
+minangkabau_area = {}
+minas_gerais_area = {}
+mindanao_area = {}
+minnessota_area = {}
+minsk_area = {}
+misiones_area = {}
+mississippi_area = {}
+mississippi_plain_area = {}
+mithila_area = {}
+mittelmark_area = {}
+mixteca_area = {}
+mogadishu_area = {}
+mogostan_area = {}
+moldavia_area = {}
+molluca_area = {}
+mombasa_area = {}
+moravia_area = {}
+morea_area = {}
+moscow_area = {}
+moxos_area = {}
+mozambique_area = {}
+multan_area = {}
+munster_area = {}
+murray_river_area = {}
+mysore_area = {}
+nafud_area = {}
+naga_hills_area = {}
+naples_area = {}
+nayarit_area = {}
+nehuenken_area = {}
+nepal_area = {}
+neumark_area = {}
+new_mexico_area = {}
+new_york_area = {}
+newfoundland_area = {}
+ngari_area = {}
+ngonde_area = {}
+nicaragua_area = {}
+niger_bend_area = {}
+ningguta_area = {}
+nogai_area = {}
+normandy_area = {}
+norrland_area = {}
+north_atlantic_area = {}
+north_bengal_area = {}
+north_brabant_area = {}
+north_carnatic_area = {}
+north_florida_area = {}
+north_henan_area = {}
+north_kurdistan_area = {}
+north_laos_area = {}
+north_malaya_area = {}
+north_pacific_area = {}
+north_pacific_coast_area = {}
+north_queensland_area = {}
+north_rhine_area = {}
+north_saharan_area = {}
+north_sea_area = {}
+north_sumatra_area = {}
+north_tenasserim_area = {}
+north_westphalia_area = {}
+northeast_mexico_area = {}
+northern_australia_area = {}
+northern_california_area = {}
+northern_chile_area = {}
+northern_greece_area = {}
+northern_morocco_area = {}
+northern_polynesia_area = {}
+northern_saxony_area = {}
+northern_sindh_area = {}
+northern_swahili_coast_area = {}
+northern_thai_area = {}
+norwegian_sea_area = {}
+notre_dame_mountains_area = {}
+novgorod_area = {}
+oaxaca_area = {}
+ob_area = {}
+ofaie_area = {}
+ogaden_area = {}
+ohio_country_area = {}
+oka_area = {}
+okhotsk_area = {}
+oman_area = {}
+ordos_area = {}
+oregon_area = {}
+orissa_area = {}
+orleans_area = {}
+ostra_svealand_area = {}
+ottawa_valley_area = {}
+oudh_area = {}
+ouled_nail_area = {}
+outer_mongolia_area = {}
+ozarks_area = {}
+palatinate_area = {}
+palawan_area = {}
+palestine_area = {}
+panama_area = {}
+papua_area = {}
+paraguay_area = {}
+patagonia_area = {}
+patan_area = {}
+pecos_area = {}
+perm_area = {}
+pernambuco_area = {}
+persian_gulf_area = {}
+philipine_sea_area = {}
+piaui_area = {}
+picardy_area = {}
+piedmont_area = {}
+piedmont_north_america_area = {}
+pilbara_area = {}
+pirate_coast_area = {}
+po_valley_area = {}
+podlasie_area = {}
+podolia_volhynia_area = {}
+poitou_area = {}
+polynesia_area = {}
+polynesian_triangle_area = {}
+pomor_area = {}
+pontal_area = {}
+popayan_area = {}
+potosi_area = {}
+prairies_area = {}
+pripyat_area = {}
+provence_area = {}
+pskov_area = {}
+puebla_area = {}
+purvanchal_area = {}
+pyongan_area = {}
+pyrenees_area = {}
+qasim_area = {}
+quelimane_area = {}
+quito_area = {}
+raichur_doab_area = {}
+rascia_area = {}
+rayalaseema_area = {}
+red_river_area = {}
+red_river_delta_area = {}
+red_ruthenia_area = {}
+red_sea_area = {}
+red_sea_coast_area = {}
+rio_de_janeiro_area = {}
+rio_grande_area = {}
+rio_grande_do_sol_area = {}
+romandie_area = {}
+rum_area = {}
+ruvuma_area = {}
+rwanda_area = {}
+ryazan_area = {}
+sabah_area = {}
+said_area = {}
+saigoku_area = {}
+sakalava_area = {}
+sakha_area = {}
+sakhalin_area = {}
+salish_sea_area = {}
+samara_area = {}
+samogitia_area = {}
+samtskhe_area = {}
+sandomierz_area = {}
+sanindo_area = {}
+sankuru_area = {}
+sao_francisco_area = {}
+sao_paolo_area = {}
+sao_tome_area = {}
+saratov_area = {}
+sargasso_sea_area = {}
+saskatchewan_area = {}
+saurashtra_area = {}
+savoy_dauphine_area = {}
+scottish_marches_area = {}
+sea_of_grau_area = {}
+sea_of_japan_area = {}
+sea_of_labrador_area = {}
+sea_of_okhotsk_area = {}
+sennar_area = {}
+serbia_area = {}
+shaanxi_area = {}
+shahrizor_area = {}
+shan_hill_area = {}
+shandong_area = {}
+shanshan_area = {}
+shanxi_area = {}
+shewa_area = {}
+shikoku_area = {}
+shire_area = {}
+shirvan_area = {}
+sichuan_area = {}
+sicily_area = {}
+silesia_area = {}
+silistria_area = {}
+sind_sagar_area = {}
+sindh_area = {}
+sirhind_area = {}
+sistan_area = {}
+skaneland_area = {}
+skeleton_coast_area = {}
+slavonia_area = {}
+sloboda_ukraine_area = {}
+slovakia_area = {}
+smolensk_area = {}
+snake_river_area = {}
+somaliland_area = {}
+sonora_area = {}
+south_african_plateau_area = {}
+south_anhui_area = {}
+south_appalachia_area = {}
+south_atlantic_area = {}
+south_atlantic_islands_area = {}
+south_carnatic_area = {}
+south_carolina_area = {}
+south_carolina_piedmont_area = {}
+south_china_sea_area = {}
+south_dakota_area = {}
+south_hebei_area = {}
+south_indian_ocean_area = {}
+south_iroquoisia_area = {}
+south_jiangsu_area = {}
+south_korea_area = {}
+south_lanka_area = {}
+south_pacific_area = {}
+south_queensland_area = {}
+south_saxony_area = {}
+south_sulawesi_area = {}
+south_sumatra_area = {}
+southern_australia_area = {}
+southern_chile_area = {}
+southern_ethiopia_area = {}
+southern_illinois_area = {}
+southern_luzon_area = {}
+southern_morocco_area = {}
+southern_pampas_area = {}
+southern_transylvania_area = {}
+spice_islands_area = {}
+st_john_valley_area = {}
+straits_of_georgia_area = {}
+subarctic_islands_area = {}
+sukhothai_area = {}
+sulawesi_area = {}
+surabaya_area = {}
+suriname_area = {}
+sus_area = {}
+susquehanna_area = {}
+suzdal_area = {}
+svealand_area = {}
+swahili_coast_sea_area = {}
+switzerland_area = {}
+syr_darya_area = {}
+syria_area = {}
+syrian_desert_area = {}
+tabarestan_area = {}
+tabriz_area = {}
+tabuk_area = {}
+tafilalt_area = {}
+taiwan_area = {}
+tambov_area = {}
+tanjore_area = {}
+tannu_uriankhai_area = {}
+tanzania_area = {}
+tapti_area = {}
+tarim_basin_area = {}
+tasman_sea_area = {}
+tasmania_area = {}
+tay_nguyen_area = {}
+te_ika_a_maui_hauauru_area = {}
+te_ika_a_maui_waho_area = {}
+te_waipounamu_area = {}
+tekrur_area = {}
+telingana_area = {}
+tenasserim_area = {}
+termez_area = {}
+texas_area = {}
+texas_plains_area = {}
+thohoku_area = {}
+thrace_area = {}
+thuringia_area = {}
+tierra_caliente_area = {}
+tigray_area = {}
+tihama_al_yemen_area = {}
+timor_area = {}
+tirol_area = {}
+toledo_area = {}
+top_end_area = {}
+trans_jordan_area = {}
+transcaspia_area = {}
+transdanubia_area = {}
+transoxiana_area = {}
+transvaal_area = {}
+transylvania_area = {}
+tripolitania_area = {}
+tripura_area = {}
+trois_rivieres_area = {}
+tsang_area = {}
+tucuman_area = {}
+tunguska_area = {}
+tunisia_area = {}
+turpan_kumul_area = {}
+tuscany_area = {}
+tver_area = {}
+ucayali_area = {}
+uganda_area = {}
+uliastai_area = {}
+ulster_area = {}
+upper_acadia_area = {}
+upper_american_georgia_area = {}
+upper_andalucia_area = {}
+upper_bavaria_area = {}
+upper_burma_area = {}
+upper_canada_area = {}
+upper_doab_area = {}
+upper_franconia_area = {}
+upper_guyana_area = {}
+upper_louisiana_area = {}
+upper_mahanadi_area = {}
+upper_missouri_area = {}
+upper_nubia_area = {}
+upper_ontario_area = {}
+upper_rhineland_area = {}
+upper_swabia_area = {}
+upper_volta_area = {}
+upper_yemen_area = {}
+upper_zambezi_area = {}
+ural_area = {}
+uticulo_makuana_area = {}
+utsang_area = {}
+valencia_area = {}
+vastra_gotaland_area = {}
+venetia_area = {}
+venezuela_area = {}
+vientiane_area = {}
+vietnam_area = {}
+visayas_area = {}
+vladimir_area = {}
+vogelkop_area = {}
+volga_area = {}
+volhynia_area = {}
+vologda_area = {}
+vorpommern_area = {}
+vostani_area = {}
+wales_area = {}
+wallachia_area = {}
+wallonia_area = {}
+weser_area = {}
+wessex_area = {}
+west_africa_coast_area = {}
+west_african_coast_sea_area = {}
+west_bengal_area = {}
+west_burgundy_area = {}
+west_dniepr_area = {}
+west_florida_area = {}
+west_gansu_area = {}
+west_guangdong_area = {}
+west_java_area = {}
+west_micronesia_area = {}
+west_midlands_area = {}
+west_mindanao_area = {}
+west_prussia_area = {}
+west_sao_paolo_area = {}
+western_australia_area = {}
+western_indian_ocean_area = {}
+western_kentucky_area = {}
+western_korea_area = {}
+western_mediterrenean_area = {}
+western_morocco_area = {}
+western_sahara_area = {}
+western_sicily_area = {}
+westphalia_area = {}
+westsylvania_area = {}
+white_ruthenia_area = {}
+white_sea_area = {}
+wielkopolska_area = {}
+windward_islands_area = {}
+wisconsin_area = {}
+xilin_gol_area = {}
+yakutia_area = {}
+yamamah_area = {}
+yaroslavl_area = {}
+yedisan_area = {}
+yemen_area = {}
+yorkshire_area = {}
+yrtesh_area = {}
+yucatan_area = {}
+yun_gui_area = {}
+yun_gui_borderland_area = {}
+zacatecas_area = {}
+zambia_area = {}
+zaporizhia_area = {}
+zazzau_area = {}
+zhejiang_area = {}
+zimbabwe_area = {}
+zungaria_area = {}

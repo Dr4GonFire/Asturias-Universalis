@@ -1,0 +1,24 @@
+#936 - Biedes
+
+owner = LAS
+controller = LAS
+add_core = LAS
+culture = reguerano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = grain
+capital = "Biedes"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = R58
+	controller = R58
+	add_core = R58
+	remove_core = LAS
+}

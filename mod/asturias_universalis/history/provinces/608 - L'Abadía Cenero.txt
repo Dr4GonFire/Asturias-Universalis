@@ -1,0 +1,22 @@
+#608 - L'Abadía Cenero
+
+owner = GIJ
+controller = GIJ
+add_core = GIJ
+culture = gijones
+religion = catholic
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+trade_goods = livestock
+capital = "L'Abadía Cenero"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = J30
+	controller = J30
+	add_core = J30
+	remove_core = GIJ
+}

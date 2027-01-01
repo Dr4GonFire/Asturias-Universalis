@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = saregano
+religion = catholic
+technology_group = western
+capital = 992
+fixed_capital = 992

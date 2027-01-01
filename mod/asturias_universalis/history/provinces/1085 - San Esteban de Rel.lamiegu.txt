@@ -1,0 +1,24 @@
+#1085 - San Esteban de Rel.lamiegu
+
+owner = TIN
+controller = TIN
+add_core = TIN
+culture = tinetense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = chosco
+capital = "San Esteban de Rel.lamiegu"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = U07
+	controller = U07
+	add_core = U07
+	remove_core = TIN
+}

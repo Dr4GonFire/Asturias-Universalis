@@ -1,0 +1,24 @@
+#907 - Folgueras
+
+owner = PRA
+controller = PRA
+add_core = PRA
+culture = praviano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+capital = "Folgueras"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = R29
+	controller = R29
+	add_core = R29
+	remove_core = PRA
+}

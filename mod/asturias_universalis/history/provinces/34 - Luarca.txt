@@ -1,0 +1,16 @@
+#34 - Luarca
+
+owner = VAL
+controller = VAL
+add_core = VAL
+culture = valdesano
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 3
+base_manpower = 3
+trade_goods = fish
+capital = "Luarca"
+is_city = yes
+discovered_by = western
+center_of_trade = 1

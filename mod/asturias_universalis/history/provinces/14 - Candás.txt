@@ -1,0 +1,17 @@
+#14 - Candás
+
+owner = CAE
+controller = CAE
+add_core = CAE
+culture = carrenero
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 3
+base_manpower = 3
+trade_goods = fish
+capital = "Candás"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman

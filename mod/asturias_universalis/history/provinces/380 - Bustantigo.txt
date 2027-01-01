@@ -1,0 +1,22 @@
+#380 - Bustantigo
+
+owner = ALL
+controller = ALL
+add_core = ALL
+culture = allandes
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = gochu
+capital = "Bustantigo"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = G02
+	controller = G02
+	add_core = G02
+	remove_core = ALL
+}

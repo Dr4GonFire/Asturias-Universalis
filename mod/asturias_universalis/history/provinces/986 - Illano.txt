@@ -1,0 +1,22 @@
+#986 - Illano
+
+owner = SAM
+controller = SAM
+add_core = SAM
+culture = sanmartiego
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = iron
+capital = "Illano"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = S08
+	controller = S08
+	add_core = S08
+	remove_core = SAM
+}

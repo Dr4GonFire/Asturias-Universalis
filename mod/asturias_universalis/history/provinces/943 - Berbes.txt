@@ -1,0 +1,22 @@
+#943 - Berbes
+
+owner = RIA
+controller = RIA
+add_core = RIA
+culture = riosellano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = fish
+capital = "Berbes"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = R65
+	controller = R65
+	add_core = R65
+	remove_core = RIA
+}

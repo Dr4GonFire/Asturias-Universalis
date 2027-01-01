@@ -1,0 +1,24 @@
+#444 - Bulnes
+
+owner = CAB
+controller = CAB
+add_core = CAB
+culture = cabraliego
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = cheese
+capital = "Bulnes"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+1445.1.1 = {
+	owner = G66
+	controller = G66
+	add_core = G66
+	remove_core = CAB
+}

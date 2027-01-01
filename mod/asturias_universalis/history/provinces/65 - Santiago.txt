@@ -1,0 +1,17 @@
+#65 - Santiago
+
+owner = SAR
+controller = SAR
+add_core = SAR
+culture = saregano
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = sidra
+capital = "Santiago"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman

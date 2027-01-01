@@ -1,0 +1,22 @@
+#678 - Taladrid
+
+owner = IBI
+controller = IBI
+add_core = IBI
+culture = ibiense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = wine
+capital = "Taladrid"
+is_city = yes
+discovered_by = eastern
+
+1445.1.1 = {
+	owner = P00
+	controller = P00
+	add_core = P00
+	remove_core = IBI
+}

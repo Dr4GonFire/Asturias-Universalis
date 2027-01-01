@@ -1,0 +1,22 @@
+#594 - Soto de Luiña
+
+owner = CUD
+controller = CUD
+add_core = CUD
+culture = cudillerense
+religion = catholic
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = fish
+capital = "Soto de Luiña"
+is_city = yes
+discovered_by = western
+
+1445.1.1 = {
+	owner = J16
+	controller = J16
+	add_core = J16
+	remove_core = CUD
+}

@@ -1,0 +1,19 @@
+#16 - Laspra
+
+owner = CAT
+controller = CAT
+add_core = CAT
+culture = castrillonense
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 4
+base_manpower = 4
+trade_goods = fish
+capital = "Laspra"
+is_city = yes
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+add_province_triggered_modifier = pozo_arnao
