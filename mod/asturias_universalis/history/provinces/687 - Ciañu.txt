@@ -25,3 +25,7 @@ discovered_by = ottoman
 	add_core = P09
 	remove_core = LAN
 }
+
+add_province_triggered_modifier = pozo_maria_luisa
+add_province_triggered_modifier = pozo_samuno
+add_province_triggered_modifier = pozo_san_luis

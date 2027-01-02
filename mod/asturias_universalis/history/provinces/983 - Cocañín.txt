@@ -25,3 +25,5 @@ discovered_by = ottoman
 	add_core = S05
 	remove_core = SAN
 }
+
+add_province_triggered_modifier = pozo_venturo

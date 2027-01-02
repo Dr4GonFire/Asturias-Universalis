@@ -110,7 +110,7 @@ type={
 		name="prerromanico"
 		hidden_on_start=no
 		position={
-			2779.300 0.000 1075.300 
+			2774.400 0.000 1083.600 
 		}
 		rotation={
 			0.000 0.000 0.000 

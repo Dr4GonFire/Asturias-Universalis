@@ -23,3 +23,6 @@ discovered_by = western
 	add_core = P99
 	remove_core = MIE
 }
+
+add_province_triggered_modifier = pozo_san_nicolas_nicolasa
+add_province_triggered_modifier = pozo_llamas

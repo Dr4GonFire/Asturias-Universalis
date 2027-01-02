@@ -25,3 +25,5 @@ discovered_by = ottoman
 	add_core = P15
 	remove_core = LAV
 }
+
+add_province_triggered_modifier = pozo_carrio

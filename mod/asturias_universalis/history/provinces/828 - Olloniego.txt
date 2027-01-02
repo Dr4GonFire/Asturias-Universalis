@@ -20,3 +20,5 @@ discovered_by = western
 	add_core = Q50
 	remove_core = OVI
 }
+
+add_province_triggered_modifier = pozo_olloniego

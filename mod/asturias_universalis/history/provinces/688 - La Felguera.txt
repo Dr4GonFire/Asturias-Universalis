@@ -6,9 +6,9 @@ add_core = LAN
 culture = langreano
 religion = catholic
 hre = no
-base_tax = 1
-base_production = 1
-base_manpower = 1
+base_tax = 5
+base_production = 5
+base_manpower = 4
 trade_goods = steel
 latent_trade_goods = {
 	coal
@@ -29,3 +29,6 @@ add_province_triggered_modifier = felguera_3
 	add_core = P10
 	remove_core = LAN
 }
+
+add_province_triggered_modifier = pozo_candin_i_santa_eulalia
+add_province_triggered_modifier = pozo_candin_ii_llascares

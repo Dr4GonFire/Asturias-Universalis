@@ -23,3 +23,5 @@ discovered_by = western
 	add_core = G30
 	remove_core = ALE
 }
+
+add_province_triggered_modifier = pozo_san_fernando

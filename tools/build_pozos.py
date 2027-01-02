@@ -12,9 +12,62 @@ import csv, pathlib, re, sys, unicodedata
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MOD = ROOT / "mod/asturias_universalis"
 PICTURE = "pozo_candin"
-PROVINCE = {"Langreo": 31, "San Martín del Rey Aurelio": 60, "Laviana": 32, "Mieres": 37, "Aller": 2,
-            "Siero": 66, "Oviedo": 44, "Riosa": 58, "Teverga": 72, "Llanera": 35, "Gijón": 24,
-            "Castrillón": 16, "Cabranes": 9}
+# province of each pozo (its parroquia); where that is not confirmed it stays on the concejo capital
+PROVINCE = {
+    'Candín I (Santa Eulalia)': 688,
+    'Candín II (Lláscares)': 688,
+    'Fondón': 31,
+    'Modesta': 31,
+    'María Luisa': 687,
+    'Samuño': 687,
+    'San Luis': 687,
+    'Mosquitera II (Terrerón)': 691,
+    'La Moral': 31,
+    'Sotón 1': 984,
+    'Sotón 2': 984,
+    'Sorriego': 984,
+    'Entrego (Nespral)': 984,
+    'San Vicente': 984,
+    'Villar (San Mamés)': 60,
+    'Ignacia': 60,
+    'Venturo': 983,
+    'Cerezal (Santa Bárbara)': 60,
+    'Carrio': 693,
+    'San Nicolás (Nicolasa)': 777,
+    'Llamas': 777,
+    'Barredo': 37,
+    'Polio 1': 782,
+    'Polio 2': 782,
+    'Tres Amigos': 782,
+    'Peñón': 37,
+    'Santa Bárbara': 785,
+    'San José': 785,
+    'Espinos': 785,
+    'Fortuna': 785,
+    'La Riquela': 785,
+    'San Inocencio': 775,
+    'San Vicente (Figaredo)': 775,
+    'Santiago': 396,
+    'San Jorge': 396,
+    'San Antonio': 401,
+    'San Fernando': 408,
+    'Pumarabule 1': 1020,
+    'Pumarabule 2': 1020,
+    'Mosquitera I': 66,
+    'Lieres 1': 1009,
+    'Lieres 2': 1009,
+    'Aramil': 995,
+    'Olloniego': 828,
+    'San Julián de Box': 44,
+    'Monsacro': 58,
+    'San Jerónimo': 1053,
+    'Santofirme': 35,
+    'La Camocha 2': 623,
+    'La Camocha 3': 623,
+    'Arnao': 16,
+    'Viñón': 454,
+}
+OLD_PROVINCES = [2, 9, 16, 24, 31, 32, 35, 37, 44, 58, 60, 66, 72]   # concejo capitals, cleared of pozos that moved away
 COST = 1000             # ducats to restore any pozo
 NOTES = {  # CSV note -> (English, Spanish); internal "check this" remarks are left out
     "Closed 2012; also El Cabritu": ("Also known as El Cabritu. Closed in 2012.", "También llamado El Cabritu. Cerrado en 2012."),
@@ -75,7 +128,7 @@ def build_text():
               "# Shown from the start, active once a decision or mission sets the province flag <id>_restored.", ""]
     loc = {"english": ["l_english:"], "spanish": ["l_spanish:"]}
     for r, key in zip(rows, ids):
-        province = PROVINCE[r["Concejo"]]
+        province = PROVINCE[r["Pozo"]]
         script += [f"{key} = {{\t# {r['Concejo']} (province {province})",
                    f"\tpotential = {{ province_id = {province} }}",
                    "\ttrigger = {", "\t\tcustom_trigger_tooltip = {", f"\t\t\ttooltip = {key}_restored_tt",
@@ -102,8 +155,8 @@ def build_text():
     (MOD / "interface/asturias_pozos.gfx").write_text(
         'spriteTypes = {\n\tspriteType = {\n\t\tname = "GFX_%s"\n'
         '\t\ttexturefile = "gfx//interface//ideas_EU4//%s.dds"\n\t\tloadType = "INGAME"\n\t}\n}\n' % (PICTURE, PICTURE))
-    build_decisions([(PROVINCE[r["Concejo"]], key) for r, key in zip(rows, ids)])
-    add_to_history([(PROVINCE[r["Concejo"]], key) for r, key in zip(rows, ids)])
+    build_decisions([(PROVINCE[r["Pozo"]], key) for r, key in zip(rows, ids)])
+    add_to_history([(PROVINCE[r["Pozo"]], key) for r, key in zip(rows, ids)])
     return len(rows)
 
 def build_decisions(pozos):
@@ -130,7 +183,7 @@ def build_decisions(pozos):
 
 def add_to_history(pozos):
     """Keeps the add_province_triggered_modifier = pozo_* lines of each province history file up to date."""
-    for province in sorted(set(PROVINCE.values())):
+    for province in sorted(set(PROVINCE.values()) | set(OLD_PROVINCES)):
         path, = (MOD / "history/provinces").glob(f"{province} - *.txt")
         data = path.read_bytes()
         body = re.sub(rb"add_province_triggered_modifier\s*=\s*pozo_\w+[ \t]*\r?\n?", b"", data).rstrip() + b"\n"

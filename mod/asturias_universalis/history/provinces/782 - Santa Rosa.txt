@@ -23,3 +23,7 @@ discovered_by = western
 	add_core = Q04
 	remove_core = MIE
 }
+
+add_province_triggered_modifier = pozo_polio_1
+add_province_triggered_modifier = pozo_polio_2
+add_province_triggered_modifier = pozo_tres_amigos

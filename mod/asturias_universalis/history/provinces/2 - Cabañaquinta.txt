@@ -16,8 +16,3 @@ latent_trade_goods = {
 capital = "Cabañaquinta"
 is_city = yes
 discovered_by = western
-
-add_province_triggered_modifier = pozo_santiago
-add_province_triggered_modifier = pozo_san_antonio
-add_province_triggered_modifier = pozo_san_jorge
-add_province_triggered_modifier = pozo_san_fernando

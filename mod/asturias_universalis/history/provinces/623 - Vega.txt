@@ -20,3 +20,6 @@ discovered_by = western
 	add_core = J45
 	remove_core = GIJ
 }
+
+add_province_triggered_modifier = pozo_la_camocha_2
+add_province_triggered_modifier = pozo_la_camocha_3

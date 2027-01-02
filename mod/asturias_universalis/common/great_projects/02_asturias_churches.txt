@@ -57,7 +57,7 @@ oviedo_cathedral = {
 	}
 }
 prerromanico = {
-	start = 44
+	start = 825
 	date = 1444.01.01
 	time = { months = 0 }
 	build_cost = 0

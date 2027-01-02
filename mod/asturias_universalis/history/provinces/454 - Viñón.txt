@@ -22,3 +22,5 @@ discovered_by = ottoman
 	add_core = G76
 	remove_core = CAR
 }
+
+add_province_triggered_modifier = pozo_vinon

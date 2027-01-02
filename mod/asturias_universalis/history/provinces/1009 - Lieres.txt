@@ -22,3 +22,6 @@ discovered_by = ottoman
 	add_core = S31
 	remove_core = SIE
 }
+
+add_province_triggered_modifier = pozo_lieres_1
+add_province_triggered_modifier = pozo_lieres_2

@@ -70,7 +70,7 @@ for f in json.load(open(ROOT / "data/raw/parroquias.geojson", encoding="utf-8"))
                     geom=transform(to_px, shape(f["geometry"])).buffer(0)))
 par.sort(key=lambda r: r["code"])
 for r in par:
-    r["name"] = {"020300": "Cabañaquinta", "120400": "Covadonga"}.get(r["code"], r["name"])
+    r["name"] = {"020300": "Cabañaquinta", "120400": "Covadonga", "370600": "San Juan de Mieres"}.get(r["code"], r["name"])
 assert len(par) == 857 and len({r["code"] for r in par}) == 857
 
 # capital parroquia of each concejo = the one containing the official capital

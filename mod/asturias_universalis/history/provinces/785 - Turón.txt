@@ -23,3 +23,9 @@ discovered_by = western
 	add_core = Q07
 	remove_core = MIE
 }
+
+add_province_triggered_modifier = pozo_santa_barbara
+add_province_triggered_modifier = pozo_san_jose
+add_province_triggered_modifier = pozo_espinos
+add_province_triggered_modifier = pozo_fortuna
+add_province_triggered_modifier = pozo_la_riquela

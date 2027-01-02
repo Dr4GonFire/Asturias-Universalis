@@ -22,3 +22,5 @@ discovered_by = ottoman
 	add_core = S75
 	remove_core = TEV
 }
+
+add_province_triggered_modifier = pozo_san_jeronimo

@@ -23,3 +23,6 @@ discovered_by = western
 	add_core = P97
 	remove_core = MIE
 }
+
+add_province_triggered_modifier = pozo_san_inocencio
+add_province_triggered_modifier = pozo_san_vicente_figaredo

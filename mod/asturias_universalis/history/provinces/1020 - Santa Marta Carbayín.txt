@@ -22,3 +22,6 @@ discovered_by = ottoman
 	add_core = S42
 	remove_core = SIE
 }
+
+add_province_triggered_modifier = pozo_pumarabule_1
+add_province_triggered_modifier = pozo_pumarabule_2

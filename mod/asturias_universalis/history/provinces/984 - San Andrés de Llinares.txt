@@ -25,3 +25,9 @@ discovered_by = ottoman
 	add_core = S06
 	remove_core = SAN
 }
+
+add_province_triggered_modifier = pozo_soton_1
+add_province_triggered_modifier = pozo_soton_2
+add_province_triggered_modifier = pozo_sorriego
+add_province_triggered_modifier = pozo_entrego_nespral
+add_province_triggered_modifier = pozo_san_vicente

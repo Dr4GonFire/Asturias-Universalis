@@ -1,4 +1,4 @@
-#778 - Mieres (extrarradio)
+#778 - San Juan de Mieres
 
 owner = MIE
 controller = MIE
@@ -13,7 +13,7 @@ trade_goods = glass
 latent_trade_goods = {
 	coal
 }
-capital = "Mieres (extrarradio)"
+capital = "San Juan de Mieres"
 is_city = yes
 discovered_by = western
 
