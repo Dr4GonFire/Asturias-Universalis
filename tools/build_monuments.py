@@ -124,7 +124,7 @@ def valdedios():
 
 # key: (builder, map position x/z (z counts from the bottom), province, names, descriptions, tiers 1-3)
 SITES = {
- "oviedo_cathedral": (oviedo_cathedral, (2809.7, 1046.7), 44,
+ "oviedo_cathedral": (oviedo_cathedral, (2810.0, 1067.0), 44,
     ("Cathedral of San Salvador of Oviedo", "Catedral de San Salvador de Oviedo"),
     ("Home of the Holy Chamber and its relics, the Gothic cathedral with its single tower has drawn pilgrims to Oviedo for centuries.",
      "Sede de la Cámara Santa y sus reliquias, la catedral gótica de torre única atrae peregrinos a Oviedo desde hace siglos."),

@@ -168,10 +168,11 @@ def build_trade(provinces):
     for n in sizes:
         script += [f"pozos_trade_{n} = {{", f"\tprovince_trade_power_value = {n / 100:.2f}", f'\tpicture = "{PICTURE}"', "}"]
     (MOD / "common/event_modifiers/zz_asturias_pozos_trade.txt").write_text("\n".join(script) + "\n", encoding="cp1252")
-    for lang, name in (("english", "Mine shafts"), ("spanish", "Pozos mineros")):
+    for lang, desc in (("english", "Below the veil of the earth lies untold wealth, my son."),
+                       ("spanish", "Bajo el velo de la tierra yacen riquezas incontables, hijo mío.")):
         path = MOD / f"localisation/asturias_pozos_l_{lang}.yml"
         with path.open("a", encoding="utf-8") as f:
-            f.writelines(f' pozos_trade_{n}:0 "{name}"\n' for n in sizes)
+            f.writelines(f' pozos_trade_{n}:0 "Pozu"\n desc_pozos_trade_{n}:0 "{desc}"\n pozos_trade_{n}_desc:0 "{desc}"\n' for n in sizes)
 
 def build_decisions(pozos):
     """One country decision per pozo, for whoever owns its province."""
