@@ -27,3 +27,8 @@ discovered_by = ottoman
 }
 
 add_province_triggered_modifier = pozo_mosquitera_ii_terreron
+add_province_triggered_modifier = pozo_la_moral
+add_permanent_province_modifier = {
+	name = pozos_trade_2
+	duration = -1
+}

@@ -29,3 +29,7 @@ discovered_by = ottoman
 add_province_triggered_modifier = pozo_maria_luisa
 add_province_triggered_modifier = pozo_samuno
 add_province_triggered_modifier = pozo_san_luis
+add_permanent_province_modifier = {
+	name = pozos_trade_3
+	duration = -1
+}

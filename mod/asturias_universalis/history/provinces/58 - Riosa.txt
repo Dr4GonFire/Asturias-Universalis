@@ -17,3 +17,7 @@ discovered_by = muslim
 discovered_by = ottoman
 
 add_province_triggered_modifier = pozo_monsacro
+add_permanent_province_modifier = {
+	name = pozos_trade_1
+	duration = -1
+}

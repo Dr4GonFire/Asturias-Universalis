@@ -130,46 +130,46 @@ country_decisions = {
 	}
 	restore_pozo_la_moral = {
 		potential = {
-			owns = 31
-			31 = { NOT = { has_province_flag = pozo_la_moral_restored } }
+			owns = 691
+			691 = { NOT = { has_province_flag = pozo_la_moral_restored } }
 		}
-		provinces_to_highlight = { province_id = 31 }
+		provinces_to_highlight = { province_id = 691 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			31 = { set_province_flag = pozo_la_moral_restored }
+			691 = { set_province_flag = pozo_la_moral_restored }
 		}
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 0 NOT = { treasury = 2000 } }
 		}
 	}
-	restore_pozo_soton_1 = {
+	restore_pozo_soton_i = {
 		potential = {
 			owns = 984
-			984 = { NOT = { has_province_flag = pozo_soton_1_restored } }
+			984 = { NOT = { has_province_flag = pozo_soton_i_restored } }
 		}
 		provinces_to_highlight = { province_id = 984 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			984 = { set_province_flag = pozo_soton_1_restored }
+			984 = { set_province_flag = pozo_soton_i_restored }
 		}
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 0 NOT = { treasury = 2000 } }
 		}
 	}
-	restore_pozo_soton_2 = {
+	restore_pozo_soton_ii = {
 		potential = {
 			owns = 984
-			984 = { NOT = { has_province_flag = pozo_soton_2_restored } }
+			984 = { NOT = { has_province_flag = pozo_soton_ii_restored } }
 		}
 		provinces_to_highlight = { province_id = 984 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			984 = { set_province_flag = pozo_soton_2_restored }
+			984 = { set_province_flag = pozo_soton_ii_restored }
 		}
 		ai_will_do = {
 			factor = 1
@@ -258,14 +258,14 @@ country_decisions = {
 	}
 	restore_pozo_cerezal_santa_barbara = {
 		potential = {
-			owns = 60
-			60 = { NOT = { has_province_flag = pozo_cerezal_santa_barbara_restored } }
+			owns = 985
+			985 = { NOT = { has_province_flag = pozo_cerezal_santa_barbara_restored } }
 		}
-		provinces_to_highlight = { province_id = 60 }
+		provinces_to_highlight = { province_id = 985 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			60 = { set_province_flag = pozo_cerezal_santa_barbara_restored }
+			985 = { set_province_flag = pozo_cerezal_santa_barbara_restored }
 		}
 		ai_will_do = {
 			factor = 1
@@ -336,32 +336,32 @@ country_decisions = {
 			modifier = { factor = 0 NOT = { treasury = 2000 } }
 		}
 	}
-	restore_pozo_polio_1 = {
+	restore_pozo_polio_i = {
 		potential = {
 			owns = 782
-			782 = { NOT = { has_province_flag = pozo_polio_1_restored } }
+			782 = { NOT = { has_province_flag = pozo_polio_i_restored } }
 		}
 		provinces_to_highlight = { province_id = 782 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			782 = { set_province_flag = pozo_polio_1_restored }
+			782 = { set_province_flag = pozo_polio_i_restored }
 		}
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 0 NOT = { treasury = 2000 } }
 		}
 	}
-	restore_pozo_polio_2 = {
+	restore_pozo_polio_ii = {
 		potential = {
 			owns = 782
-			782 = { NOT = { has_province_flag = pozo_polio_2_restored } }
+			782 = { NOT = { has_province_flag = pozo_polio_ii_restored } }
 		}
 		provinces_to_highlight = { province_id = 782 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			782 = { set_province_flag = pozo_polio_2_restored }
+			782 = { set_province_flag = pozo_polio_ii_restored }
 		}
 		ai_will_do = {
 			factor = 1
@@ -592,32 +592,32 @@ country_decisions = {
 			modifier = { factor = 0 NOT = { treasury = 2000 } }
 		}
 	}
-	restore_pozo_pumarabule_1 = {
+	restore_pozo_pumarabule_i = {
 		potential = {
 			owns = 1020
-			1020 = { NOT = { has_province_flag = pozo_pumarabule_1_restored } }
+			1020 = { NOT = { has_province_flag = pozo_pumarabule_i_restored } }
 		}
 		provinces_to_highlight = { province_id = 1020 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			1020 = { set_province_flag = pozo_pumarabule_1_restored }
+			1020 = { set_province_flag = pozo_pumarabule_i_restored }
 		}
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 0 NOT = { treasury = 2000 } }
 		}
 	}
-	restore_pozo_pumarabule_2 = {
+	restore_pozo_pumarabule_ii = {
 		potential = {
 			owns = 1020
-			1020 = { NOT = { has_province_flag = pozo_pumarabule_2_restored } }
+			1020 = { NOT = { has_province_flag = pozo_pumarabule_ii_restored } }
 		}
 		provinces_to_highlight = { province_id = 1020 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			1020 = { set_province_flag = pozo_pumarabule_2_restored }
+			1020 = { set_province_flag = pozo_pumarabule_ii_restored }
 		}
 		ai_will_do = {
 			factor = 1
@@ -626,46 +626,46 @@ country_decisions = {
 	}
 	restore_pozo_mosquitera_i = {
 		potential = {
-			owns = 66
-			66 = { NOT = { has_province_flag = pozo_mosquitera_i_restored } }
+			owns = 997
+			997 = { NOT = { has_province_flag = pozo_mosquitera_i_restored } }
 		}
-		provinces_to_highlight = { province_id = 66 }
+		provinces_to_highlight = { province_id = 997 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			66 = { set_province_flag = pozo_mosquitera_i_restored }
+			997 = { set_province_flag = pozo_mosquitera_i_restored }
 		}
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 0 NOT = { treasury = 2000 } }
 		}
 	}
-	restore_pozo_lieres_1 = {
+	restore_pozo_lieres_i = {
 		potential = {
 			owns = 1009
-			1009 = { NOT = { has_province_flag = pozo_lieres_1_restored } }
+			1009 = { NOT = { has_province_flag = pozo_lieres_i_restored } }
 		}
 		provinces_to_highlight = { province_id = 1009 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			1009 = { set_province_flag = pozo_lieres_1_restored }
+			1009 = { set_province_flag = pozo_lieres_i_restored }
 		}
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 0 NOT = { treasury = 2000 } }
 		}
 	}
-	restore_pozo_lieres_2 = {
+	restore_pozo_lieres_ii = {
 		potential = {
 			owns = 1009
-			1009 = { NOT = { has_province_flag = pozo_lieres_2_restored } }
+			1009 = { NOT = { has_province_flag = pozo_lieres_ii_restored } }
 		}
 		provinces_to_highlight = { province_id = 1009 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			1009 = { set_province_flag = pozo_lieres_2_restored }
+			1009 = { set_province_flag = pozo_lieres_ii_restored }
 		}
 		ai_will_do = {
 			factor = 1
@@ -754,46 +754,46 @@ country_decisions = {
 	}
 	restore_pozo_santofirme = {
 		potential = {
-			owns = 35
-			35 = { NOT = { has_province_flag = pozo_santofirme_restored } }
+			owns = 746
+			746 = { NOT = { has_province_flag = pozo_santofirme_restored } }
 		}
-		provinces_to_highlight = { province_id = 35 }
+		provinces_to_highlight = { province_id = 746 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			35 = { set_province_flag = pozo_santofirme_restored }
+			746 = { set_province_flag = pozo_santofirme_restored }
 		}
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 0 NOT = { treasury = 2000 } }
 		}
 	}
-	restore_pozo_la_camocha_2 = {
+	restore_pozo_la_camocha_ii = {
 		potential = {
 			owns = 623
-			623 = { NOT = { has_province_flag = pozo_la_camocha_2_restored } }
+			623 = { NOT = { has_province_flag = pozo_la_camocha_ii_restored } }
 		}
 		provinces_to_highlight = { province_id = 623 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			623 = { set_province_flag = pozo_la_camocha_2_restored }
+			623 = { set_province_flag = pozo_la_camocha_ii_restored }
 		}
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 0 NOT = { treasury = 2000 } }
 		}
 	}
-	restore_pozo_la_camocha_3 = {
+	restore_pozo_la_camocha_iii = {
 		potential = {
 			owns = 623
-			623 = { NOT = { has_province_flag = pozo_la_camocha_3_restored } }
+			623 = { NOT = { has_province_flag = pozo_la_camocha_iii_restored } }
 		}
 		provinces_to_highlight = { province_id = 623 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			623 = { set_province_flag = pozo_la_camocha_3_restored }
+			623 = { set_province_flag = pozo_la_camocha_iii_restored }
 		}
 		ai_will_do = {
 			factor = 1

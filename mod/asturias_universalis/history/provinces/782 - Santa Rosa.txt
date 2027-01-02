@@ -24,6 +24,10 @@ discovered_by = western
 	remove_core = MIE
 }
 
-add_province_triggered_modifier = pozo_polio_1
-add_province_triggered_modifier = pozo_polio_2
+add_province_triggered_modifier = pozo_polio_i
+add_province_triggered_modifier = pozo_polio_ii
 add_province_triggered_modifier = pozo_tres_amigos
+add_permanent_province_modifier = {
+	name = pozos_trade_3
+	duration = -1
+}

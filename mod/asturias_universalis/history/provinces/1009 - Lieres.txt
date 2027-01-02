@@ -23,5 +23,9 @@ discovered_by = ottoman
 	remove_core = SIE
 }
 
-add_province_triggered_modifier = pozo_lieres_1
-add_province_triggered_modifier = pozo_lieres_2
+add_province_triggered_modifier = pozo_lieres_i
+add_province_triggered_modifier = pozo_lieres_ii
+add_permanent_province_modifier = {
+	name = pozos_trade_2
+	duration = -1
+}

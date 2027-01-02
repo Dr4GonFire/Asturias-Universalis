@@ -10,7 +10,6 @@ pozo_candin_i_santa_eulalia = {	# Langreo (province 688)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -23,7 +22,6 @@ pozo_candin_ii_llascares = {	# Langreo (province 688)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -36,7 +34,6 @@ pozo_fondon = {	# Langreo (province 31)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -49,7 +46,6 @@ pozo_maria_luisa = {	# Langreo (province 687)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -62,7 +58,6 @@ pozo_samuno = {	# Langreo (province 687)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -75,7 +70,6 @@ pozo_san_luis = {	# Langreo (province 687)
 		}
 	}
 	trade_goods_size = 0.3
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -88,7 +82,6 @@ pozo_modesta = {	# Langreo (province 31)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -101,12 +94,11 @@ pozo_mosquitera_ii_terreron = {	# Langreo (province 691)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_la_moral = {	# Langreo (province 31)
-	potential = { province_id = 31 }
+pozo_la_moral = {	# Langreo (province 691)
+	potential = { province_id = 691 }
 	trigger = {
 		custom_trigger_tooltip = {
 			tooltip = pozo_la_moral_restored_tt
@@ -114,33 +106,30 @@ pozo_la_moral = {	# Langreo (province 31)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_soton_1 = {	# San Martín del Rey Aurelio (province 984)
+pozo_soton_i = {	# San Martín del Rey Aurelio (province 984)
 	potential = { province_id = 984 }
 	trigger = {
 		custom_trigger_tooltip = {
-			tooltip = pozo_soton_1_restored_tt
-			has_province_flag = pozo_soton_1_restored
+			tooltip = pozo_soton_i_restored_tt
+			has_province_flag = pozo_soton_i_restored
 		}
 	}
 	trade_goods_size = 0.3
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_soton_2 = {	# San Martín del Rey Aurelio (province 984)
+pozo_soton_ii = {	# San Martín del Rey Aurelio (province 984)
 	potential = { province_id = 984 }
 	trigger = {
 		custom_trigger_tooltip = {
-			tooltip = pozo_soton_2_restored_tt
-			has_province_flag = pozo_soton_2_restored
+			tooltip = pozo_soton_ii_restored_tt
+			has_province_flag = pozo_soton_ii_restored
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -153,7 +142,6 @@ pozo_sorriego = {	# San Martín del Rey Aurelio (province 984)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -166,7 +154,6 @@ pozo_entrego_nespral = {	# San Martín del Rey Aurelio (province 984)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -179,7 +166,6 @@ pozo_san_vicente = {	# San Martín del Rey Aurelio (province 984)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -192,7 +178,6 @@ pozo_villar_san_mames = {	# San Martín del Rey Aurelio (province 60)
 		}
 	}
 	trade_goods_size = 0.3
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -205,12 +190,11 @@ pozo_venturo = {	# San Martín del Rey Aurelio (province 983)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_cerezal_santa_barbara = {	# San Martín del Rey Aurelio (province 60)
-	potential = { province_id = 60 }
+pozo_cerezal_santa_barbara = {	# San Martín del Rey Aurelio (province 985)
+	potential = { province_id = 985 }
 	trigger = {
 		custom_trigger_tooltip = {
 			tooltip = pozo_cerezal_santa_barbara_restored_tt
@@ -218,7 +202,6 @@ pozo_cerezal_santa_barbara = {	# San Martín del Rey Aurelio (province 60)
 		}
 	}
 	trade_goods_size = 0.3
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -231,7 +214,6 @@ pozo_ignacia = {	# San Martín del Rey Aurelio (province 60)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -244,7 +226,6 @@ pozo_carrio = {	# Laviana (province 693)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -257,7 +238,6 @@ pozo_san_nicolas_nicolasa = {	# Mieres (province 777)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -270,33 +250,30 @@ pozo_barredo = {	# Mieres (province 37)
 		}
 	}
 	trade_goods_size = 0.3
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_polio_1 = {	# Mieres (province 782)
+pozo_polio_i = {	# Mieres (province 782)
 	potential = { province_id = 782 }
 	trigger = {
 		custom_trigger_tooltip = {
-			tooltip = pozo_polio_1_restored_tt
-			has_province_flag = pozo_polio_1_restored
+			tooltip = pozo_polio_i_restored_tt
+			has_province_flag = pozo_polio_i_restored
 		}
 	}
 	trade_goods_size = 0.3
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_polio_2 = {	# Mieres (province 782)
+pozo_polio_ii = {	# Mieres (province 782)
 	potential = { province_id = 782 }
 	trigger = {
 		custom_trigger_tooltip = {
-			tooltip = pozo_polio_2_restored_tt
-			has_province_flag = pozo_polio_2_restored
+			tooltip = pozo_polio_ii_restored_tt
+			has_province_flag = pozo_polio_ii_restored
 		}
 	}
 	trade_goods_size = 0.3
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -309,7 +286,6 @@ pozo_tres_amigos = {	# Mieres (province 782)
 		}
 	}
 	trade_goods_size = 0.3
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -322,7 +298,6 @@ pozo_llamas = {	# Mieres (province 777)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -335,7 +310,6 @@ pozo_penon = {	# Mieres (province 37)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -348,7 +322,6 @@ pozo_santa_barbara = {	# Mieres (province 785)
 		}
 	}
 	trade_goods_size = 0.3
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -361,7 +334,6 @@ pozo_san_jose = {	# Mieres (province 785)
 		}
 	}
 	trade_goods_size = 0.3
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -374,7 +346,6 @@ pozo_espinos = {	# Mieres (province 785)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -387,7 +358,6 @@ pozo_san_inocencio = {	# Mieres (province 775)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -400,7 +370,6 @@ pozo_san_vicente_figaredo = {	# Mieres (province 775)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -413,7 +382,6 @@ pozo_fortuna = {	# Mieres (province 785)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -426,7 +394,6 @@ pozo_la_riquela = {	# Mieres (province 785)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -439,7 +406,6 @@ pozo_santiago = {	# Aller (province 396)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -452,7 +418,6 @@ pozo_san_antonio = {	# Aller (province 401)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -465,7 +430,6 @@ pozo_san_jorge = {	# Aller (province 396)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -478,38 +442,35 @@ pozo_san_fernando = {	# Aller (province 408)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_pumarabule_1 = {	# Siero (province 1020)
+pozo_pumarabule_i = {	# Siero (province 1020)
 	potential = { province_id = 1020 }
 	trigger = {
 		custom_trigger_tooltip = {
-			tooltip = pozo_pumarabule_1_restored_tt
-			has_province_flag = pozo_pumarabule_1_restored
+			tooltip = pozo_pumarabule_i_restored_tt
+			has_province_flag = pozo_pumarabule_i_restored
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_pumarabule_2 = {	# Siero (province 1020)
+pozo_pumarabule_ii = {	# Siero (province 1020)
 	potential = { province_id = 1020 }
 	trigger = {
 		custom_trigger_tooltip = {
-			tooltip = pozo_pumarabule_2_restored_tt
-			has_province_flag = pozo_pumarabule_2_restored
+			tooltip = pozo_pumarabule_ii_restored_tt
+			has_province_flag = pozo_pumarabule_ii_restored
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_mosquitera_i = {	# Siero (province 66)
-	potential = { province_id = 66 }
+pozo_mosquitera_i = {	# Siero (province 997)
+	potential = { province_id = 997 }
 	trigger = {
 		custom_trigger_tooltip = {
 			tooltip = pozo_mosquitera_i_restored_tt
@@ -517,33 +478,30 @@ pozo_mosquitera_i = {	# Siero (province 66)
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_lieres_1 = {	# Siero (province 1009)
+pozo_lieres_i = {	# Siero (province 1009)
 	potential = { province_id = 1009 }
 	trigger = {
 		custom_trigger_tooltip = {
-			tooltip = pozo_lieres_1_restored_tt
-			has_province_flag = pozo_lieres_1_restored
+			tooltip = pozo_lieres_i_restored_tt
+			has_province_flag = pozo_lieres_i_restored
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_lieres_2 = {	# Siero (province 1009)
+pozo_lieres_ii = {	# Siero (province 1009)
 	potential = { province_id = 1009 }
 	trigger = {
 		custom_trigger_tooltip = {
-			tooltip = pozo_lieres_2_restored_tt
-			has_province_flag = pozo_lieres_2_restored
+			tooltip = pozo_lieres_ii_restored_tt
+			has_province_flag = pozo_lieres_ii_restored
 		}
 	}
 	trade_goods_size = 0.4
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -556,7 +514,6 @@ pozo_aramil = {	# Siero (province 995)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -569,7 +526,6 @@ pozo_olloniego = {	# Oviedo (province 828)
 		}
 	}
 	trade_goods_size = 0.3
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -582,7 +538,6 @@ pozo_san_julian_de_box = {	# Oviedo (province 814)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -595,7 +550,6 @@ pozo_monsacro = {	# Riosa (province 58)
 		}
 	}
 	trade_goods_size = 0.3
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -608,12 +562,11 @@ pozo_san_jeronimo = {	# Teverga (province 1053)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_santofirme = {	# Llanera (province 35)
-	potential = { province_id = 35 }
+pozo_santofirme = {	# Llanera (province 746)
+	potential = { province_id = 746 }
 	trigger = {
 		custom_trigger_tooltip = {
 			tooltip = pozo_santofirme_restored_tt
@@ -621,33 +574,30 @@ pozo_santofirme = {	# Llanera (province 35)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_la_camocha_2 = {	# Gijón (province 623)
+pozo_la_camocha_ii = {	# Gijón (province 623)
 	potential = { province_id = 623 }
 	trigger = {
 		custom_trigger_tooltip = {
-			tooltip = pozo_la_camocha_2_restored_tt
-			has_province_flag = pozo_la_camocha_2_restored
+			tooltip = pozo_la_camocha_ii_restored_tt
+			has_province_flag = pozo_la_camocha_ii_restored
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
-pozo_la_camocha_3 = {	# Gijón (province 623)
+pozo_la_camocha_iii = {	# Gijón (province 623)
 	potential = { province_id = 623 }
 	trigger = {
 		custom_trigger_tooltip = {
-			tooltip = pozo_la_camocha_3_restored_tt
-			has_province_flag = pozo_la_camocha_3_restored
+			tooltip = pozo_la_camocha_iii_restored_tt
+			has_province_flag = pozo_la_camocha_iii_restored
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -660,7 +610,6 @@ pozo_arnao = {	# Castrillón (province 16)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -673,7 +622,6 @@ pozo_vinon = {	# Cabranes (province 454)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }
 
@@ -686,6 +634,5 @@ pozo_barros = {	# Langreo (province 686)
 		}
 	}
 	trade_goods_size = 0.2
-	province_trade_power_value = 0.01
 	picture = "pozo_candin"
 }

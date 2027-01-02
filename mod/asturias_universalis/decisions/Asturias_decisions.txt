@@ -52,10 +52,9 @@ country_decisions = {
 			set_government_rank = 3
 			asturias_region = {
 				limit = {
-					NOT = { owned_by = ROOT }
 					NOT = { is_core = ROOT }
 				}
-				add_permanent_claim = ASU
+				add_core = ASU
 			}
 			add_country_modifier = {
 				name = "centralization_modifier"

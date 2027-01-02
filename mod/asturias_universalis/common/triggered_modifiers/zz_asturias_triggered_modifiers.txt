@@ -4,4 +4,5 @@ asturias_fabrica_de_armas = {
 	trigger = { owns = 838 }
 	artillery_cost = -0.25
 	country_military_power = 1
+	picture = "artillery_cost"
 }

@@ -25,3 +25,9 @@ discovered_by = ottoman
 	add_core = S07
 	remove_core = SAN
 }
+
+add_province_triggered_modifier = pozo_cerezal_santa_barbara
+add_permanent_province_modifier = {
+	name = pozos_trade_1
+	duration = -1
+}

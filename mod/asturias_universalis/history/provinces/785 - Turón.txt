@@ -29,3 +29,7 @@ add_province_triggered_modifier = pozo_san_jose
 add_province_triggered_modifier = pozo_espinos
 add_province_triggered_modifier = pozo_fortuna
 add_province_triggered_modifier = pozo_la_riquela
+add_permanent_province_modifier = {
+	name = pozos_trade_5
+	duration = -1
+}

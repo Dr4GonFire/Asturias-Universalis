@@ -21,5 +21,9 @@ discovered_by = western
 	remove_core = GIJ
 }
 
-add_province_triggered_modifier = pozo_la_camocha_2
-add_province_triggered_modifier = pozo_la_camocha_3
+add_province_triggered_modifier = pozo_la_camocha_ii
+add_province_triggered_modifier = pozo_la_camocha_iii
+add_permanent_province_modifier = {
+	name = pozos_trade_2
+	duration = -1
+}

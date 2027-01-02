@@ -22,4 +22,7 @@ center_of_trade = 1
 
 add_province_triggered_modifier = pozo_fondon
 add_province_triggered_modifier = pozo_modesta
-add_province_triggered_modifier = pozo_la_moral
+add_permanent_province_modifier = {
+	name = pozos_trade_2
+	duration = -1
+}

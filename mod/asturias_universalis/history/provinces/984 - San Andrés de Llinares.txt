@@ -26,8 +26,12 @@ discovered_by = ottoman
 	remove_core = SAN
 }
 
-add_province_triggered_modifier = pozo_soton_1
-add_province_triggered_modifier = pozo_soton_2
+add_province_triggered_modifier = pozo_soton_i
+add_province_triggered_modifier = pozo_soton_ii
 add_province_triggered_modifier = pozo_sorriego
 add_province_triggered_modifier = pozo_entrego_nespral
 add_province_triggered_modifier = pozo_san_vicente
+add_permanent_province_modifier = {
+	name = pozos_trade_5
+	duration = -1
+}

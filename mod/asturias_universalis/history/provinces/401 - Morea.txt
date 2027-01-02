@@ -25,3 +25,7 @@ discovered_by = western
 }
 
 add_province_triggered_modifier = pozo_san_antonio
+add_permanent_province_modifier = {
+	name = pozos_trade_1
+	duration = -1
+}
