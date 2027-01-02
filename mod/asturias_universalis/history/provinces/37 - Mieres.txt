@@ -6,9 +6,9 @@ add_core = MIE
 culture = mierense
 religion = catholic
 hre = no
-base_tax = 6
-base_production = 5
-base_manpower = 5
+base_tax = 10
+base_production = 10
+base_manpower = 9
 trade_goods = glass
 latent_trade_goods = {
 	coal

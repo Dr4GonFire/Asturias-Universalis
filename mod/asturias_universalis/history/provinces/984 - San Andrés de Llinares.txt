@@ -6,9 +6,9 @@ add_core = SAN
 culture = aureliano
 religion = catholic
 hre = no
-base_tax = 1
-base_production = 1
-base_manpower = 1
+base_tax = 6
+base_production = 6
+base_manpower = 6
 trade_goods = vaques
 latent_trade_goods = {
 	coal

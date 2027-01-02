@@ -6,9 +6,9 @@ add_core = LAN
 culture = langreano
 religion = catholic
 hre = no
-base_tax = 2
-base_production = 2
-base_manpower = 3
+base_tax = 7
+base_production = 7
+base_manpower = 6
 trade_goods = steel
 latent_trade_goods = {
 	coal
