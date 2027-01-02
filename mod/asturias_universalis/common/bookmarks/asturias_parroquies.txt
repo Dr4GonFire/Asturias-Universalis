@@ -8,11 +8,12 @@ bookmark = {
 	country = OVI
 	country = GIJ
 	country = AVI
-	country = LAN
+	country = P10
 	country = MIE
 	country = CAG
-	country = TIN
-	country = LLN
+	country = RIA
+	country = G51
+	country = VEG
 
 	easy_country = OVI
 	easy_country = GIJ
