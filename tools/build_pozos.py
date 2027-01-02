@@ -58,7 +58,8 @@ PROVINCE = {
     'Lieres 2': 1009,
     'Aramil': 995,
     'Olloniego': 828,
-    'San Julián de Box': 44,
+    'San Julián de Box': 814,
+    'Barros': 686,
     'Monsacro': 58,
     'San Jerónimo': 1053,
     'Santofirme': 35,
@@ -133,7 +134,7 @@ def build_text():
                    f"\tpotential = {{ province_id = {province} }}",
                    "\ttrigger = {", "\t\tcustom_trigger_tooltip = {", f"\t\t\ttooltip = {key}_restored_tt",
                    f"\t\t\thas_province_flag = {key}_restored", "\t\t}", "\t}",
-                   f"\t{bonus(r['Depth (m)'])}", f'\tpicture = "{PICTURE}"', "}", ""]
+                   f"\t{bonus(r['Depth (m)'])}", "\tprovince_trade_power_value = 0.01", f'\tpicture = "{PICTURE}"', "}", ""]
         for i, (lang, levels, depth) in enumerate((("english", "levels", "deep"), ("spanish", "plantas", "de profundidad"))):
             facts = []
             if r["Depth (m)"]: facts.append(f"{r['Depth (m)']} m {depth}")

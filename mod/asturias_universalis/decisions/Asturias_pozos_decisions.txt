@@ -706,14 +706,14 @@ country_decisions = {
 	}
 	restore_pozo_san_julian_de_box = {
 		potential = {
-			owns = 44
-			44 = { NOT = { has_province_flag = pozo_san_julian_de_box_restored } }
+			owns = 814
+			814 = { NOT = { has_province_flag = pozo_san_julian_de_box_restored } }
 		}
-		provinces_to_highlight = { province_id = 44 }
+		provinces_to_highlight = { province_id = 814 }
 		allow = { treasury = 1000 }
 		effect = {
 			add_treasury = -1000
-			44 = { set_province_flag = pozo_san_julian_de_box_restored }
+			814 = { set_province_flag = pozo_san_julian_de_box_restored }
 		}
 		ai_will_do = {
 			factor = 1
@@ -826,6 +826,22 @@ country_decisions = {
 		effect = {
 			add_treasury = -1000
 			454 = { set_province_flag = pozo_vinon_restored }
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 0 NOT = { treasury = 2000 } }
+		}
+	}
+	restore_pozo_barros = {
+		potential = {
+			owns = 686
+			686 = { NOT = { has_province_flag = pozo_barros_restored } }
+		}
+		provinces_to_highlight = { province_id = 686 }
+		allow = { treasury = 1000 }
+		effect = {
+			add_treasury = -1000
+			686 = { set_province_flag = pozo_barros_restored }
 		}
 		ai_will_do = {
 			factor = 1

@@ -36,3 +36,11 @@ deva_estuary_modifier = {
 	province_trade_power_value = 10
 	picture = "estuary_icon"
 }
+
+mina_el_valle_boinas = {
+	trade_goods_size = 2
+}
+
+real_fabrica_de_armas_trubia = {
+	province_trade_power_value = 0.01
+}

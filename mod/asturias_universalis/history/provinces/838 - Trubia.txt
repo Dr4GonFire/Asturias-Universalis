@@ -20,3 +20,8 @@ discovered_by = western
 	add_core = Q60
 	remove_core = OVI
 }
+
+add_permanent_province_modifier = {
+	name = real_fabrica_de_armas_trubia
+	duration = -1
+}

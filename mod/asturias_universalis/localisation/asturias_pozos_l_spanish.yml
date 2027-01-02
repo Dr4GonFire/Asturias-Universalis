@@ -299,3 +299,7 @@
  pozo_vinon_restored_tt:0 "El Pozo Viñón ha sido restaurado"
  restore_pozo_vinon_title:0 "Restaurar el Pozo Viñón"
  restore_pozo_vinon_desc:0 "Devolver el Pozo Viñón a la actividad."
+ pozo_barros:0 "Pozo Barros"
+ pozo_barros_restored_tt:0 "El Pozo Barros ha sido restaurado"
+ restore_pozo_barros_title:0 "Restaurar el Pozo Barros"
+ restore_pozo_barros_desc:0 "Devolver el Pozo Barros a la actividad."

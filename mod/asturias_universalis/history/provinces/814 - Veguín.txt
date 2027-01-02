@@ -10,6 +10,9 @@ base_tax = 2
 base_production = 2
 base_manpower = 1
 trade_goods = cloth
+latent_trade_goods = {
+	coal
+}
 capital = "Veguín"
 is_city = yes
 discovered_by = western
@@ -20,3 +23,5 @@ discovered_by = western
 	add_core = Q36
 	remove_core = OVI
 }
+
+add_province_triggered_modifier = pozo_san_julian_de_box

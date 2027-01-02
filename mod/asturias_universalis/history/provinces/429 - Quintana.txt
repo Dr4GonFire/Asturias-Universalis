@@ -20,3 +20,8 @@ discovered_by = western
 	add_core = G51
 	remove_core = BEL
 }
+
+add_permanent_province_modifier = {
+	name = mina_el_valle_boinas
+	duration = -1
+}

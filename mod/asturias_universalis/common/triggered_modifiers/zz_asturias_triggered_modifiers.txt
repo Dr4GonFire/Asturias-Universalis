@@ -1,0 +1,7 @@
+# Country half of the Real Fabrica de Armas de Trubia: province modifiers cannot carry these two.
+asturias_fabrica_de_armas = {
+	potential = { owns = 838 }
+	trigger = { owns = 838 }
+	artillery_cost = -0.25
+	country_military_power = 1
+}

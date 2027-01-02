@@ -299,3 +299,7 @@
  pozo_vinon_restored_tt:0 "Pozo Viñón has been restored"
  restore_pozo_vinon_title:0 "Restore Pozo Viñón"
  restore_pozo_vinon_desc:0 "Bring Pozo Viñón back into work."
+ pozo_barros:0 "Pozo Barros"
+ pozo_barros_restored_tt:0 "Pozo Barros has been restored"
+ restore_pozo_barros_title:0 "Restore Pozo Barros"
+ restore_pozo_barros_desc:0 "Bring Pozo Barros back into work."
